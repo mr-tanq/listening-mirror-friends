@@ -1,22 +1,22 @@
 {
-  "catalogUpdatedAt": "2026-11-27T15:20:26.995Z",
-  "auditedFor": "2026-11-27",
-  "totalPublished": 1948,
-  "greekPublished": 459,
+  "catalogUpdatedAt": "2026-11-28T14:25:21.464Z",
+  "auditedFor": "2026-11-28",
+  "totalPublished": 1909,
+  "greekPublished": 453,
   "imageCoverage": {
-    "withImage": 1137,
-    "withoutImage": 811
+    "withImage": 1116,
+    "withoutImage": 793
   },
   "imageCoverageByCountry": {
-    "GR": {
-      "events": 459,
-      "withImage": 409,
-      "withoutImage": 50
-    },
     "NL": {
-      "events": 1386,
-      "withImage": 719,
-      "withoutImage": 667
+      "events": 1353,
+      "withImage": 703,
+      "withoutImage": 650
+    },
+    "GR": {
+      "events": 453,
+      "withImage": 404,
+      "withoutImage": 49
     },
     "BE": {
       "events": 103,
@@ -26,22 +26,22 @@
   },
   "sources": {
     "anclub-index": {
-      "events": 30,
-      "withImage": 29,
+      "events": 29,
+      "withImage": 28,
       "withoutImage": 1,
-      "greekEvents": 30
+      "greekEvents": 29
     },
     "festivalinfo": {
-      "events": 11,
+      "events": 12,
       "withImage": 3,
-      "withoutImage": 8,
+      "withoutImage": 9,
       "greekEvents": 0
     },
     "floyd-calendar": {
-      "events": 11,
-      "withImage": 11,
+      "events": 10,
+      "withImage": 10,
       "withoutImage": 0,
-      "greekEvents": 11
+      "greekEvents": 10
     },
     "fuzzclub-calendar": {
       "events": 2,
@@ -50,10 +50,10 @@
       "greekEvents": 2
     },
     "gagarin-calendar": {
-      "events": 24,
-      "withImage": 24,
+      "events": 22,
+      "withImage": 22,
       "withoutImage": 0,
-      "greekEvents": 24
+      "greekEvents": 22
     },
     "more": {
       "events": 322,
@@ -62,39 +62,39 @@
       "greekEvents": 322
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1173,
-      "withImage": 423,
-      "withoutImage": 750,
+      "events": 1145,
+      "withImage": 414,
+      "withoutImage": 731,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 68,
-      "withImage": 19,
-      "withoutImage": 49,
-      "greekEvents": 68
+      "events": 65,
+      "withImage": 17,
+      "withoutImage": 48,
+      "greekEvents": 65
     },
     "venue-official": {
-      "events": 302,
-      "withImage": 299,
-      "withoutImage": 3,
+      "events": 296,
+      "withImage": 292,
+      "withoutImage": 4,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 24,
-      "withImage": 24,
+      "published": 22,
+      "withImage": 22,
       "warning": null
     },
     "floyd-calendar": {
-      "published": 11,
-      "withImage": 11,
+      "published": 10,
+      "withImage": 10,
       "warning": null
     },
     "fuzzclub-calendar": {
@@ -103,16 +103,16 @@
       "warning": null
     },
     "anclub-index": {
-      "published": 30,
-      "withImage": 29,
+      "published": 29,
+      "withImage": 28,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 33,
-      "withImage": 32,
+      "events": 32,
+      "withImage": 31,
       "sources": [
         "anclub-index",
         "rocking",
@@ -121,11 +121,12 @@
     },
     {
       "name": "Gagarin 205",
-      "events": 26,
-      "withImage": 25,
+      "events": 25,
+      "withImage": 24,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
       ]
     },
     {
@@ -171,22 +172,6 @@
       ]
     },
     {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
-      "events": 12,
-      "withImage": 12,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
-      "events": 12,
-      "withImage": 12,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "B. & M. THEOCHARAKI FOUNDATION",
       "events": 12,
       "withImage": 12,
@@ -203,52 +188,60 @@
       ]
     },
     {
-      "name": "Floyd Live Music Venue",
+      "name": "Klakaz",
       "events": 11,
       "withImage": 11,
       "sources": [
-        "floyd-calendar"
+        "more"
+      ]
+    },
+    {
+      "name": "Κεντρο ελεγχου τηλεορασεων",
+      "events": 11,
+      "withImage": 11,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "events": 11,
+      "withImage": 11,
+      "sources": [
+        "more"
       ]
     },
     {
       "name": "Piraeus Club Academy",
-      "events": 11,
-      "withImage": 9,
+      "events": 10,
+      "withImage": 8,
       "sources": [
         "more",
         "rocking"
       ]
     },
     {
+      "name": "Floyd Live Music Venue",
+      "events": 10,
+      "withImage": 10,
+      "sources": [
+        "floyd-calendar"
+      ]
+    },
+    {
       "name": "Death Disco",
-      "events": 11,
-      "withImage": 11,
+      "events": 10,
+      "withImage": 10,
       "sources": [
         "more"
       ]
     },
     {
       "name": "Circus Entertainment Hub",
-      "events": 10,
-      "withImage": 10,
+      "events": 9,
+      "withImage": 9,
       "sources": [
         "more"
-      ]
-    },
-    {
-      "name": "Klakaz",
-      "events": 10,
-      "withImage": 10,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Eightball",
-      "events": 8,
-      "withImage": 3,
-      "sources": [
-        "rocking"
       ]
     },
     {
@@ -268,17 +261,9 @@
       ]
     },
     {
-      "name": "Oddity Club",
+      "name": "Eightball",
       "events": 7,
-      "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Temple Athens",
-      "events": 7,
-      "withImage": 1,
+      "withImage": 2,
       "sources": [
         "rocking"
       ]
@@ -292,11 +277,19 @@
       ]
     },
     {
-      "name": "Κύτταρο",
+      "name": "Oddity Club",
       "events": 6,
-      "withImage": 4,
+      "withImage": 6,
       "sources": [
-        "rocking"
+        "more"
+      ]
+    },
+    {
+      "name": "Stage7",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -324,6 +317,14 @@
       ]
     },
     {
+      "name": "Temple Athens",
+      "events": 6,
+      "withImage": 1,
+      "sources": [
+        "rocking"
+      ]
+    },
+    {
       "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
       "events": 6,
       "withImage": 6,
@@ -340,11 +341,11 @@
       ]
     },
     {
-      "name": "Stage7",
+      "name": "Κύτταρο",
       "events": 5,
-      "withImage": 5,
+      "withImage": 3,
       "sources": [
-        "more"
+        "rocking"
       ]
     },
     {

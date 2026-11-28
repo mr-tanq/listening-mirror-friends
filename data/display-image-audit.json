@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T15:24:24.059Z",
-  "catalogUpdatedAt": "2026-11-27T15:20:26.995Z",
-  "auditedFor": "2026-11-27",
+  "generatedAt": "2026-11-28T14:29:19.727Z",
+  "catalogUpdatedAt": "2026-11-28T14:25:21.464Z",
+  "auditedFor": "2026-11-28",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1946,
-    "eventPoster": 1136,
-    "artistPhoto": 461,
-    "noImage": 349,
-    "posterWithPhotoBackup": 495
+    "total": 1912,
+    "eventPoster": 1123,
+    "artistPhoto": 448,
+    "noImage": 341,
+    "posterWithPhotoBackup": 490
   },
   "byCountry": {
-    "GR": {
-      "total": 459,
-      "eventPoster": 409,
-      "artistPhoto": 20,
-      "noImage": 30,
-      "posterWithPhotoBackup": 87
-    },
     "NL": {
-      "total": 1384,
-      "eventPoster": 718,
-      "artistPhoto": 388,
-      "noImage": 278,
-      "posterWithPhotoBackup": 402
+      "total": 1356,
+      "eventPoster": 710,
+      "artistPhoto": 375,
+      "noImage": 271,
+      "posterWithPhotoBackup": 401
+    },
+    "GR": {
+      "total": 453,
+      "eventPoster": 404,
+      "artistPhoto": 20,
+      "noImage": 29,
+      "posterWithPhotoBackup": 83
     },
     "BE": {
       "total": 103,
@@ -37,108 +37,28 @@
     }
   },
   "missingReasons": {
-    "other-lookup-cooldown": 14,
-    "album-cover-rejected": 103,
-    "artist-not-found": 132,
+    "artist-not-found": 128,
+    "album-cover-rejected": 100,
     "ambiguous-artist": 88,
     "artist-has-no-photo": 8,
+    "other-lookup-cooldown": 13,
     "not-in-artist-cache": 4
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 970,
+      "deezer": 975,
       "manual-pin": 4
     },
     "theAudioDB": {
-      "attempted": 21,
+      "attempted": 17,
       "failuresByReason": {
-        "artist-not-in-provider": 19,
+        "artist-not-in-provider": 15,
         "missing-or-ambiguous-artist": 2
       }
     }
   },
-  "missingNext14Days": 77,
+  "missingNext14Days": 75,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-462644",
-      "artist": "Bartofso - Le Tour de Masque",
-      "date": "2026-11-27",
-      "country": "NL",
-      "venue": "Hall Of Fame",
-      "reason": "other-lookup-cooldown"
-    },
-    {
-      "id": "podiuminfo-479406",
-      "artist": "Blood and Sun",
-      "date": "2026-11-27",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-493613",
-      "artist": "COBRAH Autumn",
-      "date": "2026-11-27",
-      "country": "NL",
-      "venue": "Annabel",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-496465",
-      "artist": "GPLR 2026: voorronde #3",
-      "date": "2026-11-27",
-      "country": "NL",
-      "venue": "dB's",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-471884",
-      "artist": "LEAP",
-      "date": "2026-11-27",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-490814",
-      "artist": "Lil Peep 30th Birthday Celebration",
-      "date": "2026-11-27",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-481186",
-      "artist": "LUCA - Kinderspel",
-      "date": "2026-11-27",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-487102",
-      "artist": "Meatallica & The Art of Pantera",
-      "date": "2026-11-27",
-      "country": "NL",
-      "venue": "Grenswerk",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "rocking-20261127-27442",
-      "artist": "Munly & The Lupercalians",
-      "date": "2026-11-27",
-      "country": "GR",
-      "venue": "Temple Athens",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-493139",
-      "artist": "NEMS – Unleashed Tour",
-      "date": "2026-11-27",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "album-cover-rejected"
-    },
     {
       "id": "podiuminfo-457726",
       "artist": "Dub Hub",
@@ -378,73 +298,89 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-502147",
+      "artist": "Lunchconcert Jazz - HOT Colors of Hendrix",
+      "date": "2026-12-04",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-504267",
+      "artist": "Paardcafé: Club 3voor12 Den Haag",
+      "date": "2026-12-04",
+      "country": "NL",
+      "venue": "Paard",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-498064",
+      "artist": "BLTNM",
+      "date": "2026-12-05",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-498840",
+      "artist": "Reggae Fire - A Tribute to Gregory Isaacs",
+      "date": "2026-12-05",
+      "country": "NL",
+      "venue": "Willemeen",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-503260",
+      "artist": "Slome Poema ft. Tirsann' & Mavah",
+      "date": "2026-12-05",
+      "country": "NL",
+      "venue": "Vera",
+      "reason": "artist-has-no-photo"
+    },
+    {
+      "id": "podiuminfo-490243",
+      "artist": "Syntherklaas: Revenge Of The Synth",
+      "date": "2026-12-05",
+      "country": "NL",
+      "venue": "Baroeg",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-486196",
+      "artist": "Vieze Asbak B2B Kruelty All Day Long",
+      "date": "2026-12-05",
+      "country": "NL",
+      "venue": "AFAS Live",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-482706",
+      "artist": "Erkan Oğur & İsmail Hakkı Demircioğlu - Masters of Anatolia",
+      "date": "2026-12-06",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "rocking-20261206-27562",
+      "artist": "Glitter Grotesque: Let's Swing in New Orleans",
+      "date": "2026-12-06",
+      "country": "GR",
+      "venue": "Το Τρένο Στο Ρουφ",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-479902",
+      "artist": "Kevin Atwater",
+      "date": "2026-12-06",
+      "country": "BE",
+      "venue": "Botanique",
+      "reason": "album-cover-rejected"
     }
   ],
   "missingOtherSamples": [
-    {
-      "id": "podiuminfo-474075",
-      "artist": "Disco Inferno met Discophonic Orchestra – 5 YEARS MAASTRICHT",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "Muziekgieterij",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-498525",
-      "artist": "Elias Mazian b2b Tsepo",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-451014",
-      "artist": "Mammoth",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-498444",
-      "artist": "Music Lab - Meervaart Studio x Melkweg",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-449254",
-      "artist": "Muziekfeest van het Jaar",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "Ziggo Dome",
-      "reason": "other-lookup-cooldown"
-    },
-    {
-      "id": "podiuminfo-453741",
-      "artist": "Nacht van de Nederpop XXL",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "AFAS Live",
-      "reason": "not-in-artist-cache"
-    },
-    {
-      "id": "podiuminfo-498678",
-      "artist": "Sub Rosa Label Night",
-      "date": "2026-12-12",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-501648",
-      "artist": "Utrechtse Meezingerij met Dickens Kerstkoor Mizzelto",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-504327",
       "artist": "Artin Muziek & Friends",
@@ -699,6 +635,70 @@
       "date": "2026-12-19",
       "country": "NL",
       "venue": "Bibelot",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-499674",
+      "artist": "Grote Prijs van Dordt 2026 - Finale",
+      "date": "2026-12-19",
+      "country": "NL",
+      "venue": "Bibelot",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-499514",
+      "artist": "Marmoucha Orchestra’s Ode to the Icons",
+      "date": "2026-12-19",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-500928",
+      "artist": "Ritual – The Dutch Ghost Experience",
+      "date": "2026-12-19",
+      "country": "NL",
+      "venue": "Willemeen",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-453066",
+      "artist": "Five Dollar Shake",
+      "date": "2026-12-20",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "rocking-20261220-27590",
+      "artist": "inner:i",
+      "date": "2026-12-20",
+      "country": "GR",
+      "venue": "Temple Athens",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-465012",
+      "artist": "Yuri Honing Acoustic Quartet – This Is Not David Bowie",
+      "date": "2026-12-20",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "venue-paradiso-2026-12-22-tba",
+      "artist": "TBA",
+      "date": "2026-12-22",
+      "country": "NL",
+      "venue": "Paradiso",
+      "reason": "not-in-artist-cache"
+    },
+    {
+      "id": "podiuminfo-449763",
+      "artist": "Dennis van Aarssen Kerstshow",
+      "date": "2026-12-23",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
     }
   ]
