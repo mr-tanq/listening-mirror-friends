@@ -1,27 +1,27 @@
 {
-  "catalogUpdatedAt": "2026-11-29T14:26:23.820Z",
-  "auditedFor": "2026-11-29",
-  "totalPublished": 1872,
-  "greekPublished": 438,
+  "catalogUpdatedAt": "2026-11-30T17:10:14.867Z",
+  "auditedFor": "2026-11-30",
+  "totalPublished": 1855,
+  "greekPublished": 434,
   "imageCoverage": {
-    "withImage": 1096,
-    "withoutImage": 776
+    "withImage": 1087,
+    "withoutImage": 768
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 438,
-      "withImage": 389,
-      "withoutImage": 49
+      "events": 434,
+      "withImage": 386,
+      "withoutImage": 48
     },
     "NL": {
-      "events": 1330,
-      "withImage": 698,
-      "withoutImage": 632
+      "events": 1315,
+      "withImage": 692,
+      "withoutImage": 623
     },
     "BE": {
-      "events": 104,
+      "events": 106,
       "withImage": 9,
-      "withoutImage": 95
+      "withoutImage": 97
     }
   },
   "sources": {
@@ -44,52 +44,52 @@
       "greekEvents": 9
     },
     "fuzzclub-calendar": {
-      "events": 2,
-      "withImage": 2,
+      "events": 1,
+      "withImage": 1,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 1
     },
     "gagarin-calendar": {
-      "events": 22,
-      "withImage": 22,
+      "events": 21,
+      "withImage": 21,
       "withoutImage": 0,
-      "greekEvents": 22
+      "greekEvents": 21
     },
     "more": {
-      "events": 313,
-      "withImage": 313,
+      "events": 314,
+      "withImage": 314,
       "withoutImage": 0,
-      "greekEvents": 313
+      "greekEvents": 314
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1126,
-      "withImage": 411,
-      "withoutImage": 715,
+      "events": 1113,
+      "withImage": 406,
+      "withoutImage": 707,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 62,
-      "withImage": 14,
-      "withoutImage": 48,
-      "greekEvents": 62
+      "events": 58,
+      "withImage": 11,
+      "withoutImage": 47,
+      "greekEvents": 58
     },
     "venue-official": {
       "events": 294,
-      "withImage": 290,
-      "withoutImage": 4,
+      "withImage": 289,
+      "withoutImage": 5,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 22,
-      "withImage": 22,
+      "published": 21,
+      "withImage": 21,
       "warning": null
     },
     "floyd-calendar": {
@@ -98,8 +98,8 @@
       "warning": null
     },
     "fuzzclub-calendar": {
-      "published": 2,
-      "withImage": 2,
+      "published": 1,
+      "withImage": 1,
       "warning": null
     },
     "anclub-index": {
@@ -114,7 +114,6 @@
       "events": 30,
       "withImage": 29,
       "sources": [
-        "rocking",
         "anclub-index",
         "more"
       ]
@@ -125,12 +124,13 @@
       "withImage": 23,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
       ]
     },
     {
       "name": "Το Τρένο Στο Ρουφ",
-      "events": 19,
+      "events": 18,
       "withImage": 0,
       "sources": [
         "rocking"
@@ -145,9 +145,17 @@
       ]
     },
     {
-      "name": "Fuzz Club",
+      "name": "ΙΛΙΟΝ Plus",
       "events": 14,
-      "withImage": 13,
+      "withImage": 14,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Fuzz Club",
+      "events": 13,
+      "withImage": 12,
       "sources": [
         "fuzzclub-calendar",
         "more",
@@ -155,15 +163,7 @@
       ]
     },
     {
-      "name": "gazarte",
-      "events": 13,
-      "withImage": 13,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "ΙΛΙΟΝ Plus",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
       "events": 13,
       "withImage": 13,
       "sources": [
@@ -179,7 +179,7 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "name": "gazarte",
       "events": 12,
       "withImage": 12,
       "sources": [
@@ -206,14 +206,6 @@
       "name": "Klakaz",
       "events": 10,
       "withImage": 10,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Death Disco",
-      "events": 9,
-      "withImage": 9,
       "sources": [
         "more"
       ]
@@ -252,9 +244,41 @@
       ]
     },
     {
-      "name": "Half Note Jazz Club",
+      "name": "Death Disco",
+      "events": 8,
+      "withImage": 8,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
       "events": 7,
       "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "ARCH",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "AUX CLUB",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Half Note Jazz Club",
+      "events": 6,
+      "withImage": 6,
       "sources": [
         "more"
       ]
@@ -300,30 +324,6 @@
       ]
     },
     {
-      "name": "ARCH",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "AUX CLUB",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
-      "events": 5,
-      "withImage": 5,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Stage7",
       "events": 5,
       "withImage": 5,
@@ -348,27 +348,19 @@
       ]
     },
     {
+      "name": "Universe | S-2000",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Principal Club Theater: Mylos Area",
       "events": 5,
       "withImage": 2,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "Κύτταρο",
-      "events": 4,
-      "withImage": 2,
-      "sources": [
-        "rocking"
-      ]
-    },
-    {
-      "name": "MIKRI SKINI - Mikri Skini",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -388,7 +380,7 @@
       ]
     },
     {
-      "name": "Universe | S-2000",
+      "name": "MIKRI SKINI - Mikri Skini",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -399,14 +391,6 @@
       "name": "ROHAS ATHENS LIVE STAGE",
       "events": 4,
       "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Royal Theater",
-      "events": 3,
-      "withImage": 3,
       "sources": [
         "more"
       ]
@@ -434,12 +418,28 @@
       "sources": [
         "more"
       ]
+    },
+    {
+      "name": "Telekom Center Athens",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Gagarin 205 Live Music Space",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
     }
   ],
   "venueWarnings": {
     "gagarin": "",
     "floyd": "",
-    "fuzz": "",
+    "fuzz": "Invalid Fuzz iCalendar feed",
     "anclub": ""
   },
   "technopolisMusic": {

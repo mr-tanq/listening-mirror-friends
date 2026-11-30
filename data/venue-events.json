@@ -344,7 +344,7 @@
           }
         },
         "https://bibelot.net/programma/the-wanderers/": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://bibelot.net/programma/the-wanderers/",
             "title": "The Wanderers: Elvis Birthday Bash",
@@ -454,9 +454,23 @@
             "cancelled": false,
             "via": "text-date+opengraph"
           }
+        },
+        "https://bibelot.net/programma/daredevils-zing-nederlands-met-me-2/": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://bibelot.net/programma/daredevils-zing-nederlands-met-me-2/",
+            "title": "Daredevils - Zing Nederlands Met Me",
+            "performers": [],
+            "date": "2027-01-23",
+            "startDate": "2027-01-23",
+            "venueName": "",
+            "image": "https://bibelot.net/wp-content/uploads/2025/12/Daredevils-banner-Bibelot.jpg",
+            "cancelled": false,
+            "via": "text-date+opengraph"
+          }
         }
       },
-      "listedAt": "2026-11-29"
+      "listedAt": "2026-11-30"
     },
     "vera": {
       "access": {
@@ -1228,7 +1242,7 @@
           "event": null
         }
       },
-      "listedAt": "2026-11-29"
+      "listedAt": "2026-11-30"
     },
     "effenaar": {
       "access": {
@@ -1553,20 +1567,6 @@
             "startDate": "2027-04-25T19:00:00+01:00",
             "venueName": "Grote zaal",
             "image": "https://d12y285rxlbnxt.cloudfront.net/styles/1400w/s3/2026-11/Suicide%20Silence%20%E2%80%93%20Square%20afbeelding%20only.png?itok=xr82sJWI",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.effenaar.nl/agenda/bezerkus-bingo-2": {
-          "checkedAt": "2026-11-26",
-          "event": {
-            "url": "https://www.effenaar.nl/agenda/bezerkus-bingo-2",
-            "title": "Bezerkus Bingo",
-            "performers": [],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T15:00:00+01:00",
-            "venueName": "Kleine Zaal",
-            "image": "https://d12y285rxlbnxt.cloudfront.net/2026-09/%20%E2%80%93%201920x1080%20WebsiteBezerkus.png",
             "cancelled": false,
             "via": "json-ld"
           }
@@ -2484,7 +2484,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/dj-potato-2": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.effenaar.nl/agenda/dj-potato-2",
             "title": "DJ Potato",
@@ -2734,9 +2734,23 @@
             "cancelled": false,
             "via": "json-ld"
           }
+        },
+        "https://www.effenaar.nl/agenda/istist-30apr": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.effenaar.nl/agenda/istist-30apr",
+            "title": "IST IST",
+            "performers": [],
+            "date": "2027-04-30",
+            "startDate": "2027-04-30T20:15:00+01:00",
+            "venueName": "Grote zaal",
+            "image": "https://d12y285rxlbnxt.cloudfront.net/2026-11/IST%20IST%20%E2%80%93%201920x1080%20Website.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
         }
       },
-      "listedAt": "2026-11-29"
+      "listedAt": "2026-11-30"
     },
     "patronaat": {
       "access": {
@@ -4926,34 +4940,6 @@
             "via": "json-ld"
           }
         },
-        "https://www.paard.nl/event/gallowstreet-5/": {
-          "checkedAt": "2026-11-22",
-          "event": {
-            "url": "https://www.paard.nl/event/gallowstreet-5/",
-            "title": "GALLOWSTREET",
-            "performers": [],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T19:30",
-            "venueName": "Kleine Zaal",
-            "image": "https://www.paard.nl/wp-content/uploads/2026/04/PRDps_Mailheader-GALLOWSTREET.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.paard.nl/event/gallowstreet-6/": {
-          "checkedAt": "2026-11-22",
-          "event": {
-            "url": "https://www.paard.nl/event/gallowstreet-6/",
-            "title": "GALLOWSTREET",
-            "performers": [],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T19:30",
-            "venueName": "Kleine Zaal",
-            "image": "https://www.paard.nl/wp-content/uploads/2026/04/PRDps_Mailheader-GALLOWSTREET.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
         "https://www.paard.nl/event/thee-marloes-2/": {
           "checkedAt": "2026-11-05",
           "event": {
@@ -5053,7 +5039,7 @@
           }
         },
         "https://www.paard.nl/event/another-taste/": {
-          "checkedAt": "2026-11-05",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paard.nl/event/another-taste/",
             "title": "ANOTHER TASTE",
@@ -5067,7 +5053,7 @@
           }
         },
         "https://www.paard.nl/event/another-taste-2/": {
-          "checkedAt": "2026-11-05",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paard.nl/event/another-taste-2/",
             "title": "ANOTHER TASTE",
@@ -6705,7 +6691,7 @@
           }
         }
       },
-      "listedAt": "2026-11-29"
+      "listedAt": "2026-11-30"
     },
     "013": {
       "access": {
@@ -6713,22 +6699,6 @@
         "deniedUntil": "2026-11-24"
       },
       "pages": {
-        "https://www.013.nl/programma/128241/sevendust": {
-          "checkedAt": "2026-11-24",
-          "event": {
-            "url": "https://www.013.nl/programma/128241/sevendust",
-            "title": "Sevendust",
-            "performers": [
-              "Sevendust"
-            ],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T20:00:00+01:00",
-            "venueName": "Poppodium 013 - Next",
-            "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Janus-Music-Mgmt-Sevendust13840-Edit.jpg?mtime=1775801932",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
         "https://www.013.nl/programma/126271/portugal-the-man": {
           "checkedAt": "2026-11-24",
           "event": {
@@ -7205,22 +7175,6 @@
             "startDate": "2027-02-26T20:00:00+01:00",
             "venueName": "Poppodium 013 - Main",
             "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Screenshot-2026-09-17-at-13.03.34.png?mtime=1789643183",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.013.nl/programma/138201/coilguns": {
-          "checkedAt": "2026-11-25",
-          "event": {
-            "url": "https://www.013.nl/programma/138201/coilguns",
-            "title": "Coilguns",
-            "performers": [
-              "Coilguns"
-            ],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T20:45:00+01:00",
-            "venueName": "Little Devil",
-            "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Coilguns2025_HiRes_AFord-1.jpg?mtime=1780474265",
             "cancelled": false,
             "via": "json-ld"
           }
@@ -8920,9 +8874,25 @@
             "cancelled": false,
             "via": "json-ld"
           }
+        },
+        "https://www.013.nl/programma/163996/jett-rebel": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.013.nl/programma/163996/jett-rebel",
+            "title": "Jett Rebel",
+            "performers": [
+              "Jett Rebel"
+            ],
+            "date": "2027-04-22",
+            "startDate": "2027-04-22T20:00:00+02:00",
+            "venueName": "Poppodium 013 - Next",
+            "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/IMG_0648.jpeg?mtime=1795616458",
+            "cancelled": false,
+            "via": "json-ld"
+          }
         }
       },
-      "listedAt": "2026-11-29"
+      "listedAt": "2026-11-30"
     },
     "paradiso": {
       "access": {
@@ -10923,7 +10893,7 @@
           }
         },
         "https://www.paradiso.nl/programma/nik-west/2950057": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/nik-west/2950057",
             "title": "Nik West",
@@ -10939,7 +10909,7 @@
           }
         },
         "https://www.paradiso.nl/programma/kingongolo-kiniata/2949586": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/kingongolo-kiniata/2949586",
             "title": "Kin'Gongolo Kiniata",
@@ -10971,7 +10941,7 @@
           }
         },
         "https://www.paradiso.nl/programma/penelope-road/2947355": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/penelope-road/2947355",
             "title": "Penelope Road",
@@ -11005,7 +10975,7 @@
           }
         },
         "https://www.paradiso.nl/programma/berre/2949060": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/berre/2949060",
             "title": "Berre",
@@ -11021,7 +10991,7 @@
           }
         },
         "https://www.paradiso.nl/programma/absynthe-minded/2948136": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/absynthe-minded/2948136",
             "title": "Absynthe Minded",
@@ -11037,7 +11007,7 @@
           }
         },
         "https://www.paradiso.nl/programma/jgrrey/2949229": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/jgrrey/2949229",
             "title": "JGrrey",
@@ -11053,7 +11023,7 @@
           }
         },
         "https://www.paradiso.nl/programma/gio-dara/2947743": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/gio-dara/2947743",
             "title": "Gio Dara",
@@ -11117,7 +11087,7 @@
           }
         },
         "https://www.paradiso.nl/programma/dressed-like-boys/2939887": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/dressed-like-boys/2939887",
             "title": "Dressed Like Boys",
@@ -11133,7 +11103,7 @@
           }
         },
         "https://www.paradiso.nl/programma/jake-isaac/2948122": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/jake-isaac/2948122",
             "title": "Jake Isaac",
@@ -11149,7 +11119,7 @@
           }
         },
         "https://www.paradiso.nl/programma/osees/2942205": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/osees/2942205",
             "title": "Osees + DMBQ",
@@ -11165,7 +11135,7 @@
           }
         },
         "https://www.paradiso.nl/programma/mormor/2944399": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/mormor/2944399",
             "title": "MorMor",
@@ -11181,7 +11151,7 @@
           }
         },
         "https://www.paradiso.nl/programma/katherine-li/2948185": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/katherine-li/2948185",
             "title": "Katherine Li",
@@ -11308,7 +11278,7 @@
           }
         },
         "https://www.paradiso.nl/programma/florence-road/2933871": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/florence-road/2933871",
             "title": "Florence Road",
@@ -11354,7 +11324,7 @@
           }
         },
         "https://www.paradiso.nl/programma/booshle-g/2939428": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/booshle-g/2939428",
             "title": "Booshle G.",
@@ -11418,7 +11388,7 @@
           }
         },
         "https://www.paradiso.nl/programma/mattiel/2945035": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/mattiel/2945035",
             "title": "Mattiel",
@@ -11434,7 +11404,7 @@
           }
         },
         "https://www.paradiso.nl/programma/alfie-jukes/2946739": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/alfie-jukes/2946739",
             "title": "Alfie Jukes",
@@ -11503,7 +11473,7 @@
           }
         },
         "https://www.paradiso.nl/programma/mark-eitzel/2947216": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/mark-eitzel/2947216",
             "title": "Mark Eitzel",
@@ -11519,7 +11489,7 @@
           }
         },
         "https://www.paradiso.nl/programma/trentemoller/2856950": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/trentemoller/2856950",
             "title": "Trentemøller",
@@ -11535,7 +11505,7 @@
           }
         },
         "https://www.paradiso.nl/programma/rachel-chinouriri/2944842": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/rachel-chinouriri/2944842",
             "title": "Rachel Chinouriri",
@@ -11584,7 +11554,7 @@
           }
         },
         "https://www.paradiso.nl/programma/choir-choir-choir-presents-mamma-mia-an-epic-abba-sing-along/2945197": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/choir-choir-choir-presents-mamma-mia-an-epic-abba-sing-along/2945197",
             "title": "Choir! Choir! Choir! Presents: MAMMA MIA: An EPIC ABBA Sing-Along!",
@@ -11600,7 +11570,7 @@
           }
         },
         "https://www.paradiso.nl/programma/yendry/2941970": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/yendry/2941970",
             "title": "YEИDRY",
@@ -11632,7 +11602,7 @@
           }
         },
         "https://www.paradiso.nl/programma/charlotte-sands-satellite-tour-uk-europe-2027/2944208": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/charlotte-sands-satellite-tour-uk-europe-2027/2944208",
             "title": "Charlotte Sands: Satellite Tour UK & EUROPE 2027",
@@ -11664,7 +11634,7 @@
           }
         },
         "https://www.paradiso.nl/programma/bassolino/2945145": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/bassolino/2945145",
             "title": "Bassolino",
@@ -11680,7 +11650,7 @@
           }
         },
         "https://www.paradiso.nl/programma/alice-faye/2943760": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/alice-faye/2943760",
             "title": "Alice Faye",
@@ -11712,12 +11682,13 @@
           }
         },
         "https://www.paradiso.nl/programma/54-ultra/2935118": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/54-ultra/2935118",
             "title": "54 Ultra + feel trip",
             "performers": [
-              "54 Ultra"
+              "54 Ultra",
+              "feel trip"
             ],
             "date": "2027-02-18",
             "startDate": "2027-02-18T18:30:00+01:00",
@@ -11728,7 +11699,7 @@
           }
         },
         "https://www.paradiso.nl/programma/the-academic/2944421": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/the-academic/2944421",
             "title": "The Academic",
@@ -11744,7 +11715,7 @@
           }
         },
         "https://www.paradiso.nl/programma/jim-gardner/2936822": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/jim-gardner/2936822",
             "title": "Jim Gardner",
@@ -11760,7 +11731,7 @@
           }
         },
         "https://www.paradiso.nl/programma/boy-in-space/2938872": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/boy-in-space/2938872",
             "title": "Boy In Space",
@@ -11792,7 +11763,7 @@
           }
         },
         "https://www.paradiso.nl/programma/django-django/2943705": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/django-django/2943705",
             "title": "Django Django",
@@ -11808,7 +11779,7 @@
           }
         },
         "https://www.paradiso.nl/programma/la-priest/2944131": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/la-priest/2944131",
             "title": "LA Priest",
@@ -11824,7 +11795,7 @@
           }
         },
         "https://www.paradiso.nl/programma/marika-hackman/2944347": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/marika-hackman/2944347",
             "title": "Marika Hackman",
@@ -11910,15 +11881,15 @@
           }
         },
         "https://www.paradiso.nl/programma/dummy/2943754": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/dummy/2943754",
-            "title": "Dummy",
+            "title": "Dummy + From 2",
             "performers": [
               "Dummy"
             ],
             "date": "2027-02-03",
-            "startDate": "2027-02-03T19:30:00+01:00",
+            "startDate": "2027-02-03T18:30:00+01:00",
             "venueName": "Tolhuistuin",
             "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/6ba5c86f_015A4533-1791879254.jpg",
             "cancelled": false,
@@ -12876,7 +12847,7 @@
           }
         },
         "https://www.paradiso.nl/programma/fiep-famous-thoughts-tour/2942879": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/fiep-famous-thoughts-tour/2942879",
             "title": "FIEP - Famous Thoughts Tour",
@@ -12940,7 +12911,7 @@
           }
         },
         "https://www.paradiso.nl/programma/joy-oladokun/2938675": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/joy-oladokun/2938675",
             "title": "Joy Oladokun",
@@ -13577,7 +13548,7 @@
           }
         },
         "https://www.paradiso.nl/programma/rodrigo-y-gabriela/2895335": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/rodrigo-y-gabriela/2895335",
             "title": "Rodrigo y Gabriela",
@@ -13912,7 +13883,7 @@
           }
         },
         "https://www.paradiso.nl/programma/basht/2932092": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/basht/2932092",
             "title": "Basht.",
@@ -13928,7 +13899,7 @@
           }
         },
         "https://www.paradiso.nl/programma/fata-morgana/2953105": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/fata-morgana/2953105",
             "title": "Fata Morgana",
@@ -13944,7 +13915,7 @@
           }
         },
         "https://www.paradiso.nl/programma/mr-cutts/2952988": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/mr-cutts/2952988",
             "title": "Mr Cutts",
@@ -13960,7 +13931,7 @@
           }
         },
         "https://www.paradiso.nl/programma/ely-oaks/2950569": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/ely-oaks/2950569",
             "title": "Ely Oaks",
@@ -13976,7 +13947,7 @@
           }
         },
         "https://www.paradiso.nl/programma/wishy/2951061": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/wishy/2951061",
             "title": "Wishy",
@@ -14264,7 +14235,7 @@
           }
         },
         "https://www.paradiso.nl/programma/sofy/2954035": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/sofy/2954035",
             "title": "SOFY",
@@ -14280,7 +14251,7 @@
           }
         },
         "https://www.paradiso.nl/programma/whethan/2953036": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/whethan/2953036",
             "title": "Whethan",
@@ -14715,7 +14686,7 @@
           }
         },
         "https://www.paradiso.nl/programma/thijs-veldhuis/2957073": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/thijs-veldhuis/2957073",
             "title": "Thijs Veldhuis",
@@ -14731,7 +14702,7 @@
           }
         },
         "https://www.paradiso.nl/programma/harry-femer/2955719": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/harry-femer/2955719",
             "title": "Harry Femer",
@@ -14747,7 +14718,7 @@
           }
         },
         "https://www.paradiso.nl/programma/the-robert-cray-band/2956235": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/the-robert-cray-band/2956235",
             "title": "The Robert Cray Band",
@@ -14763,7 +14734,7 @@
           }
         },
         "https://www.paradiso.nl/programma/kaya-maartje/2955146": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/kaya-maartje/2955146",
             "title": "Kaya + Maartje",
@@ -14780,7 +14751,7 @@
           }
         },
         "https://www.paradiso.nl/programma/sdf-presents-super-sonic-jam/2955590": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/sdf-presents-super-sonic-jam/2955590",
             "title": "SDF presents Super-Sonic Jam",
@@ -14794,7 +14765,7 @@
           }
         },
         "https://www.paradiso.nl/programma/hiphop-forever-2027/2955586": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/hiphop-forever-2027/2955586",
             "title": "Hiphop Forever 2027",
@@ -14808,7 +14779,7 @@
           }
         },
         "https://www.paradiso.nl/programma/house-dance-forever-2027/2955582": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/house-dance-forever-2027/2955582",
             "title": "House Dance Forever 2027",
@@ -14822,7 +14793,7 @@
           }
         },
         "https://www.paradiso.nl/programma/mula/2956522": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/mula/2956522",
             "title": "Mula",
@@ -14836,7 +14807,7 @@
           }
         },
         "https://www.paradiso.nl/programma/collect200/2952137": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.paradiso.nl/programma/collect200/2952137",
             "title": "Collect200",
@@ -14943,37 +14914,6 @@
             "via": "json-ld"
           }
         },
-        "https://www.paradiso.nl/programma/druk-2026/2843536": {
-          "checkedAt": "2026-11-25",
-          "event": {
-            "url": "https://www.paradiso.nl/programma/druk-2026/2843536",
-            "title": "DRUK 2026",
-            "performers": [],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T11:00:00+01:00",
-            "venueName": "Paradiso",
-            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Website-banner-DRUK-2026-Large.jpeg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.paradiso.nl/programma/mt-jones/2890460": {
-          "checkedAt": "2026-11-25",
-          "event": {
-            "url": "https://www.paradiso.nl/programma/mt-jones/2890460",
-            "title": "MT Jones + Kat Eaton",
-            "performers": [
-              "MT Jones",
-              "Kat Eaton"
-            ],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T19:00:00+01:00",
-            "venueName": "Bitterzoet",
-            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/MT_Jones%C2%A9DHB-1777987456.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
         "https://www.paradiso.nl/programma/luna/2958089": {
           "checkedAt": "2026-11-25",
           "event": {
@@ -15053,38 +14993,6 @@
             "startDate": "2027-05-29T21:59:00+02:00",
             "venueName": "Paradiso",
             "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/press-klein-1795524201.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.paradiso.nl/programma/the-veils/2838081": {
-          "checkedAt": "2026-11-26",
-          "event": {
-            "url": "https://www.paradiso.nl/programma/the-veils/2838081",
-            "title": "The Veils + Anthonie Tonnon",
-            "performers": [
-              "The Veils"
-            ],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T19:30:00+01:00",
-            "venueName": "Paradiso",
-            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/260127_TheVeils_0310_HighRes_2-credit-Frances-Carter-1.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.paradiso.nl/programma/spike-fuck/2915085": {
-          "checkedAt": "2026-11-26",
-          "event": {
-            "url": "https://www.paradiso.nl/programma/spike-fuck/2915085",
-            "title": "Spike Fuck",
-            "performers": [
-              "Spike Fuck"
-            ],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T20:00:00+01:00",
-            "venueName": "Paradiso",
-            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/LEAD-PRESS-SHOT-Spike-Fuck-2026-Dylan-Marriott-1793109572.jpg",
             "cancelled": false,
             "via": "json-ld"
           }
@@ -15201,22 +15109,6 @@
             "venueName": "Paradiso",
             "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Library-Card-1-%E2%80%93-Credit_-Kelly-Alexandre.jpg",
             "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.paradiso.nl/programma/mnek-the-bulldozer-tour/2906246": {
-          "checkedAt": "2026-11-28",
-          "event": {
-            "url": "https://www.paradiso.nl/programma/mnek-the-bulldozer-tour/2906246",
-            "title": "MNEK - THE!! BULLDOZER!! TOUR!!",
-            "performers": [
-              "MNEK"
-            ],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T19:30:00+01:00",
-            "venueName": "Tolhuistuin",
-            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/MNEK-REVERSE-Press-Image-1783067705.jpg",
-            "cancelled": true,
             "via": "json-ld"
           }
         },
@@ -15558,9 +15450,184 @@
             "cancelled": false,
             "via": "json-ld"
           }
+        },
+        "https://www.paradiso.nl/programma/downtown-boys/2908360": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/downtown-boys/2908360",
+            "title": "Downtown Boys",
+            "performers": [
+              "Downtown Boys"
+            ],
+            "date": "2026-12-04",
+            "startDate": "2026-12-04T21:00:00+01:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/downtownboys-2026-promo-01-naomiyang-2000x1600-300.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/riria/2935881": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/riria/2935881",
+            "title": "Riria presents FLOATING",
+            "performers": [
+              "riria",
+              "More TBA"
+            ],
+            "date": "2026-12-04",
+            "startDate": "2026-12-04T22:59:00+01:00",
+            "venueName": "Parallel",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/774719396_18619939300003172_7734898052450743868_n.jpeg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/mama-africa/2940689": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/mama-africa/2940689",
+            "title": "Mama Africa",
+            "performers": [],
+            "date": "2026-12-04",
+            "startDate": "2026-12-04T22:59:00+01:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Mama-Africa-Paradiso-Amsterdam-Banner-1920-x-1792657678.png",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/parafanalia-vintagemarkt/2947758": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/parafanalia-vintagemarkt/2947758",
+            "title": "Parafanalia Vintagemarkt",
+            "performers": [
+              "Parafanalia"
+            ],
+            "date": "2026-12-05",
+            "startDate": "2026-12-05T10:00:00+01:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/BANNER-WEBSITE-@-PARAFANALIA.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/sarah-julia/2876921": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/sarah-julia/2876921",
+            "title": "Sarah Julia + FEMI",
+            "performers": [
+              "Sarah Julia"
+            ],
+            "date": "2026-12-05",
+            "startDate": "2026-12-05T18:30:00+01:00",
+            "venueName": "Tolhuistuin",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/f003a92e_SJ-main2026-credits-EricaSnyder-1776101179.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/cloudy-june-berlin-melancholia-tour/2959116": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/cloudy-june-berlin-melancholia-tour/2959116",
+            "title": "Cloudy June - Berlin Melancholia Tour",
+            "performers": [
+              "Cloudy June"
+            ],
+            "date": "2027-12-02",
+            "startDate": "2027-12-02T18:30:00+01:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Cloudy_June_4500px_by_Jule_Mehrhoff-1796032855.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/community-awards/2959743": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/community-awards/2959743",
+            "title": "Community Awards",
+            "performers": [
+              "TBA"
+            ],
+            "date": "2027-01-20",
+            "startDate": "2027-01-20T18:00:00+01:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/AWOL_Community-Awards-2027_Banner-1796051100.png",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/angus-julia-stone/2958974": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/angus-julia-stone/2958974",
+            "title": "Angus & Julia Stone",
+            "performers": [
+              "Angus & Julia Stone"
+            ],
+            "date": "2027-07-06",
+            "startDate": "2027-07-06T18:30:00+02:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/angusjuliastone-1795796221.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/angus-julia-stone/2958978": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/angus-julia-stone/2958978",
+            "title": "Angus & Julia Stone",
+            "performers": [
+              "Angus & Julia Stone"
+            ],
+            "date": "2027-07-07",
+            "startDate": "2027-07-07T18:30:00+02:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/angusjuliastone-1795796221.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/ginton/2956214": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/ginton/2956214",
+            "title": "Ginton",
+            "performers": [
+              "Ginton"
+            ],
+            "date": "2027-05-07",
+            "startDate": "2027-05-07T18:00:00+02:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/ginton-press-klein-1795096894.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/stay-away-from-dante/2958726": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/stay-away-from-dante/2958726",
+            "title": "stay away from dante!",
+            "performers": [
+              "stay away from dante!"
+            ],
+            "date": "2027-03-27",
+            "startDate": "2027-03-27T19:30:00+01:00",
+            "venueName": "Tolhuistuin",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/stay-away-from-dante-2027.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
         }
       },
-      "listedAt": "2026-11-29"
+      "listedAt": "2026-11-30"
     },
     "doornroosje": {
       "access": {
@@ -15579,38 +15646,6 @@
             "startDate": "2026-12-03T20:00:00+00:00",
             "venueName": "Doornroosje - Paarse zaal",
             "image": "https://www.doornroosje.nl/app/uploads/2026/03/20261203-kids-With-Buns-WEB2-1200x630.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.doornroosje.nl/event/mental-cruelty/": {
-          "checkedAt": "2026-11-26",
-          "event": {
-            "url": "https://www.doornroosje.nl/event/mental-cruelty/",
-            "title": "Mental Cruelty + Ov Sulfur + Extermination Dismemberment",
-            "performers": [
-              "Mental Cruelty + Ov Sulfur + Extermination Dismemberment"
-            ],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T19:00:00+00:00",
-            "venueName": "Doornroosje - Paarse zaal",
-            "image": "https://www.doornroosje.nl/app/uploads/2026/05/Mental-Cruelty-1200x630.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.doornroosje.nl/event/davina-michelle-3/": {
-          "checkedAt": "2026-11-26",
-          "event": {
-            "url": "https://www.doornroosje.nl/event/davina-michelle-3/",
-            "title": "Davina Michelle",
-            "performers": [
-              "Davina Michelle"
-            ],
-            "date": "2026-11-29",
-            "startDate": "2026-11-29T19:45:00+00:00",
-            "venueName": "Doornroosje - Rode zaal",
-            "image": "https://www.doornroosje.nl/app/uploads/2026/02/Davina-WEB-1200x630.jpg",
             "cancelled": false,
             "via": "json-ld"
           }
@@ -17980,7 +18015,7 @@
           }
         },
         "https://www.doornroosje.nl/event/house-classix-9/": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.doornroosje.nl/event/house-classix-9/",
             "title": "House Classix",
@@ -17996,7 +18031,7 @@
           }
         },
         "https://www.doornroosje.nl/event/basht/": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.doornroosje.nl/event/basht/",
             "title": "Basht.",
@@ -18012,7 +18047,7 @@
           }
         },
         "https://www.doornroosje.nl/event/jake-vaadeland-2/": {
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-11-30",
           "event": {
             "url": "https://www.doornroosje.nl/event/jake-vaadeland-2/",
             "title": "Jake Vaadeland",
@@ -18394,9 +18429,25 @@
             "cancelled": false,
             "via": "json-ld"
           }
+        },
+        "https://www.doornroosje.nl/event/jett-rebel-13/": {
+          "checkedAt": "2026-11-30",
+          "event": {
+            "url": "https://www.doornroosje.nl/event/jett-rebel-13/",
+            "title": "Jett Rebel",
+            "performers": [
+              "Jett Rebel"
+            ],
+            "date": "2027-04-29",
+            "startDate": "2027-04-29T20:15:00+00:00",
+            "venueName": "Doornroosje - Rode zaal",
+            "image": "https://www.doornroosje.nl/app/uploads/2026/11/WEB-foto-14-1088x630.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
         }
       },
-      "listedAt": "2026-11-29"
+      "listedAt": "2026-11-30"
     }
   }
 }

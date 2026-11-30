@@ -1114,10 +1114,6 @@
       "retryAfter": "2026-12-06",
       "reason": "not-found"
     },
-    "def brittneysgat": {
-      "retryAfter": "2026-12-08",
-      "reason": "not-found"
-    },
     "the hillbilly moonshiners": {
       "retryAfter": "2026-12-21",
       "reason": "identified-without-free-photo"
@@ -1186,14 +1182,6 @@
       "retryAfter": "2026-12-12",
       "reason": "not-found"
     },
-    "cora kemperman": {
-      "retryAfter": "2026-12-18",
-      "reason": "not-found"
-    },
-    "paradox jazz orchestra": {
-      "retryAfter": "2027-01-02",
-      "reason": "identified-without-free-photo"
-    },
     "haunt me": {
       "retryAfter": "2027-01-02",
       "reason": "identified-without-free-photo"
@@ -1229,6 +1217,10 @@
     "sunset session by lien pisters": {
       "retryAfter": "2026-12-29",
       "reason": "not-found"
+    },
+    "gotts street park": {
+      "retryAfter": "2026-12-02",
+      "reason": "HTTP 503"
     }
   }
 }

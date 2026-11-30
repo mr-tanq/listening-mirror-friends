@@ -7924,7 +7924,7 @@
         "text": "Photo: heather-c / Wikimedia · CC BY-SA 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Otis_Gibbs_2009_(cropped).jpg"
       },
-      "checkedAt": "2026-11-29T14:24:37.672Z"
+      "checkedAt": "2026-11-30T17:08:26.857Z"
     },
     "rymden": {
       "name": "Rymden",
@@ -7936,7 +7936,7 @@
         "text": "Photo: Tore Sætre / Wikimedia · CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Rymden_Oslo_Jazzfestival_2024_(181721).jpg"
       },
-      "checkedAt": "2026-11-29T14:24:37.672Z"
+      "checkedAt": "2026-11-30T17:08:26.857Z"
     },
     "whitechapel": {
       "name": "Whitechapel",
@@ -7956,7 +7956,7 @@
         "text": "Photo: Abbi London / Wikimedia · CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Whitechapel_(c)abbilondon.jpg"
       },
-      "checkedAt": "2026-11-29T14:24:37.672Z"
+      "checkedAt": "2026-11-30T17:08:26.857Z"
     },
     "the bootleg beatles": {
       "name": "The Bootleg Beatles",
@@ -7968,7 +7968,7 @@
         "text": "Photo: TROS / Wikimedia · CC BY-SA 3.0 NL",
         "url": "https://commons.wikimedia.org/wiki/File:The_Bootleg_Beatles.jpg"
       },
-      "checkedAt": "2026-11-29T14:24:37.672Z"
+      "checkedAt": "2026-11-30T17:08:26.857Z"
     },
     "ayra starr": {
       "name": "Ayra Starr",
@@ -13085,6 +13085,77 @@
       },
       "wikidata": "Q109580780",
       "checkedAt": "2026-11-29T14:24:20.907Z"
+    },
+    "bob doug": {
+      "name": "Bob Doug",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/183606d6c4f813962d099079278ddcdc/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 5063429,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/5063429",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/5063429"
+      },
+      "checkedAt": "2026-11-30T17:07:50.581Z"
+    },
+    "erika vikman": {
+      "name": "Erika Vikman",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/5e4ab728b5a9313dffa3786b1337add9/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 5375675,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/5375675",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/5375675"
+      },
+      "checkedAt": "2026-11-30T17:07:51.293Z"
+    },
+    "ex re": {
+      "name": "Ex:Re",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/55ef620fddce03de5cab30aeddcbdb85/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 53867322,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/53867322",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/53867322"
+      },
+      "checkedAt": "2026-11-30T17:07:51.814Z"
+    },
+    "sam quealy": {
+      "name": "Sam Quealy",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/fb2326bcf52b3ed85e23301f3809fbae/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 133632762,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/133632762",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/133632762"
+      },
+      "checkedAt": "2026-11-30T17:07:52.675Z"
+    },
+    "sasha keable": {
+      "name": "Sasha Keable",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/ee0d51bb7821708b7a91482004d9c95f/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 4750386,
+      "matchedBy": "wikidata-p2722",
+      "sourceUrl": "https://www.deezer.com/artist/4750386",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/4750386"
+      },
+      "wikidata": "Q16745366",
+      "checkedAt": "2026-11-30T17:08:10.404Z"
     }
   },
   "attempted": {
@@ -13132,11 +13203,6 @@
         269270972,
         48963691
       ]
-    },
-    "def brittneysgat": {
-      "retryAfter": "2026-12-12",
-      "reason": "not-found",
-      "urgentRetried": true
     },
     "acindc": {
       "retryAfter": "2026-12-05",
@@ -14051,15 +14117,6 @@
       "retryAfter": "2026-12-08",
       "reason": "album-cover-as-portrait"
     },
-    "cora kemperman": {
-      "retryAfter": "2026-12-15",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "paradox jazz orchestra": {
-      "retryAfter": "2026-12-08",
-      "reason": "album-cover-as-portrait"
-    },
     "erkan ogur": {
       "retryAfter": "2027-01-07",
       "reason": "ambiguous-same-name",
@@ -14080,21 +14137,6 @@
       "reason": "no-photo",
       "deezerCandidates": [
         13444319
-      ]
-    },
-    "de schuurmachines": {
-      "retryAfter": "2026-12-15",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "james carter": {
-      "retryAfter": "2027-01-07",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        14896,
-        12977933,
-        66895592,
-        282721561
       ]
     },
     "ismail hakkı demircioglu masters of anatolia": {
@@ -14246,14 +14288,6 @@
       "reason": "not-found",
       "urgentRetried": true
     },
-    "praying mantis": {
-      "retryAfter": "2027-01-08",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        300250,
-        12246116
-      ]
-    },
     "ao": {
       "retryAfter": "2027-01-08",
       "reason": "ambiguous-same-name",
@@ -14263,10 +14297,6 @@
         280216831,
         202150047
       ]
-    },
-    "luup": {
-      "retryAfter": "2026-12-09",
-      "reason": "album-cover-as-portrait"
     },
     "οχι πια δακρυα α επιθετη": {
       "retryAfter": "2026-12-26",
@@ -14339,31 +14369,6 @@
     },
     "patriarkh pl": {
       "retryAfter": "2026-12-18",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "bezerkus bingo": {
-      "retryAfter": "2026-12-19",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "sbp4": {
-      "retryAfter": "2026-12-19",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "αινιγμα": {
-      "retryAfter": "2026-12-19",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "ζωη τηγανουρια": {
-      "retryAfter": "2026-12-19",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "ιουλια καραπατακη": {
-      "retryAfter": "2026-12-19",
       "reason": "not-found",
       "urgentRetried": true
     },
@@ -14634,20 +14639,24 @@
       "urgentRetried": true
     },
     "δημητρης μητσοτακης": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "σκιαχτρο": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "back to the disco": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "bad bunny party athens": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "danae": {
       "retryAfter": "2027-01-08",
@@ -14680,8 +14689,9 @@
       ]
     },
     "gezellige clubtempo xxl 2026": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "iconic": {
       "retryAfter": "2027-01-08",
@@ -15919,17 +15929,6 @@
         301841121
       ]
     },
-    "mosaic": {
-      "retryAfter": "2027-01-09",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        156694872,
-        403525202,
-        582267,
-        271362762,
-        72390252
-      ]
-    },
     "ζηνα ασλανιδου σαμολης στο christmas theater": {
       "retryAfter": "2026-12-20",
       "reason": "not-found",
@@ -16037,15 +16036,6 @@
     "the brunnsvick sounds": {
       "retryAfter": "2026-12-10",
       "reason": "not-found"
-    },
-    "serve": {
-      "retryAfter": "2027-01-09",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        191530147,
-        373716641,
-        9449164
-      ]
     },
     "sanoya": {
       "retryAfter": "2026-12-10",
@@ -16245,12 +16235,14 @@
       "urgentRetried": true
     },
     "κωστας τουρνας διονυσης τσακνης": {
-      "retryAfter": "2026-12-11",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "φροσω στυλιανου": {
-      "retryAfter": "2026-12-11",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "μπιγαλης": {
       "retryAfter": "2026-12-11",
@@ -16464,8 +16456,9 @@
       "urgentRetried": true
     },
     "ο κηπος του lionder": {
-      "retryAfter": "2026-12-14",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "χριστουγεννιατικο ρεβεγιον χατζηνασιος": {
       "retryAfter": "2026-12-14",
@@ -16575,8 +16568,9 @@
       "urgentRetried": true
     },
     "ληδα χαλκιαδακη": {
-      "retryAfter": "2026-12-16",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "xrs": {
       "retryAfter": "2027-01-15",
@@ -16743,8 +16737,9 @@
       "urgentRetried": true
     },
     "cinemusic": {
-      "retryAfter": "2026-12-18",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "dalkance live θεσσαλονικη μικρη σκηνη": {
       "retryAfter": "2026-12-18",
@@ -17135,11 +17130,6 @@
         412888591
       ]
     },
-    "γιαγκινηδες": {
-      "retryAfter": "2026-12-23",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
     "δημητρης ζερβουδακης": {
       "retryAfter": "2026-12-23",
       "reason": "not-found",
@@ -17359,11 +17349,6 @@
       "reason": "not-found",
       "urgentRetried": true
     },
-    "εργοταξιο": {
-      "retryAfter": "2026-12-25",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
     "veslemes x trichromi at klakaz": {
       "retryAfter": "2026-12-24",
       "reason": "not-found"
@@ -17521,8 +17506,9 @@
       "urgentRetried": true
     },
     "βασιλης καζουλλης": {
-      "retryAfter": "2026-12-25",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "παναγιωτης μπερλης διαφανα κρινα x epafis": {
       "retryAfter": "2026-12-25",
@@ -17599,14 +17585,6 @@
       "reason": "not-found",
       "urgentRetried": true
     },
-    "louis cole": {
-      "retryAfter": "2027-01-25",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        5084475,
-        144833042
-      ]
-    },
     "no screaming at pigeons": {
       "retryAfter": "2026-12-26",
       "reason": "not-found"
@@ -17668,16 +17646,6 @@
     "metropole orkest african symphony": {
       "retryAfter": "2026-12-26",
       "reason": "not-found"
-    },
-    "asmosis quartet at reei music sessions": {
-      "retryAfter": "2026-12-27",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "druk 2026": {
-      "retryAfter": "2026-12-27",
-      "reason": "not-found",
-      "urgentRetried": true
     },
     "στη μπουζου του παραδεισου": {
       "retryAfter": "2026-12-27",
@@ -17929,8 +17897,9 @@
       "urgentRetried": true
     },
     "λευτερης πλιατσικας": {
-      "retryAfter": "2026-12-28",
-      "reason": "not-found"
+      "retryAfter": "2026-12-30",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "sintis allis": {
       "retryAfter": "2026-12-28",
@@ -18025,10 +17994,6 @@
       "retryAfter": "2026-12-29",
       "reason": "album-cover-as-portrait"
     },
-    "μανωλης φαμελλος": {
-      "retryAfter": "2026-12-29",
-      "reason": "not-found"
-    },
     "hermann": {
       "retryAfter": "2027-01-28",
       "reason": "ambiguous-same-name",
@@ -18041,10 +18006,6 @@
       "retryAfter": "2026-12-29",
       "reason": "not-found"
     },
-    "δωρος δημοσθενους αναζητωντας το δικο μας γιαννη σπανο": {
-      "retryAfter": "2026-12-29",
-      "reason": "not-found"
-    },
     "karel": {
       "retryAfter": "2027-01-28",
       "reason": "ambiguous-same-name",
@@ -18052,6 +18013,69 @@
         4347184,
         14532819
       ]
+    },
+    "robben ford meets licks brains": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
+    },
+    "smote": {
+      "retryAfter": "2026-12-30",
+      "reason": "album-cover-as-portrait"
+    },
+    "the long walks": {
+      "retryAfter": "2026-12-30",
+      "reason": "no-photo",
+      "deezerCandidates": [
+        351426422
+      ]
+    },
+    "club kids": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
+    },
+    "babel θεσσαλονικη μικρη σκηνη": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
+    },
+    "γιαγκινηδες της νυχτας christmas edition": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
+    },
+    "coca cola supercan": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
+    },
+    "πες μου μια ιστορια": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
+    },
+    "the speakeasies swing band": {
+      "retryAfter": "2026-12-30",
+      "reason": "album-cover-as-portrait"
+    },
+    "χρονια που φευγουν τραγουδια που μενουν": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
+    },
+    "ath dnb unity": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
+    },
+    "διπλη παρουσιαση δισκου": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
+    },
+    "panx romana": {
+      "retryAfter": "2026-12-30",
+      "reason": "album-cover-as-portrait"
+    },
+    "kream in athens w": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
+    },
+    "κροταλιας": {
+      "retryAfter": "2026-12-30",
+      "reason": "not-found"
     }
   },
   "wikimediaAttempted": {
@@ -18146,11 +18170,6 @@
       "reason": "no-confirmed-musician"
     },
     "utrechtse meezingerij": {
-      "strategyVersion": 4,
-      "retryAfter": "2026-12-22",
-      "reason": "no-confirmed-musician"
-    },
-    "def brittneysgat": {
       "strategyVersion": 4,
       "retryAfter": "2026-12-22",
       "reason": "no-confirmed-musician"
@@ -18670,16 +18689,6 @@
       "retryAfter": "2026-12-23",
       "reason": "no-confirmed-musician"
     },
-    "cora kemperman": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-23",
-      "reason": "no-confirmed-musician"
-    },
-    "paradox jazz orchestra": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-23",
-      "reason": "no-confirmed-musician"
-    },
     "erkan ogur": {
       "strategyVersion": 8,
       "retryAfter": "2026-12-23",
@@ -18940,16 +18949,6 @@
       "retryAfter": "2026-12-23",
       "reason": "no-licensed-commons-photo"
     },
-    "de schuurmachines": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-23",
-      "reason": "no-confirmed-musician"
-    },
-    "james carter": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-02-06",
-      "reason": "ambiguous-musical-identity"
-    },
     "ismail hakkı demircioglu masters of anatolia": {
       "strategyVersion": 8,
       "retryAfter": "2026-12-23",
@@ -19085,11 +19084,6 @@
       "retryAfter": "2026-12-27",
       "reason": "no-confirmed-musician"
     },
-    "praying mantis": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-28",
-      "reason": "photo-license-or-size-rejected"
-    },
     "belle sebastian": {
       "strategyVersion": 8,
       "retryAfter": "2026-12-28",
@@ -19100,55 +19094,15 @@
       "retryAfter": "2026-12-29",
       "reason": "no-confirmed-musician"
     },
-    "luup": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-29",
-      "reason": "no-licensed-commons-photo"
-    },
     "patriarkh pl": {
       "strategyVersion": 8,
       "retryAfter": "2026-12-29",
-      "reason": "no-confirmed-musician"
-    },
-    "bezerkus bingo": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-30",
-      "reason": "no-confirmed-musician"
-    },
-    "mosaic": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-30",
-      "reason": "no-confirmed-musician"
-    },
-    "sbp4": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-30",
-      "reason": "no-confirmed-musician"
-    },
-    "αινιγμα": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-30",
-      "reason": "no-confirmed-musician"
-    },
-    "ζωη τηγανουρια": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-30",
-      "reason": "no-confirmed-musician"
-    },
-    "ιουλια καραπατακη": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-30",
       "reason": "no-confirmed-musician"
     },
     "patriarkh": {
       "strategyVersion": 8,
       "retryAfter": "2026-12-30",
       "reason": "photo-license-or-size-rejected"
-    },
-    "serve": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-30",
-      "reason": "no-confirmed-musician"
     },
     "tarja": {
       "strategyVersion": 8,
@@ -19760,11 +19714,6 @@
       "retryAfter": "2027-01-05",
       "reason": "no-confirmed-musician"
     },
-    "γιαγκινηδες": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-06",
-      "reason": "no-confirmed-musician"
-    },
     "δημητρης ζερβουδακης": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-06",
@@ -19980,11 +19929,6 @@
       "retryAfter": "2027-01-08",
       "reason": "no-confirmed-musician"
     },
-    "εργοταξιο": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-08",
-      "reason": "no-confirmed-musician"
-    },
     "sunset session by lien pisters": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-08",
@@ -20188,16 +20132,6 @@
     "only10s": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-09",
-      "reason": "no-confirmed-musician"
-    },
-    "asmosis quartet at reei music sessions": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-10",
-      "reason": "no-confirmed-musician"
-    },
-    "druk 2026": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-10",
       "reason": "no-confirmed-musician"
     },
     "στη μπουζου του παραδεισου": {
@@ -20530,11 +20464,6 @@
       "retryAfter": "2027-01-12",
       "reason": "no-confirmed-musician"
     },
-    "μανωλης φαμελλος": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-13",
-      "reason": "no-confirmed-musician"
-    },
     "hermann": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-13",
@@ -20546,11 +20475,6 @@
       "reason": "no-confirmed-musician"
     },
     "αν ακουσεις τα παιδια": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-13",
-      "reason": "no-confirmed-musician"
-    },
-    "δωρος δημοσθενους αναζητωντας το δικο μας γιαννη σπανο": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-13",
       "reason": "no-confirmed-musician"
@@ -20649,6 +20573,126 @@
       "strategyVersion": 8,
       "retryAfter": "2027-01-13",
       "reason": "no-confirmed-musician"
+    },
+    "club kids": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "babel θεσσαλονικη μικρη σκηνη": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "grigoris oikonomou": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "παυλος παυλιδης": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "γιαγκινηδες της νυχτας christmas edition": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "trentemoller": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "στραφι": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "coca cola supercan": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "pagan": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "αλεκος τσολακης": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "μανι μετα τα μεσανυχτα rematch": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "μανος πυροβολακης": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "μαρινα βολουδακη": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "μπλε 18 δεκεμβριου rohas athens": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "ντοπιο χαρντκορ": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "τα χαραματα ειναι δικα μας γ κωστογιωργης": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "ταξιδι raptrip gr εθισμος αθηνα πατρα": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "ταξιμια και αμανεδες": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "19 12": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "bloody hawk friends": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "bryan adams roll": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "de unie 2026": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "disco arabesquo": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
+    },
+    "electric velvet ii": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-14",
+      "reason": "no-confirmed-musician"
     }
   },
   "audioDbAttempted": {
@@ -20704,10 +20748,6 @@
     },
     "mono": {
       "retryAfter": "2027-02-08",
-      "reason": "artist-not-in-provider"
-    },
-    "paradox jazz orchestra": {
-      "retryAfter": "2027-02-16",
       "reason": "artist-not-in-provider"
     },
     "haunt me": {

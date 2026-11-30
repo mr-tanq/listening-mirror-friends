@@ -1,96 +1,64 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T14:30:22.950Z",
-  "catalogUpdatedAt": "2026-11-29T14:26:23.820Z",
-  "auditedFor": "2026-11-29",
+  "generatedAt": "2026-11-30T17:14:11.578Z",
+  "catalogUpdatedAt": "2026-11-30T17:10:14.867Z",
+  "auditedFor": "2026-11-30",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1874,
-    "eventPoster": 1100,
-    "artistPhoto": 433,
-    "noImage": 341,
-    "posterWithPhotoBackup": 487
+    "total": 1860,
+    "eventPoster": 1094,
+    "artistPhoto": 426,
+    "noImage": 340,
+    "posterWithPhotoBackup": 478
   },
   "byCountry": {
     "GR": {
-      "total": 438,
-      "eventPoster": 389,
+      "total": 434,
+      "eventPoster": 386,
       "artistPhoto": 20,
-      "noImage": 29,
-      "posterWithPhotoBackup": 83
+      "noImage": 28,
+      "posterWithPhotoBackup": 79
     },
     "NL": {
-      "total": 1332,
-      "eventPoster": 702,
-      "artistPhoto": 359,
-      "noImage": 271,
-      "posterWithPhotoBackup": 398
+      "total": 1320,
+      "eventPoster": 699,
+      "artistPhoto": 349,
+      "noImage": 272,
+      "posterWithPhotoBackup": 393
     },
     "BE": {
-      "total": 104,
+      "total": 106,
       "eventPoster": 9,
-      "artistPhoto": 54,
-      "noImage": 41,
+      "artistPhoto": 57,
+      "noImage": 40,
       "posterWithPhotoBackup": 6
     }
   },
   "missingReasons": {
-    "artist-not-found": 125,
+    "artist-not-found": 124,
+    "ambiguous-artist": 88,
     "album-cover-rejected": 102,
-    "ambiguous-artist": 89,
-    "artist-has-no-photo": 8,
+    "artist-has-no-photo": 9,
     "other-lookup-cooldown": 13,
     "not-in-artist-cache": 4
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 979,
+      "deezer": 984,
       "manual-pin": 4
     },
     "theAudioDB": {
-      "attempted": 16,
+      "attempted": 15,
       "failuresByReason": {
-        "artist-not-in-provider": 14,
+        "artist-not-in-provider": 13,
         "missing-or-ambiguous-artist": 2
       }
     }
   },
-  "missingNext14Days": 77,
+  "missingNext14Days": 74,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-496345",
-      "artist": "Cora Kemperman & de Schuurmachines",
-      "date": "2026-11-29",
-      "country": "NL",
-      "venue": "dB's",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-500079",
-      "artist": "Def & BrittneySGAT - Extra Show",
-      "date": "2026-11-29",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "rocking-20261129-27562",
-      "artist": "Glitter Grotesque: Let's Swing in New Orleans",
-      "date": "2026-11-29",
-      "country": "GR",
-      "venue": "Το Τρένο Στο Ρουφ",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-474504",
-      "artist": "Paradox Jazz Orchestra & James Carter",
-      "date": "2026-11-29",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "album-cover-rejected"
-    },
     {
       "id": "podiuminfo-503671",
       "artist": "Sunset Session by Lien Pisters",
@@ -378,17 +346,41 @@
       "country": "NL",
       "venue": "Hall Of Fame",
       "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-497866",
+      "artist": "30 jaar Rob Acda Awards",
+      "date": "2026-12-10",
+      "country": "NL",
+      "venue": "Patronaat",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-496061",
+      "artist": "Jazz For Lunch",
+      "date": "2026-12-10",
+      "country": "NL",
+      "venue": "Muziekgieterij",
+      "reason": "other-lookup-cooldown"
+    },
+    {
+      "id": "podiuminfo-498676",
+      "artist": "Kevin Richard Martin presents 'Sub Zero'",
+      "date": "2026-12-10",
+      "country": "BE",
+      "venue": "Botanique",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-451096",
+      "artist": "Paceshifters play Nirvana",
+      "date": "2026-12-10",
+      "country": "NL",
+      "venue": "Bibelot",
+      "reason": "artist-not-found"
     }
   ],
   "missingOtherSamples": [
-    {
-      "id": "podiuminfo-494630",
-      "artist": "Songwriter Night",
-      "date": "2026-12-14",
-      "country": "NL",
-      "venue": "Muziekgieterij",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-494631",
       "artist": "Armel",
@@ -697,6 +689,14 @@
       "id": "podiuminfo-449755",
       "artist": "Classic Hits",
       "date": "2026-12-29",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "other-lookup-cooldown"
+    },
+    {
+      "id": "podiuminfo-449756",
+      "artist": "Classic Hits",
+      "date": "2026-12-30",
       "country": "NL",
       "venue": "Grenswerk",
       "reason": "other-lookup-cooldown"
