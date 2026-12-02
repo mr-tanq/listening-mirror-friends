@@ -1,53 +1,53 @@
 {
-  "catalogUpdatedAt": "2026-11-30T17:10:14.867Z",
-  "auditedFor": "2026-11-30",
-  "totalPublished": 1855,
-  "greekPublished": 434,
+  "catalogUpdatedAt": "2026-12-02T00:04:47.824Z",
+  "auditedFor": "2026-12-01",
+  "totalPublished": 1868,
+  "greekPublished": 435,
   "imageCoverage": {
-    "withImage": 1087,
-    "withoutImage": 768
+    "withImage": 1094,
+    "withoutImage": 774
   },
   "imageCoverageByCountry": {
-    "GR": {
-      "events": 434,
-      "withImage": 386,
-      "withoutImage": 48
-    },
     "NL": {
-      "events": 1315,
-      "withImage": 692,
-      "withoutImage": 623
+      "events": 1327,
+      "withImage": 700,
+      "withoutImage": 627
     },
     "BE": {
       "events": 106,
       "withImage": 9,
       "withoutImage": 97
+    },
+    "GR": {
+      "events": 435,
+      "withImage": 385,
+      "withoutImage": 50
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 28,
-      "withImage": 27,
+      "events": 27,
+      "withImage": 26,
       "withoutImage": 1,
-      "greekEvents": 28
+      "greekEvents": 27
     },
     "festivalinfo": {
-      "events": 11,
+      "events": 12,
       "withImage": 3,
-      "withoutImage": 8,
+      "withoutImage": 9,
       "greekEvents": 0
     },
     "floyd-calendar": {
+      "events": 10,
+      "withImage": 10,
+      "withoutImage": 0,
+      "greekEvents": 10
+    },
+    "fuzzclub-calendar": {
       "events": 9,
       "withImage": 9,
       "withoutImage": 0,
       "greekEvents": 9
-    },
-    "fuzzclub-calendar": {
-      "events": 1,
-      "withImage": 1,
-      "withoutImage": 0,
-      "greekEvents": 1
     },
     "gagarin-calendar": {
       "events": 21,
@@ -56,32 +56,32 @@
       "greekEvents": 21
     },
     "more": {
-      "events": 314,
-      "withImage": 314,
+      "events": 306,
+      "withImage": 306,
       "withoutImage": 0,
-      "greekEvents": 314
+      "greekEvents": 306
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1113,
-      "withImage": 406,
-      "withoutImage": 707,
+      "events": 1119,
+      "withImage": 409,
+      "withoutImage": 710,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 58,
+      "events": 60,
       "withImage": 11,
-      "withoutImage": 47,
-      "greekEvents": 58
+      "withoutImage": 49,
+      "greekEvents": 60
     },
     "venue-official": {
-      "events": 294,
-      "withImage": 289,
+      "events": 299,
+      "withImage": 294,
       "withoutImage": 5,
       "greekEvents": 0
     }
@@ -93,26 +93,26 @@
       "warning": null
     },
     "floyd-calendar": {
+      "published": 10,
+      "withImage": 10,
+      "warning": null
+    },
+    "fuzzclub-calendar": {
       "published": 9,
       "withImage": 9,
       "warning": null
     },
-    "fuzzclub-calendar": {
-      "published": 1,
-      "withImage": 1,
-      "warning": null
-    },
     "anclub-index": {
-      "published": 28,
-      "withImage": 27,
+      "published": 27,
+      "withImage": 26,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 30,
-      "withImage": 29,
+      "events": 29,
+      "withImage": 28,
       "sources": [
         "anclub-index",
         "more"
@@ -120,12 +120,11 @@
     },
     {
       "name": "Gagarin 205",
-      "events": 24,
-      "withImage": 23,
+      "events": 23,
+      "withImage": 22,
       "sources": [
         "gagarin-calendar",
-        "rocking",
-        "official"
+        "rocking"
       ]
     },
     {
@@ -145,14 +144,6 @@
       ]
     },
     {
-      "name": "ΙΛΙΟΝ Plus",
-      "events": 14,
-      "withImage": 14,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Fuzz Club",
       "events": 13,
       "withImage": 12,
@@ -163,7 +154,7 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "name": "ΙΛΙΟΝ Plus",
       "events": 13,
       "withImage": 13,
       "sources": [
@@ -172,8 +163,16 @@
     },
     {
       "name": "B. & M. THEOCHARAKI FOUNDATION",
-      "events": 13,
-      "withImage": 13,
+      "events": 12,
+      "withImage": 12,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "events": 12,
+      "withImage": 12,
       "sources": [
         "more"
       ]
@@ -195,6 +194,14 @@
       ]
     },
     {
+      "name": "Floyd Live Music Venue",
+      "events": 10,
+      "withImage": 10,
+      "sources": [
+        "floyd-calendar"
+      ]
+    },
+    {
       "name": "Κεντρο ελεγχου τηλεορασεων",
       "events": 10,
       "withImage": 10,
@@ -211,11 +218,11 @@
       ]
     },
     {
-      "name": "Floyd Live Music Venue",
+      "name": "Temple Athens",
       "events": 9,
-      "withImage": 9,
+      "withImage": 1,
       "sources": [
-        "floyd-calendar"
+        "rocking"
       ]
     },
     {
@@ -236,14 +243,6 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
-      "events": 8,
-      "withImage": 8,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Death Disco",
       "events": 8,
       "withImage": 8,
@@ -252,7 +251,15 @@
       ]
     },
     {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "gazarte roof stage",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -284,27 +291,11 @@
       ]
     },
     {
-      "name": "Eightball",
-      "events": 6,
-      "withImage": 1,
-      "sources": [
-        "rocking"
-      ]
-    },
-    {
-      "name": "CHRISTMAS THEATER",
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
       "events": 6,
       "withImage": 6,
       "sources": [
         "more"
-      ]
-    },
-    {
-      "name": "Temple Athens",
-      "events": 6,
-      "withImage": 1,
-      "sources": [
-        "rocking"
       ]
     },
     {
@@ -316,7 +307,7 @@
       ]
     },
     {
-      "name": "gazarte roof stage",
+      "name": "CHRISTMAS THEATER",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -337,6 +328,14 @@
       "withImage": 5,
       "sources": [
         "more"
+      ]
+    },
+    {
+      "name": "Eightball",
+      "events": 5,
+      "withImage": 1,
+      "sources": [
+        "rocking"
       ]
     },
     {
@@ -372,6 +371,14 @@
       ]
     },
     {
+      "name": "Gagarin 205 Live Music Space",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Μεγαρο Μουσικης Κομοτηνης",
       "events": 4,
       "withImage": 4,
@@ -391,6 +398,14 @@
       "name": "ROHAS ATHENS LIVE STAGE",
       "events": 4,
       "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "UNDERFLOW RECORD STORE",
+      "events": 3,
+      "withImage": 3,
       "sources": [
         "more"
       ]
@@ -418,28 +433,12 @@
       "sources": [
         "more"
       ]
-    },
-    {
-      "name": "Telekom Center Athens",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Gagarin 205 Live Music Space",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
     }
   ],
   "venueWarnings": {
     "gagarin": "",
     "floyd": "",
-    "fuzz": "Invalid Fuzz iCalendar feed",
+    "fuzz": "",
     "anclub": ""
   },
   "technopolisMusic": {

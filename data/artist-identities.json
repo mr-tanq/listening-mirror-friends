@@ -1071,6 +1071,16 @@
       "bandcamp": "https://evanoraunlimited.bandcamp.com/",
       "deezerId": 104402242,
       "checkedAt": "2026-11-23T16:11:31.760Z"
+    },
+    "raquel rodriguez": {
+      "name": "Raquel Rodriguez",
+      "mbid": "ba735056-5eb9-47bf-93d8-c87eb2339b03",
+      "mbName": "Raquel Rodriguez",
+      "country": "US",
+      "matchedBy": "unique-name",
+      "bandcamp": "https://rqlrod.bandcamp.com/",
+      "spotifyId": "7CPwAwFBnruFlDqUQCrM1Q",
+      "checkedAt": "2026-12-02T00:02:33.099Z"
     }
   },
   "attempted": {
@@ -1182,10 +1192,6 @@
       "retryAfter": "2026-12-12",
       "reason": "not-found"
     },
-    "haunt me": {
-      "retryAfter": "2027-01-02",
-      "reason": "identified-without-free-photo"
-    },
     "evanora unlimited": {
       "retryAfter": "2027-01-07",
       "reason": "identified-without-free-photo"
@@ -1207,19 +1213,19 @@
       "reason": "not-found"
     },
     "raquel rodriguez": {
-      "retryAfter": "2026-12-01",
-      "reason": "HTTP 503"
+      "retryAfter": "2027-01-15",
+      "reason": "identified-without-free-photo"
     },
     "ultrajazz x tivolivredenburg": {
       "retryAfter": "2026-12-24",
       "reason": "not-found"
     },
-    "sunset session by lien pisters": {
-      "retryAfter": "2026-12-29",
-      "reason": "not-found"
-    },
     "gotts street park": {
       "retryAfter": "2026-12-02",
+      "reason": "HTTP 503"
+    },
+    "lilith left the garden": {
+      "retryAfter": "2026-12-03",
       "reason": "HTTP 503"
     }
   }

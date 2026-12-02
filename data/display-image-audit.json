@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T17:14:11.578Z",
-  "catalogUpdatedAt": "2026-11-30T17:10:14.867Z",
-  "auditedFor": "2026-11-30",
+  "generatedAt": "2026-12-02T00:08:47.138Z",
+  "catalogUpdatedAt": "2026-12-02T00:04:47.824Z",
+  "auditedFor": "2026-12-02",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1860,
-    "eventPoster": 1094,
-    "artistPhoto": 426,
-    "noImage": 340,
-    "posterWithPhotoBackup": 478
+    "total": 1873,
+    "eventPoster": 1108,
+    "artistPhoto": 423,
+    "noImage": 342,
+    "posterWithPhotoBackup": 476
   },
   "byCountry": {
     "GR": {
       "total": 434,
-      "eventPoster": 386,
-      "artistPhoto": 20,
-      "noImage": 28,
-      "posterWithPhotoBackup": 79
+      "eventPoster": 384,
+      "artistPhoto": 19,
+      "noImage": 31,
+      "posterWithPhotoBackup": 80
     },
     "NL": {
-      "total": 1320,
-      "eventPoster": 699,
+      "total": 1336,
+      "eventPoster": 715,
       "artistPhoto": 349,
       "noImage": 272,
-      "posterWithPhotoBackup": 393
+      "posterWithPhotoBackup": 390
     },
     "BE": {
-      "total": 106,
+      "total": 103,
       "eventPoster": 9,
-      "artistPhoto": 57,
-      "noImage": 40,
+      "artistPhoto": 55,
+      "noImage": 39,
       "posterWithPhotoBackup": 6
     }
   },
   "missingReasons": {
-    "artist-not-found": 124,
-    "ambiguous-artist": 88,
+    "ambiguous-artist": 87,
+    "artist-not-found": 125,
     "album-cover-rejected": 102,
     "artist-has-no-photo": 9,
     "other-lookup-cooldown": 13,
-    "not-in-artist-cache": 4
+    "not-in-artist-cache": 6
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 984,
+      "deezer": 990,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -57,24 +57,8 @@
       }
     }
   },
-  "missingNext14Days": 74,
+  "missingNext14Days": 79,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-503671",
-      "artist": "Sunset Session by Lien Pisters",
-      "date": "2026-11-30",
-      "country": "NL",
-      "venue": "Muziekgieterij",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-497151",
-      "artist": "Evanora Unlimited",
-      "date": "2026-12-01",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "ambiguous-artist"
-    },
     {
       "id": "podiuminfo-487687",
       "artist": "Frenetik",
@@ -378,65 +362,25 @@
       "country": "NL",
       "venue": "Bibelot",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-465732",
+      "artist": "Peter & The Test Tube Babies",
+      "date": "2026-12-10",
+      "country": "NL",
+      "venue": "Bibelot",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-504264",
+      "artist": "Popradar Academy XXL: Live Show Feedback Extravaganza",
+      "date": "2026-12-10",
+      "country": "NL",
+      "venue": "Paard",
+      "reason": "artist-not-found"
     }
   ],
   "missingOtherSamples": [
-    {
-      "id": "podiuminfo-494631",
-      "artist": "Armel",
-      "date": "2026-12-15",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-502018",
-      "artist": "Dinsdagochtend Concert: Daniel Juberias",
-      "date": "2026-12-15",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-491529",
-      "artist": "Jagged Edge Live",
-      "date": "2026-12-15",
-      "country": "NL",
-      "venue": "AFAS Live",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-501301",
-      "artist": "La Época All Stars. Asalto Navideño",
-      "date": "2026-12-15",
-      "country": "NL",
-      "venue": "Paradiso",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-493011",
-      "artist": "Fanny",
-      "date": "2026-12-16",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-499437",
-      "artist": "Mosa Jazz – Christmas Edition",
-      "date": "2026-12-16",
-      "country": "NL",
-      "venue": "Muziekgieterij",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-501932",
-      "artist": "Zuidas",
-      "date": "2026-12-16",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-500080",
       "artist": "Def",
@@ -700,6 +644,62 @@
       "country": "NL",
       "venue": "Grenswerk",
       "reason": "other-lookup-cooldown"
+    },
+    {
+      "id": "podiuminfo-502210",
+      "artist": "Nationaal Jeugd Fanfare Orkest",
+      "date": "2027-01-02",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-504111",
+      "artist": "Rhythm & Brunch - Annabel x Sabajo",
+      "date": "2027-01-02",
+      "country": "NL",
+      "venue": "Annabel",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-449757",
+      "artist": "The Dutch Queen - 50 jaar Somebody to Love",
+      "date": "2027-01-02",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-498292",
+      "artist": "The Timeless Orchestra",
+      "date": "2027-01-02",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-502461",
+      "artist": "2027 Reset",
+      "date": "2027-01-03",
+      "country": "NL",
+      "venue": "dB's",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-449758",
+      "artist": "Classic Hits",
+      "date": "2027-01-03",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "other-lookup-cooldown"
+    },
+    {
+      "id": "podiuminfo-499439",
+      "artist": "Martin Fondse ft. Femi Dawkins & Woodcraft – Wild Card",
+      "date": "2027-01-07",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
     }
   ]
 }
