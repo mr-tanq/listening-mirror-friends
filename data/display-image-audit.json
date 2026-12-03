@@ -1,104 +1,64 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T00:08:47.138Z",
-  "catalogUpdatedAt": "2026-12-02T00:04:47.824Z",
-  "auditedFor": "2026-12-02",
+  "generatedAt": "2026-12-03T05:22:58.583Z",
+  "catalogUpdatedAt": "2026-12-03T05:19:01.365Z",
+  "auditedFor": "2026-12-03",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1873,
-    "eventPoster": 1108,
-    "artistPhoto": 423,
-    "noImage": 342,
-    "posterWithPhotoBackup": 476
+    "total": 1885,
+    "eventPoster": 1115,
+    "artistPhoto": 429,
+    "noImage": 341,
+    "posterWithPhotoBackup": 479
   },
   "byCountry": {
-    "GR": {
-      "total": 434,
-      "eventPoster": 384,
-      "artistPhoto": 19,
-      "noImage": 31,
-      "posterWithPhotoBackup": 80
-    },
     "NL": {
-      "total": 1336,
-      "eventPoster": 715,
-      "artistPhoto": 349,
-      "noImage": 272,
-      "posterWithPhotoBackup": 390
+      "total": 1341,
+      "eventPoster": 716,
+      "artistPhoto": 354,
+      "noImage": 271,
+      "posterWithPhotoBackup": 392
+    },
+    "GR": {
+      "total": 441,
+      "eventPoster": 390,
+      "artistPhoto": 19,
+      "noImage": 32,
+      "posterWithPhotoBackup": 81
     },
     "BE": {
       "total": 103,
       "eventPoster": 9,
-      "artistPhoto": 55,
-      "noImage": 39,
+      "artistPhoto": 56,
+      "noImage": 38,
       "posterWithPhotoBackup": 6
     }
   },
   "missingReasons": {
-    "ambiguous-artist": 87,
-    "artist-not-found": 125,
-    "album-cover-rejected": 102,
+    "album-cover-rejected": 101,
+    "artist-not-found": 127,
+    "ambiguous-artist": 85,
     "artist-has-no-photo": 9,
     "other-lookup-cooldown": 13,
     "not-in-artist-cache": 6
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 990,
+      "deezer": 1002,
       "manual-pin": 4
     },
     "theAudioDB": {
-      "attempted": 15,
+      "attempted": 13,
       "failuresByReason": {
-        "artist-not-in-provider": 13,
+        "artist-not-in-provider": 11,
         "missing-or-ambiguous-artist": 2
       }
     }
   },
-  "missingNext14Days": 79,
+  "missingNext14Days": 77,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-487687",
-      "artist": "Frenetik",
-      "date": "2026-12-02",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-498838",
-      "artist": "Gambling With Goodwill en Bad Joke",
-      "date": "2026-12-02",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-493402",
-      "artist": "Q Marsden - Do You See Me? Tour",
-      "date": "2026-12-02",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-484068",
-      "artist": "Raquel Rodriguez",
-      "date": "2026-12-02",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-469458",
-      "artist": "Gotts Street Park",
-      "date": "2026-12-03",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "ambiguous-artist"
-    },
     {
       "id": "podiuminfo-502730",
       "artist": "Lilith Left The Garden",
@@ -378,33 +338,49 @@
       "country": "NL",
       "venue": "Paard",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
-      "id": "podiuminfo-500080",
-      "artist": "Def",
-      "date": "2026-12-17",
+      "id": "podiuminfo-448515",
+      "artist": "Sef",
+      "date": "2026-12-10",
       "country": "NL",
-      "venue": "Muziekgieterij",
+      "venue": "AFAS Live",
       "reason": "ambiguous-artist"
     },
     {
-      "id": "podiuminfo-491647",
-      "artist": "Salvia",
-      "date": "2026-12-17",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-467089",
-      "artist": "Top 2000 Live - Listen to the Music",
-      "date": "2026-12-17",
+      "id": "podiuminfo-504210",
+      "artist": "ULTRAJAZZ x TivoliVredenburg",
+      "date": "2026-12-10",
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
     },
+    {
+      "id": "podiuminfo-504739",
+      "artist": "Algorave",
+      "date": "2026-12-11",
+      "country": "NL",
+      "venue": "Willemeen",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-499753",
+      "artist": "ARRA SCUM w/ My Minds Mine",
+      "date": "2026-12-11",
+      "country": "NL",
+      "venue": "Willemeen",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-495583",
+      "artist": "Boogiefest",
+      "date": "2026-12-11",
+      "country": "NL",
+      "venue": "dB's",
+      "reason": "artist-not-found"
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-494473",
       "artist": "Club Le Bon",
@@ -700,6 +676,30 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-502460",
+      "artist": "Wim Naus en Lottie Boermans",
+      "date": "2027-01-07",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-498544",
+      "artist": "Doodswens",
+      "date": "2027-01-08",
+      "country": "NL",
+      "venue": "dB's",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-462886",
+      "artist": "h Natural: Steve Hogarth",
+      "date": "2027-01-08",
+      "country": "NL",
+      "venue": "Bibelot",
+      "reason": "artist-not-found"
     }
   ]
 }

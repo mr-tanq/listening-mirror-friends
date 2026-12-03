@@ -1,35 +1,35 @@
 {
-  "catalogUpdatedAt": "2026-12-02T00:04:47.824Z",
-  "auditedFor": "2026-12-01",
-  "totalPublished": 1868,
-  "greekPublished": 435,
+  "catalogUpdatedAt": "2026-12-03T05:19:01.365Z",
+  "auditedFor": "2026-12-03",
+  "totalPublished": 1890,
+  "greekPublished": 441,
   "imageCoverage": {
-    "withImage": 1094,
-    "withoutImage": 774
+    "withImage": 1119,
+    "withoutImage": 771
   },
   "imageCoverageByCountry": {
     "NL": {
-      "events": 1327,
-      "withImage": 700,
-      "withoutImage": 627
-    },
-    "BE": {
-      "events": 106,
-      "withImage": 9,
-      "withoutImage": 97
+      "events": 1346,
+      "withImage": 720,
+      "withoutImage": 626
     },
     "GR": {
-      "events": 435,
-      "withImage": 385,
-      "withoutImage": 50
+      "events": 441,
+      "withImage": 390,
+      "withoutImage": 51
+    },
+    "BE": {
+      "events": 103,
+      "withImage": 9,
+      "withoutImage": 94
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 27,
-      "withImage": 26,
-      "withoutImage": 1,
-      "greekEvents": 27
+      "events": 29,
+      "withImage": 27,
+      "withoutImage": 2,
+      "greekEvents": 29
     },
     "festivalinfo": {
       "events": 12,
@@ -56,32 +56,32 @@
       "greekEvents": 21
     },
     "more": {
-      "events": 306,
-      "withImage": 306,
+      "events": 310,
+      "withImage": 310,
       "withoutImage": 0,
-      "greekEvents": 306
+      "greekEvents": 310
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1119,
-      "withImage": 409,
-      "withoutImage": 710,
+      "events": 1118,
+      "withImage": 412,
+      "withoutImage": 706,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 60,
-      "withImage": 11,
+      "events": 59,
+      "withImage": 10,
       "withoutImage": 49,
-      "greekEvents": 60
+      "greekEvents": 59
     },
     "venue-official": {
-      "events": 299,
-      "withImage": 294,
+      "events": 316,
+      "withImage": 311,
       "withoutImage": 5,
       "greekEvents": 0
     }
@@ -103,15 +103,15 @@
       "warning": null
     },
     "anclub-index": {
-      "published": 27,
-      "withImage": 26,
+      "published": 29,
+      "withImage": 27,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 29,
+      "events": 30,
       "withImage": 28,
       "sources": [
         "anclub-index",
@@ -120,11 +120,12 @@
     },
     {
       "name": "Gagarin 205",
-      "events": 23,
-      "withImage": 22,
+      "events": 24,
+      "withImage": 23,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
       ]
     },
     {
@@ -144,6 +145,22 @@
       ]
     },
     {
+      "name": "ΙΛΙΟΝ Plus",
+      "events": 14,
+      "withImage": 14,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "gazarte",
+      "events": 13,
+      "withImage": 13,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Fuzz Club",
       "events": 13,
       "withImage": 12,
@@ -154,15 +171,7 @@
       ]
     },
     {
-      "name": "ΙΛΙΟΝ Plus",
-      "events": 13,
-      "withImage": 13,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "B. & M. THEOCHARAKI FOUNDATION",
+      "name": "Kyttaro Live",
       "events": 12,
       "withImage": 12,
       "sources": [
@@ -171,24 +180,16 @@
     },
     {
       "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
-      "events": 12,
-      "withImage": 12,
+      "events": 11,
+      "withImage": 11,
       "sources": [
         "more"
       ]
     },
     {
-      "name": "gazarte",
-      "events": 12,
-      "withImage": 12,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Kyttaro Live",
-      "events": 12,
-      "withImage": 12,
+      "name": "B. & M. THEOCHARAKI FOUNDATION",
+      "events": 11,
+      "withImage": 11,
       "sources": [
         "more"
       ]
@@ -291,6 +292,14 @@
       ]
     },
     {
+      "name": "Stage7",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
       "events": 6,
       "withImage": 6,
@@ -310,14 +319,6 @@
       "name": "CHRISTMAS THEATER",
       "events": 6,
       "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Stage7",
-      "events": 5,
-      "withImage": 5,
       "sources": [
         "more"
       ]
@@ -403,6 +404,14 @@
       ]
     },
     {
+      "name": "Γυαλινο Μουσικο Θεατρο",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "UNDERFLOW RECORD STORE",
       "events": 3,
       "withImage": 3,
@@ -420,14 +429,6 @@
     },
     {
       "name": "Μεγαρο Μουσικης Αθηνων - Αιθουσα Γιαννης Μαρινος",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "METRON STAGE",
       "events": 3,
       "withImage": 3,
       "sources": [
