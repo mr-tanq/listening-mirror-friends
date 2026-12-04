@@ -7924,7 +7924,7 @@
         "text": "Photo: heather-c / Wikimedia · CC BY-SA 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Otis_Gibbs_2009_(cropped).jpg"
       },
-      "checkedAt": "2026-12-03T05:17:13.188Z"
+      "checkedAt": "2026-12-04T06:08:11.753Z"
     },
     "rymden": {
       "name": "Rymden",
@@ -7936,7 +7936,7 @@
         "text": "Photo: Tore Sætre / Wikimedia · CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Rymden_Oslo_Jazzfestival_2024_(181721).jpg"
       },
-      "checkedAt": "2026-12-03T05:17:13.188Z"
+      "checkedAt": "2026-12-04T06:08:11.753Z"
     },
     "whitechapel": {
       "name": "Whitechapel",
@@ -7956,7 +7956,7 @@
         "text": "Photo: Abbi London / Wikimedia · CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Whitechapel_(c)abbilondon.jpg"
       },
-      "checkedAt": "2026-12-03T05:17:13.188Z"
+      "checkedAt": "2026-12-04T06:08:11.753Z"
     },
     "the bootleg beatles": {
       "name": "The Bootleg Beatles",
@@ -7968,7 +7968,7 @@
         "text": "Photo: TROS / Wikimedia · CC BY-SA 3.0 NL",
         "url": "https://commons.wikimedia.org/wiki/File:The_Bootleg_Beatles.jpg"
       },
-      "checkedAt": "2026-12-03T05:17:13.188Z"
+      "checkedAt": "2026-12-04T06:08:11.753Z"
     },
     "ayra starr": {
       "name": "Ayra Starr",
@@ -13410,6 +13410,48 @@
       },
       "wikidata": "Q288918",
       "checkedAt": "2026-12-03T05:17:00.909Z"
+    },
+    "the overjoyed": {
+      "name": "The Overjoyed",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/019a33d1025e9647f32d9963ace5fae0/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 10960970,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/10960970",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/10960970"
+      },
+      "checkedAt": "2026-12-04T06:07:33.731Z"
+    },
+    "nalyssa green": {
+      "name": "NALYSSA GREEN",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/495ca1819a9086d94a5db0c0d3c8b2b8/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 4077885,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/4077885",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/4077885"
+      },
+      "checkedAt": "2026-12-04T06:07:41.866Z"
+    },
+    "xana": {
+      "name": "Xana",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/d2b167571ddf5fa45d51d849b165d0fa/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 84126,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/84126",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/84126"
+      },
+      "checkedAt": "2026-12-04T06:07:45.076Z"
     }
   },
   "attempted": {
@@ -13494,15 +13536,6 @@
     "de hardheid": {
       "retryAfter": "2026-12-05",
       "reason": "album-cover-as-portrait"
-    },
-    "morbid": {
-      "retryAfter": "2026-12-05",
-      "reason": "album-cover-as-portrait"
-    },
-    "treasure bruno mars tribute": {
-      "retryAfter": "2026-12-19",
-      "reason": "not-found",
-      "urgentRetried": true
     },
     "3voor12 song van het jaar": {
       "retryAfter": "2026-12-20",
@@ -13756,12 +13789,14 @@
       ]
     },
     "club le bon": {
-      "retryAfter": "2026-12-05",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "hidden xmas deluxe 2026": {
-      "retryAfter": "2026-12-05",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "jack": {
       "retryAfter": "2027-01-04",
@@ -14128,8 +14163,9 @@
       "urgentRetried": true
     },
     "hutcafe org 24": {
-      "retryAfter": "2026-12-05",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "nationaal jeugd jazz orkest": {
       "retryAfter": "2026-12-05",
@@ -14596,23 +14632,6 @@
       "retryAfter": "2026-12-09",
       "reason": "album-cover-as-portrait"
     },
-    "cursed blood": {
-      "retryAfter": "2026-12-09",
-      "reason": "album-cover-as-portrait"
-    },
-    "waterfront": {
-      "retryAfter": "2027-01-08",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        4520832,
-        220533275
-      ]
-    },
-    "θεοδοσια τσατσου": {
-      "retryAfter": "2026-12-21",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
     "banda calda": {
       "retryAfter": "2026-12-22",
       "reason": "not-found",
@@ -14883,16 +14902,19 @@
       "urgentRetried": true
     },
     "memorials opening act": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "tomo katsurada x jonny nash": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "γιαννης λιναρδακης νικος": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "μπαμπης τζανιδακης": {
       "retryAfter": "2026-12-09",
@@ -14975,8 +14997,9 @@
       ]
     },
     "vroeg pieken": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "ντοπιο χαρντκορ": {
       "retryAfter": "2026-12-09",
@@ -15034,17 +15057,6 @@
     "clean pete s kerstmatinee": {
       "retryAfter": "2026-12-09",
       "reason": "not-found"
-    },
-    "focus": {
-      "retryAfter": "2027-01-08",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        237860631,
-        3538661,
-        3344,
-        14295453,
-        251061502
-      ]
     },
     "friday": {
       "retryAfter": "2027-01-08",
@@ -16304,15 +16316,6 @@
       "retryAfter": "2026-12-10",
       "reason": "album-cover-as-portrait"
     },
-    "les trois femmes swinging into christmas": {
-      "retryAfter": "2026-12-21",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "les trois femmes": {
-      "retryAfter": "2026-12-10",
-      "reason": "not-found"
-    },
     "sledeon": {
       "retryAfter": "2026-12-11",
       "reason": "album-cover-as-portrait"
@@ -16918,11 +16921,6 @@
         106524722
       ]
     },
-    "dizzy vincent": {
-      "retryAfter": "2026-12-21",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
     "room conductor quartet": {
       "retryAfter": "2026-12-22",
       "reason": "not-found",
@@ -17124,16 +17122,6 @@
       "retryAfter": "2026-12-20",
       "reason": "album-cover-as-portrait"
     },
-    "οι mamasingsfire επιστρεφουν στο κλακαζ": {
-      "retryAfter": "2026-12-21",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "χρηστος αδαμοπουλος στον σταυρο του νοτου": {
-      "retryAfter": "2026-12-21",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
     "04 12": {
       "retryAfter": "2026-12-21",
       "reason": "not-found",
@@ -17216,10 +17204,6 @@
         151473952
       ]
     },
-    "panzerfaust": {
-      "retryAfter": "2026-12-22",
-      "reason": "album-cover-as-portrait"
-    },
     "enhypen": {
       "retryAfter": "2027-01-21",
       "reason": "ambiguous-same-name",
@@ -17299,10 +17283,6 @@
       "retryAfter": "2026-12-25",
       "reason": "not-found",
       "urgentRetried": true
-    },
-    "lilith left the garden": {
-      "retryAfter": "2026-12-24",
-      "reason": "album-cover-as-portrait"
     },
     "slome poema": {
       "retryAfter": "2026-12-24",
@@ -17689,8 +17669,9 @@
       "urgentRetried": true
     },
     "no screaming at pigeons": {
-      "retryAfter": "2026-12-26",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "savatage greek legion live tribute παρουσιαση": {
       "retryAfter": "2026-12-26",
@@ -17918,11 +17899,6 @@
       "retryAfter": "2026-12-27",
       "reason": "not-found"
     },
-    "beestfeest": {
-      "retryAfter": "2026-12-28",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
     "μαγδα βαρουχα ζωντανα στην αθηνα": {
       "retryAfter": "2026-12-28",
       "reason": "not-found",
@@ -17998,8 +17974,9 @@
       "urgentRetried": true
     },
     "40 χρονια μωρα στη φωτια": {
-      "retryAfter": "2026-12-28",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "electric velvet ii": {
       "retryAfter": "2026-12-28",
@@ -18083,8 +18060,9 @@
       "reason": "album-cover-as-portrait"
     },
     "αν ακουσεις τα παιδια": {
-      "retryAfter": "2026-12-29",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "karel": {
       "retryAfter": "2027-01-28",
@@ -18108,11 +18086,6 @@
       "deezerCandidates": [
         351426422
       ]
-    },
-    "club kids": {
-      "retryAfter": "2026-12-31",
-      "reason": "not-found",
-      "urgentRetried": true
     },
     "babel θεσσαλονικη μικρη σκηνη": {
       "retryAfter": "2027-01-02",
@@ -18309,12 +18282,14 @@
       "reason": "not-found"
     },
     "impact factor": {
-      "retryAfter": "2027-01-02",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "i love dolly": {
-      "retryAfter": "2027-01-02",
-      "reason": "not-found"
+      "retryAfter": "2027-01-03",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "michel de hey": {
       "retryAfter": "2027-01-02",
@@ -18404,6 +18379,130 @@
     "χριστος αντωνιαδης ρεβεγιον παραμονη χριστουγεννων": {
       "retryAfter": "2027-01-02",
       "reason": "not-found"
+    },
+    "η γιορτη για τον παυλο σιδηροπουλο": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "kapten": {
+      "retryAfter": "2027-01-03",
+      "reason": "album-cover-as-portrait"
+    },
+    "μπαμπης παπαδοπουλος": {
+      "retryAfter": "2027-01-03",
+      "reason": "album-cover-as-portrait"
+    },
+    "ved buens ende": {
+      "retryAfter": "2027-01-03",
+      "reason": "album-cover-as-portrait"
+    },
+    "τερατα και ασπιρινες pre listening event": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "greektape": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "μελωδικη συναντηση θανος γεωργουλας πετρος γαιτανος μαριαν γεωργιου": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "ed far and liquid luck": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "γρηγορης σαμολης": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "christamas pre party": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "σμαρι": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "ed far and": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "red miles": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "χριστουγεννιατικα χρωματα": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "stratos bichakis": {
+      "retryAfter": "2027-01-03",
+      "reason": "no-photo",
+      "deezerCandidates": [
+        410443572
+      ]
+    },
+    "hidroliq": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "νικος χριστοπουλος": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "ρεβεγιον χριστουγεννων στο melissa music theater": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "cinema on stage": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "loulou x kiki music": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "piepend krakend": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "yama ζωντανα στην αθηνα": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "grandson": {
+      "retryAfter": "2027-02-02",
+      "reason": "ambiguous-same-name",
+      "deezerCandidates": [
+        324922,
+        95824892,
+        374018231
+      ]
+    },
+    "marlon pichel s grand soul revue": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "plonki": {
+      "retryAfter": "2027-01-03",
+      "reason": "album-cover-as-portrait"
+    },
+    "ραψωδος φιλολογος": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
+    },
+    "brett young": {
+      "retryAfter": "2027-02-02",
+      "reason": "ambiguous-same-name",
+      "deezerCandidates": [
+        999969,
+        129095892
+      ]
+    },
+    "polite blue": {
+      "retryAfter": "2027-01-03",
+      "reason": "not-found"
     }
   },
   "wikimediaAttempted": {
@@ -18423,11 +18522,6 @@
       "reason": "photo-license-or-size-rejected"
     },
     "de hardheid": {
-      "strategyVersion": 8,
-      "retryAfter": "2026-12-23",
-      "reason": "no-licensed-commons-photo"
-    },
-    "morbid": {
       "strategyVersion": 8,
       "retryAfter": "2026-12-23",
       "reason": "no-licensed-commons-photo"
@@ -18538,11 +18632,6 @@
       "reason": "no-confirmed-musician"
     },
     "the spunyboys": {
-      "strategyVersion": 4,
-      "retryAfter": "2026-12-22",
-      "reason": "no-confirmed-musician"
-    },
-    "treasure bruno mars tribute": {
       "strategyVersion": 4,
       "retryAfter": "2026-12-22",
       "reason": "no-confirmed-musician"
@@ -19612,36 +19701,6 @@
       "retryAfter": "2027-01-02",
       "reason": "no-confirmed-musician"
     },
-    "cursed blood": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-03",
-      "reason": "no-confirmed-musician"
-    },
-    "dizzy vincent": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-03",
-      "reason": "no-confirmed-musician"
-    },
-    "les trois femmes swinging into christmas": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-03",
-      "reason": "no-confirmed-musician"
-    },
-    "waterfront": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-03",
-      "reason": "no-licensed-commons-photo"
-    },
-    "θεοδοσια τσατσου": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-03",
-      "reason": "no-confirmed-musician"
-    },
-    "les trois femmes": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-03",
-      "reason": "no-confirmed-musician"
-    },
     "desaster": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-03",
@@ -19693,16 +19752,6 @@
       "reason": "no-confirmed-musician"
     },
     "la novia": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-04",
-      "reason": "no-confirmed-musician"
-    },
-    "οι mamasingsfire επιστρεφουν στο κλακαζ": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-04",
-      "reason": "no-confirmed-musician"
-    },
-    "χρηστος αδαμοπουλος στον σταυρο του νοτου": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-04",
       "reason": "no-confirmed-musician"
@@ -19922,11 +19971,6 @@
       "retryAfter": "2027-01-06",
       "reason": "no-confirmed-musician"
     },
-    "panzerfaust": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-06",
-      "reason": "no-licensed-commons-photo"
-    },
     "στρατακηδες": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-06",
@@ -20128,11 +20172,6 @@
       "reason": "no-confirmed-musician"
     },
     "ultrajazz x tivolivredenburg": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-08",
-      "reason": "no-confirmed-musician"
-    },
-    "lilith left the garden": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-08",
       "reason": "no-confirmed-musician"
@@ -20430,11 +20469,6 @@
     "back to the disco": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-10",
-      "reason": "no-confirmed-musician"
-    },
-    "beestfeest": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-11",
       "reason": "no-confirmed-musician"
     },
     "μαγδα βαρουχα ζωντανα στην αθηνα": {
@@ -20755,11 +20789,6 @@
     "mich": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-13",
-      "reason": "no-confirmed-musician"
-    },
-    "club kids": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-14",
       "reason": "no-confirmed-musician"
     },
     "babel θεσσαλονικη μικρη σκηνη": {
@@ -21115,6 +21144,131 @@
     "dj gzas guests simadi troubles": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-17",
+      "reason": "no-confirmed-musician"
+    },
+    "η γιορτη για τον παυλο σιδηροπουλο": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "kapten": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-licensed-commons-photo"
+    },
+    "τερατα και ασπιρινες pre listening event": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "greektape": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "μελωδικη συναντηση θανος γεωργουλας πετρος γαιτανος μαριαν γεωργιου": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "ed far and liquid luck": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "γρηγορης σαμολης": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "christamas pre party": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "σμαρι": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "μπαμπης παπαδοπουλος": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "ed far and": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "αφοι βραχνοι": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "jameson connects": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "red miles": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "χριστουγεννιατικα χρωματα": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "stratos bichakis": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "hidroliq": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "νικος χριστοπουλος": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "the speakeasies swing band": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "αποστολια ζωη": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "γιωργος παπαγεωργιου και οι polkar": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "ρεβεγιον χριστουγεννων στο melissa music theater": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "ρεβεγιον χριστουγεννων στου γραμμενου στο κυτταρο": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "χριστουγεννιατικο ρεβεγιον χατζηνασιος": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
+      "reason": "no-confirmed-musician"
+    },
+    "needless xmas ball at klakaz": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-18",
       "reason": "no-confirmed-musician"
     }
   },

@@ -1,35 +1,35 @@
 {
-  "catalogUpdatedAt": "2026-12-03T05:19:01.365Z",
-  "auditedFor": "2026-12-03",
-  "totalPublished": 1890,
-  "greekPublished": 441,
+  "catalogUpdatedAt": "2026-12-04T06:09:52.906Z",
+  "auditedFor": "2026-12-04",
+  "totalPublished": 1872,
+  "greekPublished": 457,
   "imageCoverage": {
     "withImage": 1119,
-    "withoutImage": 771
+    "withoutImage": 753
   },
   "imageCoverageByCountry": {
-    "NL": {
-      "events": 1346,
-      "withImage": 720,
-      "withoutImage": 626
-    },
     "GR": {
-      "events": 441,
-      "withImage": 390,
-      "withoutImage": 51
+      "events": 457,
+      "withImage": 401,
+      "withoutImage": 56
+    },
+    "NL": {
+      "events": 1314,
+      "withImage": 708,
+      "withoutImage": 606
     },
     "BE": {
-      "events": 103,
-      "withImage": 9,
-      "withoutImage": 94
+      "events": 101,
+      "withImage": 10,
+      "withoutImage": 91
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 29,
-      "withImage": 27,
+      "events": 28,
+      "withImage": 26,
       "withoutImage": 2,
-      "greekEvents": 29
+      "greekEvents": 28
     },
     "festivalinfo": {
       "events": 12,
@@ -38,81 +38,81 @@
       "greekEvents": 0
     },
     "floyd-calendar": {
-      "events": 10,
-      "withImage": 10,
-      "withoutImage": 0,
-      "greekEvents": 10
-    },
-    "fuzzclub-calendar": {
       "events": 9,
       "withImage": 9,
       "withoutImage": 0,
       "greekEvents": 9
     },
-    "gagarin-calendar": {
-      "events": 21,
-      "withImage": 21,
+    "fuzzclub-calendar": {
+      "events": 8,
+      "withImage": 8,
       "withoutImage": 0,
-      "greekEvents": 21
+      "greekEvents": 8
+    },
+    "gagarin-calendar": {
+      "events": 23,
+      "withImage": 22,
+      "withoutImage": 1,
+      "greekEvents": 23
     },
     "more": {
-      "events": 310,
-      "withImage": 310,
+      "events": 324,
+      "withImage": 324,
       "withoutImage": 0,
-      "greekEvents": 310
+      "greekEvents": 324
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1118,
-      "withImage": 412,
-      "withoutImage": 706,
+      "events": 1092,
+      "withImage": 409,
+      "withoutImage": 683,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 59,
+      "events": 63,
       "withImage": 10,
-      "withoutImage": 49,
-      "greekEvents": 59
+      "withoutImage": 53,
+      "greekEvents": 63
     },
     "venue-official": {
-      "events": 316,
-      "withImage": 311,
+      "events": 308,
+      "withImage": 303,
       "withoutImage": 5,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 21,
-      "withImage": 21,
+      "published": 23,
+      "withImage": 22,
       "warning": null
     },
     "floyd-calendar": {
-      "published": 10,
-      "withImage": 10,
-      "warning": null
-    },
-    "fuzzclub-calendar": {
       "published": 9,
       "withImage": 9,
       "warning": null
     },
+    "fuzzclub-calendar": {
+      "published": 8,
+      "withImage": 8,
+      "warning": null
+    },
     "anclub-index": {
-      "published": 29,
-      "withImage": 27,
+      "published": 28,
+      "withImage": 26,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 30,
-      "withImage": 28,
+      "events": 29,
+      "withImage": 27,
       "sources": [
         "anclub-index",
         "more"
@@ -120,12 +120,11 @@
     },
     {
       "name": "Gagarin 205",
-      "events": 24,
+      "events": 25,
       "withImage": 23,
       "sources": [
         "gagarin-calendar",
-        "rocking",
-        "official"
+        "rocking"
       ]
     },
     {
@@ -162,8 +161,8 @@
     },
     {
       "name": "Fuzz Club",
-      "events": 13,
-      "withImage": 12,
+      "events": 12,
+      "withImage": 11,
       "sources": [
         "fuzzclub-calendar",
         "more",
@@ -171,15 +170,23 @@
       ]
     },
     {
-      "name": "Kyttaro Live",
-      "events": 12,
-      "withImage": 12,
+      "name": "Klakaz",
+      "events": 11,
+      "withImage": 11,
       "sources": [
         "more"
       ]
     },
     {
       "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "events": 11,
+      "withImage": 11,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Kyttaro Live",
       "events": 11,
       "withImage": 11,
       "sources": [
@@ -195,11 +202,12 @@
       ]
     },
     {
-      "name": "Floyd Live Music Venue",
+      "name": "Piraeus Club Academy",
       "events": 10,
-      "withImage": 10,
+      "withImage": 8,
       "sources": [
-        "floyd-calendar"
+        "rocking",
+        "more"
       ]
     },
     {
@@ -207,31 +215,6 @@
       "events": 10,
       "withImage": 10,
       "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Klakaz",
-      "events": 10,
-      "withImage": 10,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Temple Athens",
-      "events": 9,
-      "withImage": 1,
-      "sources": [
-        "rocking"
-      ]
-    },
-    {
-      "name": "Piraeus Club Academy",
-      "events": 9,
-      "withImage": 7,
-      "sources": [
-        "rocking",
         "more"
       ]
     },
@@ -244,9 +227,41 @@
       ]
     },
     {
+      "name": "Floyd Live Music Venue",
+      "events": 9,
+      "withImage": 9,
+      "sources": [
+        "floyd-calendar"
+      ]
+    },
+    {
       "name": "Death Disco",
       "events": 8,
       "withImage": 8,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Temple Athens",
+      "events": 8,
+      "withImage": 1,
+      "sources": [
+        "rocking"
+      ]
+    },
+    {
+      "name": "ARCH",
+      "events": 8,
+      "withImage": 8,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Stage7",
+      "events": 7,
+      "withImage": 7,
       "sources": [
         "more"
       ]
@@ -268,14 +283,6 @@
       ]
     },
     {
-      "name": "ARCH",
-      "events": 7,
-      "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "AUX CLUB",
       "events": 7,
       "withImage": 7,
@@ -284,23 +291,23 @@
       ]
     },
     {
-      "name": "Half Note Jazz Club",
+      "name": "Κύτταρο",
       "events": 6,
-      "withImage": 6,
+      "withImage": 1,
       "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Stage7",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
+        "rocking"
       ]
     },
     {
       "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -324,6 +331,22 @@
       ]
     },
     {
+      "name": "Gagarin 205 Live Music Space",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Γυαλινο Μουσικο Θεατρο",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Oddity Club",
       "events": 5,
       "withImage": 5,
@@ -340,7 +363,7 @@
       ]
     },
     {
-      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
+      "name": "Half Note Jazz Club",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -372,14 +395,6 @@
       ]
     },
     {
-      "name": "Gagarin 205 Live Music Space",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Μεγαρο Μουσικης Κομοτηνης",
       "events": 4,
       "withImage": 4,
@@ -404,14 +419,6 @@
       ]
     },
     {
-      "name": "Γυαλινο Μουσικο Θεατρο",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "UNDERFLOW RECORD STORE",
       "events": 3,
       "withImage": 3,
@@ -425,14 +432,6 @@
       "withImage": 0,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "Μεγαρο Μουσικης Αθηνων - Αιθουσα Γιαννης Μαρινος",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
       ]
     }
   ],
