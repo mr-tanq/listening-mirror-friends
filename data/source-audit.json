@@ -1,40 +1,40 @@
 {
-  "catalogUpdatedAt": "2026-12-05T14:34:48.917Z",
-  "auditedFor": "2026-12-05",
-  "totalPublished": 1843,
-  "greekPublished": 452,
+  "catalogUpdatedAt": "2026-12-06T14:34:48.763Z",
+  "auditedFor": "2026-12-06",
+  "totalPublished": 1869,
+  "greekPublished": 432,
   "imageCoverage": {
-    "withImage": 1105,
-    "withoutImage": 738
+    "withImage": 1093,
+    "withoutImage": 776
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 452,
-      "withImage": 396,
-      "withoutImage": 56
+      "events": 432,
+      "withImage": 380,
+      "withoutImage": 52
     },
     "NL": {
-      "events": 1292,
-      "withImage": 699,
-      "withoutImage": 593
+      "events": 1331,
+      "withImage": 701,
+      "withoutImage": 630
     },
     "BE": {
-      "events": 99,
-      "withImage": 10,
-      "withoutImage": 89
+      "events": 106,
+      "withImage": 12,
+      "withoutImage": 94
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 27,
-      "withImage": 25,
+      "events": 26,
+      "withImage": 24,
       "withoutImage": 2,
-      "greekEvents": 27
+      "greekEvents": 26
     },
     "festivalinfo": {
-      "events": 12,
+      "events": 17,
       "withImage": 3,
-      "withoutImage": 9,
+      "withoutImage": 14,
       "greekEvents": 0
     },
     "floyd-calendar": {
@@ -44,52 +44,52 @@
       "greekEvents": 9
     },
     "fuzzclub-calendar": {
-      "events": 8,
-      "withImage": 8,
+      "events": 7,
+      "withImage": 7,
       "withoutImage": 0,
-      "greekEvents": 8
+      "greekEvents": 7
     },
     "gagarin-calendar": {
-      "events": 23,
-      "withImage": 22,
-      "withoutImage": 1,
-      "greekEvents": 23
+      "events": 24,
+      "withImage": 24,
+      "withoutImage": 0,
+      "greekEvents": 24
     },
     "more": {
-      "events": 319,
-      "withImage": 319,
+      "events": 305,
+      "withImage": 305,
       "withoutImage": 0,
-      "greekEvents": 319
+      "greekEvents": 305
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1067,
-      "withImage": 399,
-      "withoutImage": 668,
+      "events": 1107,
+      "withImage": 402,
+      "withoutImage": 705,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 63,
-      "withImage": 10,
-      "withoutImage": 53,
-      "greekEvents": 63
+      "events": 59,
+      "withImage": 9,
+      "withoutImage": 50,
+      "greekEvents": 59
     },
     "venue-official": {
-      "events": 309,
-      "withImage": 304,
+      "events": 310,
+      "withImage": 305,
       "withoutImage": 5,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 23,
-      "withImage": 22,
+      "published": 24,
+      "withImage": 24,
       "warning": null
     },
     "floyd-calendar": {
@@ -98,21 +98,21 @@
       "warning": null
     },
     "fuzzclub-calendar": {
-      "published": 8,
-      "withImage": 8,
+      "published": 7,
+      "withImage": 7,
       "warning": null
     },
     "anclub-index": {
-      "published": 27,
-      "withImage": 25,
+      "published": 26,
+      "withImage": 24,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 30,
-      "withImage": 27,
+      "events": 29,
+      "withImage": 26,
       "sources": [
         "anclub-index",
         "more",
@@ -122,11 +122,10 @@
     {
       "name": "Gagarin 205",
       "events": 27,
-      "withImage": 24,
+      "withImage": 25,
       "sources": [
         "gagarin-calendar",
-        "rocking",
-        "official"
+        "rocking"
       ]
     },
     {
@@ -138,14 +137,6 @@
       ]
     },
     {
-      "name": "gazarte",
-      "events": 13,
-      "withImage": 13,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "ΙΛΙΟΝ Plus",
       "events": 13,
       "withImage": 13,
@@ -154,37 +145,29 @@
       ]
     },
     {
-      "name": "Fuzz Club",
+      "name": "Kyttaro Live",
       "events": 12,
-      "withImage": 11,
+      "withImage": 12,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "gazarte",
+      "events": 12,
+      "withImage": 12,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Fuzz Club",
+      "events": 11,
+      "withImage": 10,
       "sources": [
         "fuzzclub-calendar",
         "more",
         "rocking"
-      ]
-    },
-    {
-      "name": "Klakaz",
-      "events": 11,
-      "withImage": 11,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Μουσειο Προσφυγων",
-      "events": 11,
-      "withImage": 11,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Kyttaro Live",
-      "events": 11,
-      "withImage": 11,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -196,20 +179,11 @@
       ]
     },
     {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
+      "name": "Klakaz",
       "events": 10,
       "withImage": 10,
       "sources": [
         "more"
-      ]
-    },
-    {
-      "name": "Piraeus Club Academy",
-      "events": 10,
-      "withImage": 9,
-      "sources": [
-        "more",
-        "rocking"
       ]
     },
     {
@@ -221,7 +195,7 @@
       ]
     },
     {
-      "name": "ARCH",
+      "name": "Κεντρο ελεγχου τηλεορασεων",
       "events": 9,
       "withImage": 9,
       "sources": [
@@ -229,11 +203,12 @@
       ]
     },
     {
-      "name": "Circus Entertainment Hub",
+      "name": "Piraeus Club Academy",
       "events": 9,
-      "withImage": 9,
+      "withImage": 8,
       "sources": [
-        "more"
+        "more",
+        "rocking"
       ]
     },
     {
@@ -253,7 +228,23 @@
       ]
     },
     {
-      "name": "Death Disco",
+      "name": "Circus Entertainment Hub",
+      "events": 8,
+      "withImage": 8,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "ARCH",
+      "events": 8,
+      "withImage": 8,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Half Note Jazz Club",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -277,7 +268,7 @@
       ]
     },
     {
-      "name": "AUX CLUB",
+      "name": "Μουσειο Προσφυγων",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -285,25 +276,9 @@
       ]
     },
     {
-      "name": "Oddity Club",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Half Note Jazz Club",
-      "events": 6,
-      "withImage": 6,
+      "name": "AUX CLUB",
+      "events": 7,
+      "withImage": 7,
       "sources": [
         "more"
       ]
@@ -333,7 +308,7 @@
       ]
     },
     {
-      "name": "CHRISTMAS THEATER",
+      "name": "Universe | S-2000",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -341,19 +316,19 @@
       ]
     },
     {
-      "name": "Eightball",
-      "events": 5,
-      "withImage": 1,
+      "name": "Death Disco",
+      "events": 6,
+      "withImage": 6,
       "sources": [
-        "rocking"
+        "more"
       ]
     },
     {
-      "name": "Κύτταρο",
-      "events": 5,
-      "withImage": 2,
+      "name": "CHRISTMAS THEATER",
+      "events": 6,
+      "withImage": 6,
       "sources": [
-        "rocking"
+        "more"
       ]
     },
     {
@@ -365,7 +340,15 @@
       ]
     },
     {
-      "name": "Universe | S-2000",
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Oddity Club",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -421,7 +404,23 @@
       ]
     },
     {
-      "name": "Royal Theater",
+      "name": "Κύτταρο",
+      "events": 4,
+      "withImage": 1,
+      "sources": [
+        "rocking"
+      ]
+    },
+    {
+      "name": "Eightball",
+      "events": 4,
+      "withImage": 1,
+      "sources": [
+        "rocking"
+      ]
+    },
+    {
+      "name": "Δημοτικο Θεατρο «Βαγγελης Παπαθανασιου»",
       "events": 3,
       "withImage": 3,
       "sources": [
@@ -429,7 +428,7 @@
       ]
     },
     {
-      "name": "Doryphora Gig Space",
+      "name": "Κινηματογραφος Newman",
       "events": 3,
       "withImage": 3,
       "sources": [

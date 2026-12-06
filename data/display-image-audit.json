@@ -1,51 +1,51 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T14:38:42.977Z",
-  "catalogUpdatedAt": "2026-12-05T14:34:48.917Z",
-  "auditedFor": "2026-12-05",
+  "generatedAt": "2026-12-06T14:38:51.135Z",
+  "catalogUpdatedAt": "2026-12-06T14:34:48.763Z",
+  "auditedFor": "2026-12-06",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1848,
-    "eventPoster": 1109,
+    "total": 1865,
+    "eventPoster": 1093,
     "artistPhoto": 403,
-    "noImage": 336,
-    "posterWithPhotoBackup": 466
+    "noImage": 369,
+    "posterWithPhotoBackup": 465
   },
   "byCountry": {
     "GR": {
-      "total": 452,
-      "eventPoster": 396,
-      "artistPhoto": 17,
-      "noImage": 39,
-      "posterWithPhotoBackup": 79
+      "total": 432,
+      "eventPoster": 380,
+      "artistPhoto": 15,
+      "noImage": 37,
+      "posterWithPhotoBackup": 76
     },
     "NL": {
-      "total": 1297,
-      "eventPoster": 703,
+      "total": 1327,
+      "eventPoster": 701,
       "artistPhoto": 335,
-      "noImage": 259,
-      "posterWithPhotoBackup": 380
+      "noImage": 291,
+      "posterWithPhotoBackup": 381
     },
     "BE": {
-      "total": 99,
-      "eventPoster": 10,
-      "artistPhoto": 51,
-      "noImage": 38,
-      "posterWithPhotoBackup": 7
+      "total": 106,
+      "eventPoster": 12,
+      "artistPhoto": 53,
+      "noImage": 41,
+      "posterWithPhotoBackup": 8
     }
   },
   "missingReasons": {
-    "artist-not-found": 139,
-    "album-cover-rejected": 97,
-    "artist-has-no-photo": 9,
-    "ambiguous-artist": 85,
-    "not-in-artist-cache": 6
+    "ambiguous-artist": 93,
+    "album-cover-rejected": 102,
+    "artist-not-found": 157,
+    "not-in-artist-cache": 6,
+    "artist-has-no-photo": 11
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1009,
+      "deezer": 1042,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -56,56 +56,8 @@
       }
     }
   },
-  "missingNext14Days": 83,
+  "missingNext14Days": 89,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-498064",
-      "artist": "BLTNM",
-      "date": "2026-12-05",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "rocking-20261205-27634",
-      "artist": "Kapten",
-      "date": "2026-12-05",
-      "country": "GR",
-      "venue": "Ίλιον Plus",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-498840",
-      "artist": "Reggae Fire - A Tribute to Gregory Isaacs",
-      "date": "2026-12-05",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-503260",
-      "artist": "Slome Poema ft. Tirsann' & Mavah",
-      "date": "2026-12-05",
-      "country": "NL",
-      "venue": "Vera",
-      "reason": "artist-has-no-photo"
-    },
-    {
-      "id": "podiuminfo-490243",
-      "artist": "Syntherklaas: Revenge Of The Synth",
-      "date": "2026-12-05",
-      "country": "NL",
-      "venue": "Baroeg",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-486196",
-      "artist": "Vieze Asbak B2B Kruelty All Day Long",
-      "date": "2026-12-05",
-      "country": "NL",
-      "venue": "AFAS Live",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-482706",
       "artist": "Erkan Oğur & İsmail Hakkı Demircioğlu - Masters of Anatolia",
@@ -299,6 +251,14 @@
       "reason": "artist-not-found"
     },
     {
+      "id": "podiuminfo-505170",
+      "artist": "Ginger ILL",
+      "date": "2026-12-11",
+      "country": "NL",
+      "venue": "Paard",
+      "reason": "artist-not-found"
+    },
+    {
       "id": "rocking-20261211-27640",
       "artist": "Jazz στο Μουσείο: Dimitris Tsakas",
       "date": "2026-12-11",
@@ -329,6 +289,14 @@
       "country": "NL",
       "venue": "Ziggo Dome",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-505516",
+      "artist": "Rabo Open Stage: Sophie Josephine",
+      "date": "2026-12-11",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
     },
     {
       "id": "podiuminfo-502591",
@@ -377,39 +345,55 @@
       "country": "NL",
       "venue": "Muziekgieterij",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-498525",
+      "artist": "Elias Mazian b2b Tsepo",
+      "date": "2026-12-12",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-451014",
+      "artist": "Mammoth",
+      "date": "2026-12-12",
+      "country": "NL",
+      "venue": "Melkweg",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-498444",
+      "artist": "Music Lab - Meervaart Studio x Melkweg",
+      "date": "2026-12-12",
+      "country": "NL",
+      "venue": "Melkweg",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-449254",
+      "artist": "Muziekfeest van het Jaar",
+      "date": "2026-12-12",
+      "country": "NL",
+      "venue": "Ziggo Dome",
+      "reason": "artist-not-found"
     }
   ],
   "missingOtherSamples": [
     {
-      "id": "podiuminfo-453066",
-      "artist": "Five Dollar Shake",
-      "date": "2026-12-20",
+      "id": "podiuminfo-505281",
+      "artist": "Rabo Open Winter Stage",
+      "date": "2026-12-21",
       "country": "NL",
       "venue": "TivoliVredenburg",
-      "reason": "album-cover-rejected"
+      "reason": "artist-not-found"
     },
     {
-      "id": "rocking-20261220-27590",
-      "artist": "inner:i",
-      "date": "2026-12-20",
-      "country": "GR",
-      "venue": "Temple Athens",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-465012",
-      "artist": "Yuri Honing Acoustic Quartet – This Is Not David Bowie",
-      "date": "2026-12-20",
+      "id": "podiuminfo-505282",
+      "artist": "Rabo Open Winter Stage",
+      "date": "2026-12-22",
       "country": "NL",
       "venue": "TivoliVredenburg",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "rocking-20261220-27635",
-      "artist": "Το Χριστουγεννιάτικο Παζάρι Δίσκων Του AN CLUB",
-      "date": "2026-12-20",
-      "country": "GR",
-      "venue": "AN Club",
       "reason": "artist-not-found"
     },
     {
@@ -423,6 +407,14 @@
     {
       "id": "podiuminfo-449763",
       "artist": "Dennis van Aarssen Kerstshow",
+      "date": "2026-12-23",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-505283",
+      "artist": "Rabo Open Winter Stage",
       "date": "2026-12-23",
       "country": "NL",
       "venue": "TivoliVredenburg",
@@ -509,11 +501,27 @@
       "reason": "artist-not-found"
     },
     {
+      "id": "podiuminfo-505409",
+      "artist": "Rosie Stuart",
+      "date": "2026-12-29",
+      "country": "NL",
+      "venue": "Paradiso",
+      "reason": "ambiguous-artist"
+    },
+    {
       "id": "podiuminfo-449756",
       "artist": "Classic Hits",
       "date": "2026-12-30",
       "country": "NL",
       "venue": "Grenswerk",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-505468",
+      "artist": "Onveilig Gevoel",
+      "date": "2026-12-30",
+      "country": "NL",
+      "venue": "Willemeen",
       "reason": "artist-not-found"
     },
     {
@@ -523,6 +531,14 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-505287",
+      "artist": "Rabo Open Winter Stage",
+      "date": "2027-01-02",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
     },
     {
       "id": "podiuminfo-504111",
@@ -613,12 +629,28 @@
       "reason": "artist-not-found"
     },
     {
+      "id": "podiuminfo-504957",
+      "artist": "Sole Fiesta",
+      "date": "2027-01-08",
+      "country": "NL",
+      "venue": "Vera",
+      "reason": "artist-has-no-photo"
+    },
+    {
       "id": "podiuminfo-494633",
       "artist": "Hackberry",
       "date": "2027-01-09",
       "country": "NL",
       "venue": "Vera",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-505939",
+      "artist": "Old Man’s Riot & Bayline",
+      "date": "2027-01-09",
+      "country": "NL",
+      "venue": "Paard",
+      "reason": "artist-not-found"
     },
     {
       "id": "podiuminfo-504113",
@@ -667,38 +699,6 @@
       "country": "NL",
       "venue": "dB's",
       "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-496023",
-      "artist": "W1 Cafe: Music by Rosa",
-      "date": "2027-01-13",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-479413",
-      "artist": "Het Nederlands Filmorkest - Maestro del Cinema",
-      "date": "2027-01-14",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "rocking-20270114-27606",
-      "artist": "Savatage Greek Legion Live Tribute & Παρουσίαση \"A Thousand Tales Untold\"",
-      "date": "2027-01-14",
-      "country": "GR",
-      "venue": "Κύτταρο",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-453878",
-      "artist": "ACinDC",
-      "date": "2027-01-15",
-      "country": "NL",
-      "venue": "Bibelot",
-      "reason": "artist-not-found"
     }
   ]
 }

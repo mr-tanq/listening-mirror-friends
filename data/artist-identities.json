@@ -1123,8 +1123,8 @@
       "reason": "not-found"
     },
     "glitter grotesque": {
-      "retryAfter": "2026-12-06",
-      "reason": "not-found"
+      "retryAfter": "2026-12-08",
+      "reason": "HTTP 503"
     },
     "kreukelzone": {
       "retryAfter": "2026-12-06",
@@ -1200,10 +1200,6 @@
     },
     "ultrajazz x tivolivredenburg": {
       "retryAfter": "2026-12-24",
-      "reason": "not-found"
-    },
-    "η γιορτη για τον παυλο σιδηροπουλο": {
-      "retryAfter": "2027-01-03",
       "reason": "not-found"
     }
   }
