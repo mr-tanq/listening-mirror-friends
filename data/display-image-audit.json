@@ -1,51 +1,51 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T14:38:51.135Z",
-  "catalogUpdatedAt": "2026-12-06T14:34:48.763Z",
-  "auditedFor": "2026-12-06",
+  "generatedAt": "2026-12-07T17:21:56.073Z",
+  "catalogUpdatedAt": "2026-12-07T17:17:58.796Z",
+  "auditedFor": "2026-12-07",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1865,
-    "eventPoster": 1093,
-    "artistPhoto": 403,
-    "noImage": 369,
-    "posterWithPhotoBackup": 465
+    "total": 1856,
+    "eventPoster": 1087,
+    "artistPhoto": 399,
+    "noImage": 370,
+    "posterWithPhotoBackup": 461
   },
   "byCountry": {
     "GR": {
-      "total": 432,
-      "eventPoster": 380,
+      "total": 429,
+      "eventPoster": 377,
       "artistPhoto": 15,
       "noImage": 37,
       "posterWithPhotoBackup": 76
     },
     "NL": {
-      "total": 1327,
-      "eventPoster": 701,
-      "artistPhoto": 335,
+      "total": 1320,
+      "eventPoster": 698,
+      "artistPhoto": 331,
       "noImage": 291,
-      "posterWithPhotoBackup": 381
+      "posterWithPhotoBackup": 377
     },
     "BE": {
-      "total": 106,
+      "total": 107,
       "eventPoster": 12,
       "artistPhoto": 53,
-      "noImage": 41,
+      "noImage": 42,
       "posterWithPhotoBackup": 8
     }
   },
   "missingReasons": {
-    "ambiguous-artist": 93,
-    "album-cover-rejected": 102,
-    "artist-not-found": 157,
+    "ambiguous-artist": 95,
+    "album-cover-rejected": 100,
+    "artist-not-found": 158,
     "not-in-artist-cache": 6,
     "artist-has-no-photo": 11
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1042,
+      "deezer": 1046,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -56,48 +56,8 @@
       }
     }
   },
-  "missingNext14Days": 89,
+  "missingNext14Days": 86,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-482706",
-      "artist": "Erkan Oğur & İsmail Hakkı Demircioğlu - Masters of Anatolia",
-      "date": "2026-12-06",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "rocking-20261206-27562",
-      "artist": "Glitter Grotesque: Let's Swing in New Orleans",
-      "date": "2026-12-06",
-      "country": "GR",
-      "venue": "Το Τρένο Στο Ρουφ",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-479902",
-      "artist": "Kevin Atwater",
-      "date": "2026-12-06",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-496137",
-      "artist": "Lovesick Duo",
-      "date": "2026-12-06",
-      "country": "NL",
-      "venue": "dB's",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "rocking-20261206-27474",
-      "artist": "SPK",
-      "date": "2026-12-06",
-      "country": "GR",
-      "venue": "Temple Athens",
-      "reason": "album-cover-rejected"
-    },
     {
       "id": "podiuminfo-494427",
       "artist": "Lelo",
@@ -291,6 +251,14 @@
       "reason": "artist-not-found"
     },
     {
+      "id": "podiuminfo-506018",
+      "artist": "Q Living Room x Novastof",
+      "date": "2026-12-11",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "artist-not-found"
+    },
+    {
       "id": "podiuminfo-505516",
       "artist": "Rabo Open Stage: Sophie Josephine",
       "date": "2026-12-11",
@@ -377,17 +345,41 @@
       "country": "NL",
       "venue": "Ziggo Dome",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
-      "id": "podiuminfo-505281",
-      "artist": "Rabo Open Winter Stage",
-      "date": "2026-12-21",
+      "id": "podiuminfo-453741",
+      "artist": "Nacht van de Nederpop XXL",
+      "date": "2026-12-12",
+      "country": "NL",
+      "venue": "AFAS Live",
+      "reason": "not-in-artist-cache"
+    },
+    {
+      "id": "podiuminfo-498678",
+      "artist": "Sub Rosa Label Night",
+      "date": "2026-12-12",
+      "country": "BE",
+      "venue": "Botanique",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-501648",
+      "artist": "Utrechtse Meezingerij met Dickens Kerstkoor Mizzelto",
+      "date": "2026-12-12",
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
     },
+    {
+      "id": "podiuminfo-504327",
+      "artist": "Artin Muziek & Friends",
+      "date": "2026-12-13",
+      "country": "NL",
+      "venue": "Patronaat",
+      "reason": "artist-not-found"
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-505282",
       "artist": "Rabo Open Winter Stage",
@@ -499,6 +491,14 @@
       "country": "NL",
       "venue": "Grenswerk",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "rocking-20261229-27644",
+      "artist": "Mechanimal",
+      "date": "2026-12-29",
+      "country": "GR",
+      "venue": "Ίλιον Plus",
+      "reason": "album-cover-rejected"
     },
     {
       "id": "podiuminfo-505409",

@@ -1,35 +1,35 @@
 {
-  "catalogUpdatedAt": "2026-12-06T14:34:48.763Z",
-  "auditedFor": "2026-12-06",
-  "totalPublished": 1869,
-  "greekPublished": 432,
+  "catalogUpdatedAt": "2026-12-07T17:17:58.796Z",
+  "auditedFor": "2026-12-07",
+  "totalPublished": 1855,
+  "greekPublished": 429,
   "imageCoverage": {
-    "withImage": 1093,
-    "withoutImage": 776
+    "withImage": 1086,
+    "withoutImage": 769
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 432,
-      "withImage": 380,
+      "events": 429,
+      "withImage": 377,
       "withoutImage": 52
     },
     "NL": {
-      "events": 1331,
-      "withImage": 701,
-      "withoutImage": 630
+      "events": 1319,
+      "withImage": 697,
+      "withoutImage": 622
     },
     "BE": {
-      "events": 106,
+      "events": 107,
       "withImage": 12,
-      "withoutImage": 94
+      "withoutImage": 95
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 26,
-      "withImage": 24,
+      "events": 31,
+      "withImage": 29,
       "withoutImage": 2,
-      "greekEvents": 26
+      "greekEvents": 31
     },
     "festivalinfo": {
       "events": 17,
@@ -44,52 +44,52 @@
       "greekEvents": 9
     },
     "fuzzclub-calendar": {
-      "events": 7,
-      "withImage": 7,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 7
+      "greekEvents": 6
     },
     "gagarin-calendar": {
-      "events": 24,
-      "withImage": 24,
+      "events": 23,
+      "withImage": 23,
       "withoutImage": 0,
-      "greekEvents": 24
+      "greekEvents": 23
     },
     "more": {
-      "events": 305,
-      "withImage": 305,
+      "events": 299,
+      "withImage": 299,
       "withoutImage": 0,
-      "greekEvents": 305
+      "greekEvents": 299
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1107,
-      "withImage": 402,
-      "withoutImage": 705,
+      "events": 1101,
+      "withImage": 403,
+      "withoutImage": 698,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 59,
-      "withImage": 9,
+      "events": 58,
+      "withImage": 8,
       "withoutImage": 50,
-      "greekEvents": 59
+      "greekEvents": 58
     },
     "venue-official": {
-      "events": 310,
-      "withImage": 305,
+      "events": 305,
+      "withImage": 300,
       "withoutImage": 5,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 24,
-      "withImage": 24,
+      "published": 23,
+      "withImage": 23,
       "warning": null
     },
     "floyd-calendar": {
@@ -98,21 +98,21 @@
       "warning": null
     },
     "fuzzclub-calendar": {
-      "published": 7,
-      "withImage": 7,
+      "published": 6,
+      "withImage": 6,
       "warning": null
     },
     "anclub-index": {
-      "published": 26,
-      "withImage": 24,
+      "published": 31,
+      "withImage": 29,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 29,
-      "withImage": 26,
+      "events": 34,
+      "withImage": 31,
       "sources": [
         "anclub-index",
         "more",
@@ -125,12 +125,13 @@
       "withImage": 25,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
       ]
     },
     {
       "name": "Το Τρένο Στο Ρουφ",
-      "events": 18,
+      "events": 17,
       "withImage": 0,
       "sources": [
         "rocking"
@@ -138,8 +139,8 @@
     },
     {
       "name": "ΙΛΙΟΝ Plus",
-      "events": 13,
-      "withImage": 13,
+      "events": 14,
+      "withImage": 14,
       "sources": [
         "more"
       ]
@@ -158,16 +159,6 @@
       "withImage": 12,
       "sources": [
         "more"
-      ]
-    },
-    {
-      "name": "Fuzz Club",
-      "events": 11,
-      "withImage": 10,
-      "sources": [
-        "fuzzclub-calendar",
-        "more",
-        "rocking"
       ]
     },
     {
@@ -192,6 +183,16 @@
       "withImage": 10,
       "sources": [
         "more"
+      ]
+    },
+    {
+      "name": "Fuzz Club",
+      "events": 10,
+      "withImage": 9,
+      "sources": [
+        "fuzzclub-calendar",
+        "more",
+        "rocking"
       ]
     },
     {
@@ -220,14 +221,6 @@
       ]
     },
     {
-      "name": "Temple Athens",
-      "events": 8,
-      "withImage": 1,
-      "sources": [
-        "rocking"
-      ]
-    },
-    {
       "name": "Circus Entertainment Hub",
       "events": 8,
       "withImage": 8,
@@ -236,17 +229,17 @@
       ]
     },
     {
-      "name": "ARCH",
+      "name": "Temple Athens",
       "events": 8,
-      "withImage": 8,
+      "withImage": 1,
       "sources": [
-        "more"
+        "rocking"
       ]
     },
     {
-      "name": "Half Note Jazz Club",
-      "events": 7,
-      "withImage": 7,
+      "name": "ARCH",
+      "events": 8,
+      "withImage": 8,
       "sources": [
         "more"
       ]
@@ -279,6 +272,14 @@
       "name": "AUX CLUB",
       "events": 7,
       "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Half Note Jazz Club",
+      "events": 6,
+      "withImage": 6,
       "sources": [
         "more"
       ]
@@ -364,22 +365,6 @@
       ]
     },
     {
-      "name": "Μεγαρο Μουσικης Κομοτηνης",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Γυαλινο Μουσικο Θεατρο",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Gagarin 205 Live Music Space",
       "events": 4,
       "withImage": 4,
@@ -429,6 +414,22 @@
     },
     {
       "name": "Κινηματογραφος Newman",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Route 06",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Γυαλινο Μουσικο Θεατρο",
       "events": 3,
       "withImage": 3,
       "sources": [

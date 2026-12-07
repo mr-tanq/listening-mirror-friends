@@ -1107,7 +1107,7 @@
       "reason": "not-found"
     },
     "muziekfeest van het jaar": {
-      "retryAfter": "2026-12-07",
+      "retryAfter": "2026-12-09",
       "reason": "HTTP 503"
     },
     "disco inferno met discophonic orchestra": {
@@ -1200,6 +1200,10 @@
     },
     "ultrajazz x tivolivredenburg": {
       "retryAfter": "2026-12-24",
+      "reason": "not-found"
+    },
+    "rabo open winter stage": {
+      "retryAfter": "2027-01-06",
       "reason": "not-found"
     }
   }

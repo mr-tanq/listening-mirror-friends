@@ -1,52 +1,7 @@
 {
-  "generatedAt": "2026-12-06T14:38:15.890Z",
+  "generatedAt": "2026-12-07T17:21:21.670Z",
   "note": "Official artwork matched to catalogue concerts. Images can be direct-linked from validated official public event pages without rehosting when imageUse is direct-link. Explicitly permitted assets remain separately supported; pending and denied do not publish.",
   "candidates": [
-    {
-      "eventId": "podiuminfo-479103",
-      "venue": "013",
-      "eventUrl": "https://www.013.nl/programma/140186/froukje-extra-show",
-      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Persfoto-Froukje-fotograaf_-Pasqual-Dominic.jpg?mtime=1779776487",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-497817",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/ledbyher/2941187",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Lead-Press-Shot-by-Alex-DCruze-_11zon.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-463829",
-      "venue": "effenaar",
-      "eventUrl": "https://www.effenaar.nl/agenda/maite-hontele-la-novia",
-      "image": "https://d12y285rxlbnxt.cloudfront.net/2026-04/%20%E2%80%93%201920x1080%20WebsiteMaiite%20Honte.png",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-495517",
-      "venue": "patronaat",
-      "eventUrl": "https://patronaat.nl/event/nervy-06-12-26/",
-      "image": "https://patronaat.nl/app/uploads/2026/09/NERVY_poster2026_Amsterdam-1-scaled.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "venue-paard-2026-12-06-oshi-fest-2026",
-      "venue": "paard",
-      "eventUrl": "https://www.paard.nl/event/oshi-fest-2026-2/",
-      "image": "https://www.paard.nl/wp-content/uploads/2026/10/OSHI-FEST-banner-2026-600x600.png",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
     {
       "eventId": "podiuminfo-457215",
       "venue": "paradiso",
@@ -245,6 +200,15 @@
       "published": false
     },
     {
+      "eventId": "venue-paradiso-2026-12-10-passion-deez-b2b-dann",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/closecall-invites-passion-deez-friends-dip/2953931",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/CloseCallPassionDeez_Banner-Large.jpeg",
+      "confidence": 1,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
       "eventId": "podiuminfo-465732",
       "venue": "bibelot",
       "eventUrl": "https://bibelot.net/programma/peter-the-test-tube-babies-uk-de-badslippers/",
@@ -373,6 +337,15 @@
       "venue": "013",
       "eventUrl": "https://www.013.nl/programma/162121/spanish-heat",
       "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/03_SH-TIL-11.12-BANNER.jpg?mtime=1793276751",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2026-12-11-we-love-00s",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/we-love-00s/2955165",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/WeLove00s.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -2793,15 +2766,6 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-02-10-tba",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/dangelo-celebration-the-black-messiah/2956675",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/DAngelo2015_Paradiso05-1765471372.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
       "eventId": "podiuminfo-490284",
       "venue": "paard",
       "eventUrl": "https://www.paard.nl/event/the-vernon-spring/",
@@ -4431,21 +4395,21 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-03-17-lael-neale",
+      "eventId": "podiuminfo-494248",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/lael-neale/2931775",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/LN-by-Cristian-Bravo-2-1789139356.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-doornroosje-2027-03-17-the-haunted-youth",
+      "eventId": "podiuminfo-484654",
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/the-haunted-youth-2/",
       "image": "https://www.doornroosje.nl/app/uploads/2026/07/c-The-Haunted-Youth_web-1200x630.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
