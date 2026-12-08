@@ -1,27 +1,27 @@
 {
-  "catalogUpdatedAt": "2026-12-07T17:17:58.796Z",
-  "auditedFor": "2026-12-07",
-  "totalPublished": 1855,
-  "greekPublished": 429,
+  "catalogUpdatedAt": "2026-12-08T16:56:58.359Z",
+  "auditedFor": "2026-12-08",
+  "totalPublished": 1870,
+  "greekPublished": 437,
   "imageCoverage": {
-    "withImage": 1086,
-    "withoutImage": 769
+    "withImage": 1096,
+    "withoutImage": 774
   },
   "imageCoverageByCountry": {
-    "GR": {
-      "events": 429,
-      "withImage": 377,
-      "withoutImage": 52
-    },
     "NL": {
-      "events": 1319,
-      "withImage": 697,
-      "withoutImage": 622
+      "events": 1326,
+      "withImage": 700,
+      "withoutImage": 626
     },
     "BE": {
       "events": 107,
       "withImage": 12,
       "withoutImage": 95
+    },
+    "GR": {
+      "events": 437,
+      "withImage": 384,
+      "withoutImage": 53
     }
   },
   "sources": {
@@ -38,10 +38,10 @@
       "greekEvents": 0
     },
     "floyd-calendar": {
-      "events": 9,
-      "withImage": 9,
-      "withoutImage": 0,
-      "greekEvents": 9
+      "events": 11,
+      "withImage": 10,
+      "withoutImage": 1,
+      "greekEvents": 11
     },
     "fuzzclub-calendar": {
       "events": 6,
@@ -50,51 +50,51 @@
       "greekEvents": 6
     },
     "gagarin-calendar": {
-      "events": 23,
-      "withImage": 23,
+      "events": 24,
+      "withImage": 24,
       "withoutImage": 0,
-      "greekEvents": 23
+      "greekEvents": 24
     },
     "more": {
-      "events": 299,
-      "withImage": 299,
+      "events": 306,
+      "withImage": 306,
       "withoutImage": 0,
-      "greekEvents": 299
+      "greekEvents": 306
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1101,
-      "withImage": 403,
-      "withoutImage": 698,
+      "events": 1107,
+      "withImage": 405,
+      "withoutImage": 702,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 58,
-      "withImage": 8,
+      "events": 57,
+      "withImage": 7,
       "withoutImage": 50,
-      "greekEvents": 58
+      "greekEvents": 57
     },
     "venue-official": {
-      "events": 305,
-      "withImage": 300,
+      "events": 306,
+      "withImage": 301,
       "withoutImage": 5,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 23,
-      "withImage": 23,
+      "published": 24,
+      "withImage": 24,
       "warning": null
     },
     "floyd-calendar": {
-      "published": 9,
-      "withImage": 9,
+      "published": 11,
+      "withImage": 10,
       "warning": null
     },
     "fuzzclub-calendar": {
@@ -111,8 +111,8 @@
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 34,
-      "withImage": 31,
+      "events": 35,
+      "withImage": 32,
       "sources": [
         "anclub-index",
         "more",
@@ -125,8 +125,7 @@
       "withImage": 25,
       "sources": [
         "gagarin-calendar",
-        "rocking",
-        "official"
+        "rocking"
       ]
     },
     {
@@ -139,14 +138,22 @@
     },
     {
       "name": "ΙΛΙΟΝ Plus",
-      "events": 14,
-      "withImage": 14,
+      "events": 15,
+      "withImage": 15,
       "sources": [
         "more"
       ]
     },
     {
       "name": "Kyttaro Live",
+      "events": 13,
+      "withImage": 13,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
       "events": 12,
       "withImage": 12,
       "sources": [
@@ -159,6 +166,14 @@
       "withImage": 12,
       "sources": [
         "more"
+      ]
+    },
+    {
+      "name": "Floyd Live Music Venue",
+      "events": 11,
+      "withImage": 10,
+      "sources": [
+        "floyd-calendar"
       ]
     },
     {
@@ -178,14 +193,6 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
-      "events": 10,
-      "withImage": 10,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Fuzz Club",
       "events": 10,
       "withImage": 9,
@@ -193,14 +200,6 @@
         "fuzzclub-calendar",
         "more",
         "rocking"
-      ]
-    },
-    {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
-      "events": 9,
-      "withImage": 9,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -213,15 +212,23 @@
       ]
     },
     {
-      "name": "Floyd Live Music Venue",
+      "name": "ARCH",
       "events": 9,
       "withImage": 9,
       "sources": [
-        "floyd-calendar"
+        "more"
       ]
     },
     {
       "name": "Circus Entertainment Hub",
+      "events": 8,
+      "withImage": 8,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Κεντρο ελεγχου τηλεορασεων",
       "events": 8,
       "withImage": 8,
       "sources": [
@@ -237,7 +244,7 @@
       ]
     },
     {
-      "name": "ARCH",
+      "name": "AUX CLUB",
       "events": 8,
       "withImage": 8,
       "sources": [
@@ -245,7 +252,23 @@
       ]
     },
     {
+      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Stage7",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -261,41 +284,17 @@
       ]
     },
     {
+      "name": "CHRISTMAS THEATER",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Μουσειο Προσφυγων",
       "events": 7,
       "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "AUX CLUB",
-      "events": 7,
-      "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Half Note Jazz Club",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Stage7",
-      "events": 6,
-      "withImage": 6,
       "sources": [
         "more"
       ]
@@ -325,9 +324,9 @@
       ]
     },
     {
-      "name": "CHRISTMAS THEATER",
-      "events": 6,
-      "withImage": 6,
+      "name": "Half Note Jazz Club",
+      "events": 5,
+      "withImage": 5,
       "sources": [
         "more"
       ]
@@ -365,14 +364,6 @@
       ]
     },
     {
-      "name": "Gagarin 205 Live Music Space",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "ROHAS ATHENS LIVE STAGE",
       "events": 4,
       "withImage": 4,
@@ -405,14 +396,6 @@
       ]
     },
     {
-      "name": "Δημοτικο Θεατρο «Βαγγελης Παπαθανασιου»",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Κινηματογραφος Newman",
       "events": 3,
       "withImage": 3,
@@ -430,6 +413,23 @@
     },
     {
       "name": "Γυαλινο Μουσικο Θεατρο",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Principal Club Theater",
+      "events": 3,
+      "withImage": 2,
+      "sources": [
+        "rocking",
+        "official"
+      ]
+    },
+    {
+      "name": "Μεγαρο Μουσικης Κομοτηνης",
       "events": 3,
       "withImage": 3,
       "sources": [

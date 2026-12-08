@@ -1,32 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T17:21:56.073Z",
-  "catalogUpdatedAt": "2026-12-07T17:17:58.796Z",
-  "auditedFor": "2026-12-07",
+  "generatedAt": "2026-12-08T17:00:52.203Z",
+  "catalogUpdatedAt": "2026-12-08T16:56:58.359Z",
+  "auditedFor": "2026-12-08",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1856,
-    "eventPoster": 1087,
-    "artistPhoto": 399,
-    "noImage": 370,
-    "posterWithPhotoBackup": 461
+    "total": 1874,
+    "eventPoster": 1102,
+    "artistPhoto": 400,
+    "noImage": 372,
+    "posterWithPhotoBackup": 463
   },
   "byCountry": {
-    "GR": {
-      "total": 429,
-      "eventPoster": 377,
-      "artistPhoto": 15,
-      "noImage": 37,
-      "posterWithPhotoBackup": 76
-    },
     "NL": {
-      "total": 1320,
-      "eventPoster": 698,
+      "total": 1330,
+      "eventPoster": 706,
       "artistPhoto": 331,
-      "noImage": 291,
-      "posterWithPhotoBackup": 377
+      "noImage": 293,
+      "posterWithPhotoBackup": 378
     },
     "BE": {
       "total": 107,
@@ -34,18 +27,25 @@
       "artistPhoto": 53,
       "noImage": 42,
       "posterWithPhotoBackup": 8
+    },
+    "GR": {
+      "total": 437,
+      "eventPoster": 384,
+      "artistPhoto": 16,
+      "noImage": 37,
+      "posterWithPhotoBackup": 77
     }
   },
   "missingReasons": {
-    "ambiguous-artist": 95,
-    "album-cover-rejected": 100,
+    "ambiguous-artist": 96,
+    "album-cover-rejected": 101,
     "artist-not-found": 158,
     "not-in-artist-cache": 6,
     "artist-has-no-photo": 11
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1046,
+      "deezer": 1049,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -56,16 +56,8 @@
       }
     }
   },
-  "missingNext14Days": 86,
+  "missingNext14Days": 87,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-494427",
-      "artist": "Lelo",
-      "date": "2026-12-07",
-      "country": "NL",
-      "venue": "Paradiso",
-      "reason": "ambiguous-artist"
-    },
     {
       "id": "podiuminfo-498522",
       "artist": "Nayte",
@@ -377,25 +369,17 @@
       "country": "NL",
       "venue": "Patronaat",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
-      "id": "podiuminfo-505282",
-      "artist": "Rabo Open Winter Stage",
-      "date": "2026-12-22",
+      "id": "podiuminfo-456935",
+      "artist": "Filmconcert Hitchcock: The Lodger",
+      "date": "2026-12-13",
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
-    },
-    {
-      "id": "venue-paradiso-2026-12-22-tba",
-      "artist": "TBA",
-      "date": "2026-12-22",
-      "country": "NL",
-      "venue": "Paradiso",
-      "reason": "not-in-artist-cache"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-449763",
       "artist": "Dennis van Aarssen Kerstshow",
@@ -699,6 +683,22 @@
       "country": "NL",
       "venue": "dB's",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-496023",
+      "artist": "W1 Cafe: Music by Rosa",
+      "date": "2027-01-13",
+      "country": "NL",
+      "venue": "Willemeen",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-505558",
+      "artist": "EPEX 2027 - Thursday",
+      "date": "2027-01-14",
+      "country": "NL",
+      "venue": "Vera",
+      "reason": "artist-not-found"
     }
   ]
 }

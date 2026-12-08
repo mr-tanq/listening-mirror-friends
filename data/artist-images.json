@@ -7924,7 +7924,7 @@
         "text": "Photo: heather-c / Wikimedia · CC BY-SA 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Otis_Gibbs_2009_(cropped).jpg"
       },
-      "checkedAt": "2026-12-07T17:16:22.720Z"
+      "checkedAt": "2026-12-08T16:55:18.036Z"
     },
     "rymden": {
       "name": "Rymden",
@@ -7936,7 +7936,7 @@
         "text": "Photo: Tore Sætre / Wikimedia · CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Rymden_Oslo_Jazzfestival_2024_(181721).jpg"
       },
-      "checkedAt": "2026-12-07T17:16:22.720Z"
+      "checkedAt": "2026-12-08T16:55:18.036Z"
     },
     "whitechapel": {
       "name": "Whitechapel",
@@ -7956,7 +7956,7 @@
         "text": "Photo: Abbi London / Wikimedia · CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Whitechapel_(c)abbilondon.jpg"
       },
-      "checkedAt": "2026-12-07T17:16:22.720Z"
+      "checkedAt": "2026-12-08T16:55:18.036Z"
     },
     "the bootleg beatles": {
       "name": "The Bootleg Beatles",
@@ -7968,7 +7968,7 @@
         "text": "Photo: TROS / Wikimedia · CC BY-SA 3.0 NL",
         "url": "https://commons.wikimedia.org/wiki/File:The_Bootleg_Beatles.jpg"
       },
-      "checkedAt": "2026-12-07T17:16:22.720Z"
+      "checkedAt": "2026-12-08T16:55:18.036Z"
     },
     "ayra starr": {
       "name": "Ayra Starr",
@@ -14028,6 +14028,48 @@
       },
       "wikidata": "Q105542333",
       "checkedAt": "2026-12-07T17:16:05.105Z"
+    },
+    "dea matrona": {
+      "name": "Dea Matrona",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/de98071d1980648ef9b049ef25dd04da/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 52077002,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/52077002",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/52077002"
+      },
+      "checkedAt": "2026-12-08T16:54:44.119Z"
+    },
+    "paul heaton": {
+      "name": "Paul Heaton",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/468561faf6b4c162ea56429f6add0056/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 75163,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/75163",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/75163"
+      },
+      "checkedAt": "2026-12-08T16:54:52.275Z"
+    },
+    "brainstory": {
+      "name": "Brainstory",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/a0f1f1630917a7eb70f4a83ee6c1c3a5/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 8961188,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/8961188",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/8961188"
+      },
+      "checkedAt": "2026-12-08T16:54:53.473Z"
     }
   },
   "attempted": {
@@ -14100,22 +14142,6 @@
     "de hardheid": {
       "retryAfter": "2027-01-04",
       "reason": "album-cover-as-portrait"
-    },
-    "lelo": {
-      "retryAfter": "2027-01-04",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        789405,
-        418329552,
-        418329572,
-        418329562,
-        418329482,
-        418329462,
-        418329512,
-        161323832,
-        418329472,
-        418329502
-      ]
     },
     "nayte": {
       "retryAfter": "2027-01-04",
@@ -14865,38 +14891,38 @@
       ]
     },
     "torn from oblivion": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "album-cover-as-portrait"
     },
     "frankie stew": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "album-cover-as-portrait"
     },
     "isabel pronk": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "no-photo",
       "deezerCandidates": [
         278111361
       ]
     },
     "harvey gunn": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "no-photo",
       "deezerCandidates": [
         13444319
       ]
     },
     "friends dansen op een vulkaan": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "not-found"
     },
     "the elvis concert": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "not-found",
       "urgentRetried": true
     },
     "martin fondse": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "album-cover-as-portrait"
     },
     "mico": {
@@ -14917,19 +14943,19 @@
       ]
     },
     "undercurrent trio": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "album-cover-as-portrait"
     },
     "femi dawkins woodcraft": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "not-found"
     },
     "wolfert brederode tim langedijk": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "not-found"
     },
     "angelika niescier suzan veneman": {
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2027-01-07",
       "reason": "not-found"
     },
     "grimner waylander vansind": {
@@ -15117,21 +15143,6 @@
     "highguest": {
       "retryAfter": "2026-12-09",
       "reason": "album-cover-as-portrait"
-    },
-    "andronikos quartet short stories": {
-      "retryAfter": "2026-12-24",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "γιωργος θεοφανους": {
-      "retryAfter": "2026-12-25",
-      "reason": "not-found",
-      "urgentRetried": true
-    },
-    "συννεφα με παντελονια": {
-      "retryAfter": "2026-12-25",
-      "reason": "not-found",
-      "urgentRetried": true
     },
     "ephemeral interval": {
       "retryAfter": "2026-12-26",
@@ -15354,16 +15365,19 @@
       ]
     },
     "vitreum": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "12ος πιθηκος": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "80 s verantwoord": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "bar hollandia": {
       "retryAfter": "2026-12-09",
@@ -16265,10 +16279,6 @@
         379265001
       ]
     },
-    "andronikos quartet": {
-      "retryAfter": "2026-12-09",
-      "reason": "not-found"
-    },
     "blame canada": {
       "retryAfter": "2026-12-09",
       "reason": "no-photo",
@@ -16392,11 +16402,6 @@
     "the chris fillmore band": {
       "retryAfter": "2026-12-10",
       "reason": "album-cover-as-portrait"
-    },
-    "irida library concerts 2026 2027": {
-      "retryAfter": "2026-12-25",
-      "reason": "not-found",
-      "urgentRetried": true
     },
     "κωστας τουρνας": {
       "retryAfter": "2026-12-10",
@@ -16867,8 +16872,9 @@
       "urgentRetried": true
     },
     "ariana grande night": {
-      "retryAfter": "2026-12-13",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "gadless foyer sessions": {
       "retryAfter": "2026-12-13",
@@ -17235,11 +17241,6 @@
         409865522,
         106524722
       ]
-    },
-    "three times three 2": {
-      "retryAfter": "2026-12-25",
-      "reason": "not-found",
-      "urgentRetried": true
     },
     "eli and the portraits": {
       "retryAfter": "2026-12-26",
@@ -17666,16 +17667,19 @@
       "urgentRetried": true
     },
     "veslemes x trichromi at klakaz": {
-      "retryAfter": "2026-12-24",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "λητω αμπατζη": {
-      "retryAfter": "2026-12-24",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "μανι μετα τα μεσανυχτα rematch": {
-      "retryAfter": "2026-12-24",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "οι γυναικες δημιουργουν χρυσουλα κεχαγιογλου": {
       "retryAfter": "2026-12-24",
@@ -18496,8 +18500,9 @@
       "reason": "not-found"
     },
     "κατω απο το δεντρο roots n blues": {
-      "retryAfter": "2027-01-02",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "κατω απο το δεντρο roots": {
       "retryAfter": "2027-01-02",
@@ -18985,14 +18990,6 @@
       "retryAfter": "2027-01-05",
       "reason": "album-cover-as-portrait"
     },
-    "teddy swims": {
-      "retryAfter": "2027-02-04",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        64927672,
-        412403111
-      ]
-    },
     "mr polska": {
       "retryAfter": "2027-02-04",
       "reason": "ambiguous-same-name",
@@ -19104,8 +19101,9 @@
       "reason": "not-found"
     },
     "013 backstage tour": {
-      "retryAfter": "2027-01-05",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "organ ized mozart": {
       "retryAfter": "2027-01-05",
@@ -19144,8 +19142,9 @@
       "reason": "album-cover-as-portrait"
     },
     "q living room x novastof": {
-      "retryAfter": "2027-01-06",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "mechanimal": {
       "retryAfter": "2027-01-06",
@@ -19206,12 +19205,14 @@
       ]
     },
     "passion deez b2b dann": {
-      "retryAfter": "2027-01-06",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "we love 00s": {
-      "retryAfter": "2027-01-06",
-      "reason": "not-found"
+      "retryAfter": "2027-01-07",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "christmas art με το trio clargott": {
       "retryAfter": "2027-01-06",
@@ -19275,6 +19276,102 @@
     "katie bitchcoin": {
       "retryAfter": "2027-01-06",
       "reason": "album-cover-as-portrait"
+    },
+    "de grote kerst sing a long show": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "jpegmafia": {
+      "retryAfter": "2027-02-06",
+      "reason": "ambiguous-same-name",
+      "deezerCandidates": [
+        10785056,
+        419534222
+      ]
+    },
+    "lorren": {
+      "retryAfter": "2027-02-06",
+      "reason": "ambiguous-same-name",
+      "deezerCandidates": [
+        5013471,
+        90544152,
+        230953875,
+        90544292
+      ]
+    },
+    "sven figee": {
+      "retryAfter": "2027-01-07",
+      "reason": "album-cover-as-portrait"
+    },
+    "indiesleaze": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "cannibal radio clubnight": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "αλεξανδρος κτιστακης": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "γιαννης μαλαμας": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "stavros lantsias quartet": {
+      "retryAfter": "2027-01-07",
+      "reason": "album-cover-as-portrait"
+    },
+    "κωστης χρηστος βεργος στο σταυρο του νοτου": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "k pop encore": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "λαθραια εποχη ο θοδωρης νικολαου": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "ηλιας ασβεστοπουλος": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "ila": {
+      "retryAfter": "2027-02-06",
+      "reason": "ambiguous-same-name",
+      "deezerCandidates": [
+        287073941,
+        287078341,
+        287075891,
+        188366
+      ]
+    },
+    "daria kolosova toccororo": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "john carroll kirbyc": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "original enigma voices show": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "stavros lantsias": {
+      "retryAfter": "2027-01-07",
+      "reason": "album-cover-as-portrait"
+    },
+    "η μαριαννα ζαχου": {
+      "retryAfter": "2027-01-07",
+      "reason": "not-found"
+    },
+    "faceless envoy": {
+      "retryAfter": "2027-01-07",
+      "reason": "album-cover-as-portrait"
     }
   },
   "wikimediaAttempted": {
@@ -19297,11 +19394,6 @@
       "strategyVersion": 8,
       "retryAfter": "2026-12-23",
       "reason": "no-licensed-commons-photo"
-    },
-    "lelo": {
-      "strategyVersion": 4,
-      "retryAfter": "2026-12-21",
-      "reason": "no-confirmed-musician"
     },
     "peter the test tube babies": {
       "strategyVersion": 4,
@@ -20529,36 +20621,6 @@
       "reason": "no-confirmed-musician"
     },
     "papazo": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-07",
-      "reason": "no-confirmed-musician"
-    },
-    "andronikos quartet short stories": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-07",
-      "reason": "no-confirmed-musician"
-    },
-    "irida library concerts 2026 2027": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-07",
-      "reason": "no-confirmed-musician"
-    },
-    "three times three 2": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-07",
-      "reason": "no-confirmed-musician"
-    },
-    "γιωργος θεοφανους": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-07",
-      "reason": "no-confirmed-musician"
-    },
-    "συννεφα με παντελονια": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-07",
-      "reason": "no-confirmed-musician"
-    },
-    "andronikos quartet": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-07",
       "reason": "no-confirmed-musician"
@@ -22006,6 +22068,131 @@
     "tribute to dimebag": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-21",
+      "reason": "no-confirmed-musician"
+    },
+    "indiesleaze": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "cannibal radio clubnight": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "αλεξανδρος κτιστακης": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "γιαννης μαλαμας": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "prejudice reborn": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "de grote kerst sing a long show": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "μπρατιμια": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "χρονια που φευγουν τραγουδια που μενουν": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "effenaar oud": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "nye 2027": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "parasol nye": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "patronaatje tot t gaatje": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "plan de champagne": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "stardust jitterbuggin met amsterdam beatclub": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "we love 80s": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "δημητρης μπασης ρεβεγιον παραμονης πρωτοχρονιας": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "πρωτοχρονιατικο ρεβεγιον χατζηνασιος": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "ρεβεγιον πρωτοχρονιας στο melissa music theater": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "συνδρομες στο ket": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "ath dnb unity": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "nieuwjaarsgala": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "uv36 nye marathon": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "μπλε 01 ιανουαριου rohas athens": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "bakv": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
+      "reason": "no-confirmed-musician"
+    },
+    "happy rockin new year": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-22",
       "reason": "no-confirmed-musician"
     }
   },
