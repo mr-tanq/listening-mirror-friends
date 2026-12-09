@@ -1,35 +1,35 @@
 {
-  "catalogUpdatedAt": "2026-12-08T16:56:58.359Z",
-  "auditedFor": "2026-12-08",
-  "totalPublished": 1870,
-  "greekPublished": 437,
+  "catalogUpdatedAt": "2026-12-09T19:12:32.770Z",
+  "auditedFor": "2026-12-09",
+  "totalPublished": 1898,
+  "greekPublished": 449,
   "imageCoverage": {
-    "withImage": 1096,
-    "withoutImage": 774
+    "withImage": 1114,
+    "withoutImage": 784
   },
   "imageCoverageByCountry": {
+    "GR": {
+      "events": 449,
+      "withImage": 396,
+      "withoutImage": 53
+    },
     "NL": {
-      "events": 1326,
-      "withImage": 700,
-      "withoutImage": 626
+      "events": 1342,
+      "withImage": 707,
+      "withoutImage": 635
     },
     "BE": {
       "events": 107,
-      "withImage": 12,
-      "withoutImage": 95
-    },
-    "GR": {
-      "events": 437,
-      "withImage": 384,
-      "withoutImage": 53
+      "withImage": 11,
+      "withoutImage": 96
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 31,
-      "withImage": 29,
+      "events": 33,
+      "withImage": 31,
       "withoutImage": 2,
-      "greekEvents": 31
+      "greekEvents": 33
     },
     "festivalinfo": {
       "events": 17,
@@ -50,27 +50,27 @@
       "greekEvents": 6
     },
     "gagarin-calendar": {
-      "events": 24,
-      "withImage": 24,
+      "events": 23,
+      "withImage": 23,
       "withoutImage": 0,
-      "greekEvents": 24
+      "greekEvents": 23
     },
     "more": {
-      "events": 306,
-      "withImage": 306,
+      "events": 316,
+      "withImage": 316,
       "withoutImage": 0,
-      "greekEvents": 306
+      "greekEvents": 316
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1107,
-      "withImage": 405,
-      "withoutImage": 702,
+      "events": 1122,
+      "withImage": 410,
+      "withoutImage": 712,
       "greekEvents": 0
     },
     "rocking": {
@@ -80,16 +80,16 @@
       "greekEvents": 57
     },
     "venue-official": {
-      "events": 306,
-      "withImage": 301,
+      "events": 307,
+      "withImage": 302,
       "withoutImage": 5,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 24,
-      "withImage": 24,
+      "published": 23,
+      "withImage": 23,
       "warning": null
     },
     "floyd-calendar": {
@@ -103,16 +103,16 @@
       "warning": null
     },
     "anclub-index": {
-      "published": 31,
-      "withImage": 29,
+      "published": 33,
+      "withImage": 31,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 35,
-      "withImage": 32,
+      "events": 37,
+      "withImage": 34,
       "sources": [
         "anclub-index",
         "more",
@@ -125,7 +125,8 @@
       "withImage": 25,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
       ]
     },
     {
@@ -138,14 +139,22 @@
     },
     {
       "name": "ΙΛΙΟΝ Plus",
-      "events": 15,
-      "withImage": 15,
+      "events": 16,
+      "withImage": 16,
       "sources": [
         "more"
       ]
     },
     {
       "name": "Kyttaro Live",
+      "events": 14,
+      "withImage": 14,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "gazarte",
       "events": 13,
       "withImage": 13,
       "sources": [
@@ -153,7 +162,7 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "name": "Klakaz",
       "events": 12,
       "withImage": 12,
       "sources": [
@@ -161,7 +170,7 @@
       ]
     },
     {
-      "name": "gazarte",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
       "events": 12,
       "withImage": 12,
       "sources": [
@@ -185,14 +194,6 @@
       ]
     },
     {
-      "name": "Klakaz",
-      "events": 10,
-      "withImage": 10,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Fuzz Club",
       "events": 10,
       "withImage": 9,
@@ -203,20 +204,20 @@
       ]
     },
     {
+      "name": "ARCH",
+      "events": 10,
+      "withImage": 10,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Piraeus Club Academy",
       "events": 9,
       "withImage": 8,
       "sources": [
         "more",
         "rocking"
-      ]
-    },
-    {
-      "name": "ARCH",
-      "events": 9,
-      "withImage": 9,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -268,6 +269,14 @@
       ]
     },
     {
+      "name": "Half Note Jazz Club",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Stage7",
       "events": 7,
       "withImage": 7,
@@ -276,7 +285,23 @@
       ]
     },
     {
+      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "gazarte roof stage",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Death Disco",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -300,33 +325,9 @@
       ]
     },
     {
-      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Universe | S-2000",
       "events": 6,
       "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Death Disco",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Half Note Jazz Club",
-      "events": 5,
-      "withImage": 5,
       "sources": [
         "more"
       ]
@@ -364,6 +365,14 @@
       ]
     },
     {
+      "name": "Route 06",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "ROHAS ATHENS LIVE STAGE",
       "events": 4,
       "withImage": 4,
@@ -396,22 +405,6 @@
       ]
     },
     {
-      "name": "Κινηματογραφος Newman",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Route 06",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Γυαλινο Μουσικο Θεατρο",
       "events": 3,
       "withImage": 3,
@@ -430,6 +423,14 @@
     },
     {
       "name": "Μεγαρο Μουσικης Κομοτηνης",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Athens Conservatoire (in Greek)",
       "events": 3,
       "withImage": 3,
       "sources": [

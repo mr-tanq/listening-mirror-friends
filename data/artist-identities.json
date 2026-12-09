@@ -1107,8 +1107,8 @@
       "reason": "not-found"
     },
     "muziekfeest van het jaar": {
-      "retryAfter": "2026-12-09",
-      "reason": "HTTP 503"
+      "retryAfter": "2027-01-08",
+      "reason": "not-found"
     },
     "disco inferno met discophonic orchestra": {
       "retryAfter": "2026-12-05",
@@ -1187,7 +1187,7 @@
       "reason": "identified-without-free-photo"
     },
     "songwriter night": {
-      "retryAfter": "2026-12-09",
+      "retryAfter": "2027-01-08",
       "reason": "not-found"
     },
     "mono": {
@@ -1209,6 +1209,10 @@
     "jazz στο μουσειο": {
       "retryAfter": "2027-01-07",
       "reason": "not-found"
+    },
+    "nayte": {
+      "retryAfter": "2026-12-11",
+      "reason": "HTTP 503"
     }
   }
 }

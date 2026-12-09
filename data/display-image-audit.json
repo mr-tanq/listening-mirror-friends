@@ -1,51 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T17:00:52.203Z",
-  "catalogUpdatedAt": "2026-12-08T16:56:58.359Z",
-  "auditedFor": "2026-12-08",
+  "generatedAt": "2026-12-09T19:16:30.114Z",
+  "catalogUpdatedAt": "2026-12-09T19:12:32.770Z",
+  "auditedFor": "2026-12-09",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1874,
-    "eventPoster": 1102,
-    "artistPhoto": 400,
-    "noImage": 372,
-    "posterWithPhotoBackup": 463
+    "total": 1901,
+    "eventPoster": 1119,
+    "artistPhoto": 401,
+    "noImage": 381,
+    "posterWithPhotoBackup": 469
   },
   "byCountry": {
+    "GR": {
+      "total": 449,
+      "eventPoster": 396,
+      "artistPhoto": 16,
+      "noImage": 37,
+      "posterWithPhotoBackup": 79
+    },
     "NL": {
-      "total": 1330,
-      "eventPoster": 706,
+      "total": 1345,
+      "eventPoster": 712,
       "artistPhoto": 331,
-      "noImage": 293,
-      "posterWithPhotoBackup": 378
+      "noImage": 302,
+      "posterWithPhotoBackup": 383
     },
     "BE": {
       "total": 107,
-      "eventPoster": 12,
-      "artistPhoto": 53,
+      "eventPoster": 11,
+      "artistPhoto": 54,
       "noImage": 42,
-      "posterWithPhotoBackup": 8
-    },
-    "GR": {
-      "total": 437,
-      "eventPoster": 384,
-      "artistPhoto": 16,
-      "noImage": 37,
-      "posterWithPhotoBackup": 77
+      "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "ambiguous-artist": 96,
-    "album-cover-rejected": 101,
-    "artist-not-found": 158,
-    "not-in-artist-cache": 6,
-    "artist-has-no-photo": 11
+    "ambiguous-artist": 98,
+    "album-cover-rejected": 102,
+    "artist-not-found": 162,
+    "not-in-artist-cache": 7,
+    "artist-has-no-photo": 11,
+    "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1049,
+      "deezer": 1063,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -56,7 +57,7 @@
       }
     }
   },
-  "missingNext14Days": 87,
+  "missingNext14Days": 89,
   "missingNext14DaysSamples": [
     {
       "id": "podiuminfo-498522",
@@ -363,47 +364,23 @@
       "reason": "artist-not-found"
     },
     {
-      "id": "podiuminfo-504327",
-      "artist": "Artin Muziek & Friends",
-      "date": "2026-12-13",
-      "country": "NL",
-      "venue": "Patronaat",
-      "reason": "artist-not-found"
-    },
-    {
       "id": "podiuminfo-456935",
       "artist": "Filmconcert Hitchcock: The Lodger",
       "date": "2026-12-13",
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "rocking-20261213-27562",
+      "artist": "Glitter Grotesque: Let's Swing in New Orleans",
+      "date": "2026-12-13",
+      "country": "GR",
+      "venue": "Το Τρένο Στο Ρουφ",
+      "reason": "album-cover-rejected"
     }
   ],
   "missingOtherSamples": [
-    {
-      "id": "podiuminfo-449763",
-      "artist": "Dennis van Aarssen Kerstshow",
-      "date": "2026-12-23",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-505283",
-      "artist": "Rabo Open Winter Stage",
-      "date": "2026-12-23",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-500401",
-      "artist": "W1 Cafe: Wij steunen 3FM Serious Request",
-      "date": "2026-12-23",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-504455",
       "artist": "FABEL All Night",
@@ -677,6 +654,14 @@
       "reason": "artist-has-no-photo"
     },
     {
+      "id": "podiuminfo-506391",
+      "artist": "Songwriter Night",
+      "date": "2027-01-11",
+      "country": "NL",
+      "venue": "Muziekgieterij",
+      "reason": "artist-not-found"
+    },
+    {
       "id": "podiuminfo-503584",
       "artist": "Slow Mass",
       "date": "2027-01-13",
@@ -698,6 +683,22 @@
       "date": "2027-01-14",
       "country": "NL",
       "venue": "Vera",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-479413",
+      "artist": "Het Nederlands Filmorkest - Maestro del Cinema",
+      "date": "2027-01-14",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "rocking-20270114-27606",
+      "artist": "Savatage Greek Legion Live Tribute & Παρουσίαση \"A Thousand Tales Untold\"",
+      "date": "2027-01-14",
+      "country": "GR",
+      "venue": "Κύτταρο",
       "reason": "artist-not-found"
     }
   ]
