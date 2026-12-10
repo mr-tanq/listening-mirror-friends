@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T19:16:30.114Z",
-  "catalogUpdatedAt": "2026-12-09T19:12:32.770Z",
-  "auditedFor": "2026-12-09",
+  "generatedAt": "2026-12-10T21:09:39.186Z",
+  "catalogUpdatedAt": "2026-12-10T21:05:43.824Z",
+  "auditedFor": "2026-12-10",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1901,
-    "eventPoster": 1119,
-    "artistPhoto": 401,
-    "noImage": 381,
-    "posterWithPhotoBackup": 469
+    "total": 1916,
+    "eventPoster": 1136,
+    "artistPhoto": 400,
+    "noImage": 380,
+    "posterWithPhotoBackup": 470
   },
   "byCountry": {
     "GR": {
       "total": 449,
-      "eventPoster": 396,
-      "artistPhoto": 16,
+      "eventPoster": 397,
+      "artistPhoto": 15,
       "noImage": 37,
-      "posterWithPhotoBackup": 79
+      "posterWithPhotoBackup": 78
     },
     "NL": {
-      "total": 1345,
-      "eventPoster": 712,
-      "artistPhoto": 331,
-      "noImage": 302,
-      "posterWithPhotoBackup": 383
+      "total": 1358,
+      "eventPoster": 728,
+      "artistPhoto": 330,
+      "noImage": 300,
+      "posterWithPhotoBackup": 385
     },
     "BE": {
-      "total": 107,
+      "total": 109,
       "eventPoster": 11,
-      "artistPhoto": 54,
-      "noImage": 42,
+      "artistPhoto": 55,
+      "noImage": 43,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "ambiguous-artist": 98,
+    "artist-not-found": 164,
+    "ambiguous-artist": 96,
     "album-cover-rejected": 102,
-    "artist-not-found": 162,
-    "not-in-artist-cache": 7,
+    "not-in-artist-cache": 6,
     "artist-has-no-photo": 11,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1063,
+      "deezer": 1070,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -57,48 +57,8 @@
       }
     }
   },
-  "missingNext14Days": 89,
+  "missingNext14Days": 85,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-498522",
-      "artist": "Nayte",
-      "date": "2026-12-09",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-492552",
-      "artist": "Sekou",
-      "date": "2026-12-09",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-499764",
-      "artist": "Turner Williams Jr.",
-      "date": "2026-12-09",
-      "country": "NL",
-      "venue": "Vera",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-476383",
-      "artist": "Voilà",
-      "date": "2026-12-09",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-474505",
-      "artist": "Waste - Scream Until It’s Beautiful",
-      "date": "2026-12-09",
-      "country": "NL",
-      "venue": "Hall Of Fame",
-      "reason": "ambiguous-artist"
-    },
     {
       "id": "podiuminfo-497866",
       "artist": "30 jaar Rob Acda Awards",
@@ -378,6 +338,46 @@
       "country": "GR",
       "venue": "Το Τρένο Στο Ρουφ",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-452109",
+      "artist": "Ladysmith Black Mambazo",
+      "date": "2026-12-13",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-451111",
+      "artist": "Muziekfeest van het Jaar",
+      "date": "2026-12-13",
+      "country": "NL",
+      "venue": "Ziggo Dome",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-494179",
+      "artist": "Rabo Open Stage: JEN",
+      "date": "2026-12-13",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-483527",
+      "artist": "Rita Antonopoulou & Revans",
+      "date": "2026-12-13",
+      "country": "NL",
+      "venue": "Melkweg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-498441",
+      "artist": "Surf Punk Massacre IV",
+      "date": "2026-12-13",
+      "country": "NL",
+      "venue": "dB's",
+      "reason": "artist-not-found"
     }
   ],
   "missingOtherSamples": [

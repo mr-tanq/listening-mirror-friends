@@ -1095,7 +1095,7 @@
   },
   "attempted": {
     "clean pete s kerstshow": {
-      "retryAfter": "2026-12-10",
+      "retryAfter": "2026-12-12",
       "reason": "HTTP 503"
     },
     "classic hits": {
@@ -1209,10 +1209,6 @@
     "jazz στο μουσειο": {
       "retryAfter": "2027-01-07",
       "reason": "not-found"
-    },
-    "nayte": {
-      "retryAfter": "2026-12-11",
-      "reason": "HTTP 503"
     }
   }
 }
