@@ -26,39 +26,6 @@
         "lastStatus": 200
       },
       "pages": {
-        "https://bibelot.net/programma/peter-the-test-tube-babies-uk-de-badslippers/": {
-          "checkedAt": "2026-12-10",
-          "event": {
-            "url": "https://bibelot.net/programma/peter-the-test-tube-babies-uk-de-badslippers/",
-            "title": "Peter & The Test Tube Babies (UK) + Cittizins (US) + Disturbance + De Badslippers",
-            "performers": [
-              "Peter & The Test Tube Babies (UK)",
-              "Cittizins (US)",
-              "Disturbance",
-              "De Badslippers"
-            ],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10",
-            "venueName": "",
-            "image": "https://bibelot.net/wp-content/uploads/2026/05/PTTB-band-picture-3-8432.jpg",
-            "cancelled": false,
-            "via": "text-date+opengraph"
-          }
-        },
-        "https://bibelot.net/programma/paceshifters-play-nirvana/": {
-          "checkedAt": "2026-12-10",
-          "event": {
-            "url": "https://bibelot.net/programma/paceshifters-play-nirvana/",
-            "title": "Paceshifters play Nirvana",
-            "performers": [],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10",
-            "venueName": "",
-            "image": "https://bibelot.net/wp-content/uploads/2026/01/Paceshifters-banner-0c22.jpg",
-            "cancelled": false,
-            "via": "text-date+opengraph"
-          }
-        },
         "https://bibelot.net/programma/frans-huxie-reunieshow/": {
           "checkedAt": "2026-12-10",
           "event": {
@@ -106,16 +73,16 @@
           }
         },
         "https://bibelot.net/programma/special-star-disco-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://bibelot.net/programma/special-star-disco-2/",
-            "title": "Special Star Disco",
+            "title": "Special Star Disco (geannuleerd)",
             "performers": [],
             "date": "2026-12-12",
             "startDate": "2026-12-12",
             "venueName": "",
             "image": "https://bibelot.net/wp-content/uploads/2026/09/SPECIALSTAR2026_web-event-acfd.jpg",
-            "cancelled": false,
+            "cancelled": true,
             "via": "text-date+opengraph"
           }
         },
@@ -386,7 +353,7 @@
           }
         },
         "https://bibelot.net/programma/kofn-tr/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://bibelot.net/programma/kofn-tr/",
             "title": "KÖFN (TR)",
@@ -472,9 +439,23 @@
             "cancelled": false,
             "via": "text-date+opengraph"
           }
+        },
+        "https://bibelot.net/programma/leif-de-leeuw-band-2/": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://bibelot.net/programma/leif-de-leeuw-band-2/",
+            "title": "Leif de Leeuw Band",
+            "performers": [],
+            "date": "2027-02-05",
+            "startDate": "2027-02-05",
+            "venueName": "",
+            "image": "https://bibelot.net/wp-content/uploads/2026/09/Leif-De-Leeuw-Band-Banner-6b7c.jpg",
+            "cancelled": false,
+            "via": "text-date+opengraph"
+          }
         }
       },
-      "listedAt": "2026-12-10"
+      "listedAt": "2026-12-11"
     },
     "vera": {
       "access": {
@@ -1202,7 +1183,7 @@
           "event": null
         },
         "https://www.vera-groningen.nl/events/fomies-2027/": {
-          "checkedAt": "2026-11-27",
+          "checkedAt": "2026-12-11",
           "event": null
         },
         "https://www.vera-groningen.nl/events/epex-2027-wednesday/": {
@@ -1248,9 +1229,17 @@
         "https://www.vera-groningen.nl/events/first-timers-feb-2027/": {
           "checkedAt": "2026-12-09",
           "event": null
+        },
+        "https://www.vera-groningen.nl/events/dale-watson-2027/": {
+          "checkedAt": "2026-12-11",
+          "event": null
+        },
+        "https://www.vera-groningen.nl/events/cest-qui-2027/": {
+          "checkedAt": "2026-12-11",
+          "event": null
         }
       },
-      "listedAt": "2026-12-10"
+      "listedAt": "2026-12-11"
     },
     "effenaar": {
       "access": {
@@ -1440,7 +1429,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/kovacs-nieuwe-datum": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/kovacs-nieuwe-datum",
             "title": "Kovacs (Nieuwe datum)",
@@ -1468,7 +1457,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/skatalites": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/skatalites",
             "title": "The Skatalites",
@@ -1482,7 +1471,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/mistress-jersey-curtis-80s-anders": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/mistress-jersey-curtis-80s-anders",
             "title": "Mistress of Jersey + Curtis + 80's Anders",
@@ -1496,7 +1485,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/suicidesilence": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/suicidesilence",
             "title": "Suicide Silence",
@@ -1505,20 +1494,6 @@
             "startDate": "2027-04-25T19:00:00+01:00",
             "venueName": "Grote zaal",
             "image": "https://d12y285rxlbnxt.cloudfront.net/styles/1400w/s3/2026-11/Suicide%20Silence%20%E2%80%93%20Square%20afbeelding%20only.png?itok=xr82sJWI",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.effenaar.nl/agenda/emm-warm-up-2026": {
-          "checkedAt": "2026-12-04",
-          "event": {
-            "url": "https://www.effenaar.nl/agenda/emm-warm-up-2026",
-            "title": "Eindhoven Metal Meeting Warm Up Evening 2026",
-            "performers": [],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T20:00:00+01:00",
-            "venueName": "Kleine Zaal",
-            "image": "https://d12y285rxlbnxt.cloudfront.net/styles/1400w/s3/2026-05/emm%20warm%20up%20square.png?itok=hOqJ3bsF",
             "cancelled": false,
             "via": "json-ld"
           }
@@ -1552,7 +1527,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/christmas-sing-a-long19dec": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/christmas-sing-a-long19dec",
             "title": "Christmas Sing-a-Long",
@@ -1566,7 +1541,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/legends-rock-tribute-festival-xl-0": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/legends-rock-tribute-festival-xl-0",
             "title": "Legends of Rock Tribute Festival XL",
@@ -1594,7 +1569,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/dirty-daddies-8jan27": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/dirty-daddies-8jan27",
             "title": "The Dirty Daddies",
@@ -1608,7 +1583,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/dirty-daddies-9jan27": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/dirty-daddies-9jan27",
             "title": "The Dirty Daddies",
@@ -1622,7 +1597,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/john-illsley-dire-straits": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/john-illsley-dire-straits",
             "title": "John Illsley (of Dire Straits)",
@@ -1636,7 +1611,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/we-all-love-29jan": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/we-all-love-29jan",
             "title": "We All Love 90's 00's 10's",
@@ -1650,7 +1625,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/skyjoggers": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/skyjoggers",
             "title": "Skyjoggers",
@@ -1664,7 +1639,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/erwin-nyhoff-prodigal-sons": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/erwin-nyhoff-prodigal-sons",
             "title": "Erwin Nyhoff & The Prodigal Sons",
@@ -1678,7 +1653,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/80sanders-30jan": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/80sanders-30jan",
             "title": "80's Anders",
@@ -1692,7 +1667,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/mothers-cake": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/mothers-cake",
             "title": "Mother's Cake",
@@ -1706,7 +1681,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/thesmithspresumably": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/thesmithspresumably",
             "title": "The Smiths Presumably",
@@ -1720,10 +1695,10 @@
           }
         },
         "https://www.effenaar.nl/agenda/jesper-lindell-brunnsvick-sounds": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
-            "url": "https://www.effenaar.nl/agenda/jesper-lindell-brunnsvick-sounds",
-            "title": "Jesper Lindell & The Brunnsvick Sounds",
+            "url": "https://www.effenaar.nl/agenda/jesper-lindell-brunnsvik-sounds",
+            "title": "Jesper Lindell & The Brunnsvik Sounds",
             "performers": [],
             "date": "2027-02-19",
             "startDate": "2027-02-19T21:00:00+01:00",
@@ -1748,7 +1723,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/rudeboy-boskat": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/rudeboy-boskat",
             "title": "Rudeboy X BOSKAT",
@@ -1832,7 +1807,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/dead-daisies-featuring-kelly-hansen": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/dead-daisies-featuring-kelly-hansen",
             "title": "The Dead Daisies featuring Kelly Hansen",
@@ -1862,7 +1837,7 @@
           "goneCheckedOn": "2026-12-05"
         },
         "https://www.effenaar.nl/agenda/thehauntedyouth": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/thehauntedyouth",
             "title": "The Haunted Youth",
@@ -1904,7 +1879,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/horse-company": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/horse-company",
             "title": "The Horse Company",
@@ -1946,7 +1921,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/dutch-queen-18mrt": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/dutch-queen-18mrt",
             "title": "The Dutch Queen: 50 jaar Somebody To Love",
@@ -1974,7 +1949,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/eternal-eclipse-20mrt": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/eternal-eclipse-20mrt",
             "title": "Eternal Eclipse: Sabathan + Flail + Triumphal Vengeance + Clavicula",
@@ -1988,7 +1963,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/pop-koor-xl-21mrt": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/pop-koor-xl-21mrt",
             "title": "Pop-Up Koor XL",
@@ -2002,7 +1977,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/the-orb": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/the-orb",
             "title": "The Orb",
@@ -2016,7 +1991,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/80s-anders-11": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/80s-anders-11",
             "title": "80's Anders",
@@ -2030,7 +2005,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/the-cureheads": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/the-cureheads",
             "title": "The Cureheads + Siouxsie & The Budgies",
@@ -2044,7 +2019,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/hscc-7apr": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/hscc-7apr",
             "title": "The Hindley Street Country Club (HSCC)",
@@ -2058,7 +2033,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/elvis-concert2027": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/elvis-concert2027",
             "title": "The Elvis Concert - Special 50th Anniversary 1977 - 2027",
@@ -2072,7 +2047,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/rue-oberkampf-15apr": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/rue-oberkampf-15apr",
             "title": "Rue Oberkampf",
@@ -2086,7 +2061,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/high-fade": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/high-fade",
             "title": "High Fade",
@@ -2100,7 +2075,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/jim-gardner": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/jim-gardner",
             "title": "Jim Gardner",
@@ -2114,7 +2089,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/off-the-wall": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/off-the-wall",
             "title": "Off The Wall: The Best of Michael Jackson met Jared Grant",
@@ -2128,7 +2103,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/edwin-evers-band-classics-part2": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/edwin-evers-band-classics-part2",
             "title": "Edwin Evers Band",
@@ -2142,7 +2117,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/orgel-vreten": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/orgel-vreten",
             "title": "Orgel Vreten",
@@ -2156,7 +2131,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/moss": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/moss",
             "title": "MOSS",
@@ -2170,7 +2145,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/best-nerves-paul-collins-beat-flyin-spiderz": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/best-nerves-paul-collins-beat-flyin-spiderz",
             "title": "The Best of The Nerves by The Paul Collins Beat + The Flyin' Spiderz",
@@ -2184,7 +2159,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/dig-deeper": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/dig-deeper",
             "title": "Dig Deeper",
@@ -2198,7 +2173,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/nevermore": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/nevermore",
             "title": "Nevermore",
@@ -2352,7 +2327,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/hiltje": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/hiltje",
             "title": "Hiltje",
@@ -2366,7 +2341,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/thebruceband-16apr": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/thebruceband-16apr",
             "title": "The Bruceband",
@@ -2380,7 +2355,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/country-club": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/country-club",
             "title": "Country Club",
@@ -2464,7 +2439,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/merol-16dec": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/merol-16dec",
             "title": "MEROL (nieuwe datum)",
@@ -2478,7 +2453,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/club-x-tour-jda-vince-dj-yves-en-meer": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/club-x-tour-jda-vince-dj-yves-en-meer",
             "title": "Club-X On Tour: J.D.A., Vince, DJ Yves en meer",
@@ -2492,7 +2467,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/emre-fel": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/emre-fel",
             "title": "Emre Fel",
@@ -2506,7 +2481,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/sarius-x-epis-x-bonson": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/sarius-x-epis-x-bonson",
             "title": "SARIUS x EPIS x BONSON",
@@ -2618,7 +2593,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/racoon-15apr": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/racoon-15apr",
             "title": "Racoon | Extra show",
@@ -2632,7 +2607,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/baseballs-25mrt": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/baseballs-25mrt",
             "title": "The Baseballs",
@@ -2674,7 +2649,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/legends-of-rock-28feb": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/legends-of-rock-28feb",
             "title": "Legends of Rock Tribute Festival XL (nieuwe datum)",
@@ -2688,7 +2663,7 @@
           }
         },
         "https://www.effenaar.nl/agenda/kensington": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.effenaar.nl/agenda/kensington",
             "title": "Kensington",
@@ -2828,7 +2803,7 @@
           }
         }
       },
-      "listedAt": "2026-12-10"
+      "listedAt": "2026-12-11"
     },
     "patronaat": {
       "access": {
@@ -2868,7 +2843,7 @@
           }
         },
         "https://patronaat.nl/event/niels-geusebroek-sings-coldplay-13-12-26/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/niels-geusebroek-sings-coldplay-13-12-26/",
             "title": "Niels Geusebroek sings Coldplay",
@@ -2882,7 +2857,7 @@
           }
         },
         "https://patronaat.nl/event/jaimi-faulkner-17-12-26/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/jaimi-faulkner-17-12-26/",
             "title": "Jaimi Faulkner",
@@ -2896,11 +2871,14 @@
           }
         },
         "https://patronaat.nl/event/will-knox-18-12-26/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/will-knox-18-12-26/",
-            "title": "Will Knox",
-            "performers": [],
+            "title": "Will Knox + Julia Adriana",
+            "performers": [
+              "Will Knox",
+              "Julia Adriana"
+            ],
             "date": "2026-12-18",
             "startDate": "2026-12-18",
             "venueName": "",
@@ -2910,7 +2888,7 @@
           }
         },
         "https://patronaat.nl/event/the-hillbilly-moonshiners-19-12-26/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/the-hillbilly-moonshiners-19-12-26/",
             "title": "The Hillbilly Moonshiners",
@@ -2924,7 +2902,7 @@
           }
         },
         "https://patronaat.nl/event/friday-20-12-26/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/friday-20-12-26/",
             "title": "Friday + Jacob Drescher",
@@ -2941,7 +2919,7 @@
           }
         },
         "https://patronaat.nl/event/focus-20-12-26/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/focus-20-12-26/",
             "title": "Focus",
@@ -2955,7 +2933,7 @@
           }
         },
         "https://patronaat.nl/event/john-the-revelator-nothing-but-the-blues-haarlem-blues-oudjaarsconcert-27-12-26/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/john-the-revelator-nothing-but-the-blues-haarlem-blues-oudjaarsconcert-27-12-26/",
             "title": "John the Revelator - Nothing But The Blues - Haarlem Blues Oudjaarsconcert",
@@ -2969,7 +2947,7 @@
           }
         },
         "https://patronaat.nl/event/gruppo-sportivo-stop-motion-50th-anniversary-tour-10-01-27/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/gruppo-sportivo-stop-motion-50th-anniversary-tour-10-01-27/",
             "title": "Gruppo Sportivo - Stop Motion: 50th Anniversary Tour",
@@ -2983,7 +2961,7 @@
           }
         },
         "https://patronaat.nl/event/the-james-brown-experience-17-01-27/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/the-james-brown-experience-17-01-27/",
             "title": "The James Brown Experience",
@@ -3264,7 +3242,7 @@
           }
         },
         "https://patronaat.nl/event/housequake-19-12-26/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/housequake-19-12-26/",
             "title": "Housequake",
@@ -3292,7 +3270,7 @@
           }
         },
         "https://patronaat.nl/event/patronaatje-tot-t-gaatje-31-12-26/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/patronaatje-tot-t-gaatje-31-12-26/",
             "title": "Patronaatje tot t' Gaatje",
@@ -3306,7 +3284,7 @@
           }
         },
         "https://patronaat.nl/event/nieuwjaarsgala-01-01-27/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/nieuwjaarsgala-01-01-27/",
             "title": "Nieuwjaarsgala",
@@ -3334,7 +3312,7 @@
           }
         },
         "https://patronaat.nl/event/vroegzat-16-01-27/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/vroegzat-16-01-27/",
             "title": "VroegZat",
@@ -3348,7 +3326,7 @@
           }
         },
         "https://patronaat.nl/event/stonergrungefest-met-22ad-baardvader-sustain-21-01-27/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://patronaat.nl/event/stonergrungefest-met-22ad-baardvader-sustain-21-01-27/",
             "title": "StonerGrungeFest met 22AD, Baardvader, Sustain",
@@ -4737,7 +4715,7 @@
           }
         }
       },
-      "listedAt": "2026-12-10"
+      "listedAt": "2026-12-11"
     },
     "paard": {
       "access": {
@@ -5990,34 +5968,6 @@
             "via": "json-ld"
           }
         },
-        "https://www.paard.nl/event/paardcafe-club-pony-119/": {
-          "checkedAt": "2026-11-11",
-          "event": {
-            "url": "https://www.paard.nl/event/paardcafe-club-pony-119/",
-            "title": "Paardcafé: Club Pony!",
-            "performers": [],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T23:30",
-            "venueName": "Café",
-            "image": "https://www.paard.nl/wp-content/uploads/2025/04/CLUB-PONY-HEADER.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.paard.nl/event/paardcafe-club-pony-118/": {
-          "checkedAt": "2026-11-11",
-          "event": {
-            "url": "https://www.paard.nl/event/paardcafe-club-pony-118/",
-            "title": "Paardcafé: Club Pony!",
-            "performers": [],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T23:30",
-            "venueName": "Café",
-            "image": "https://www.paard.nl/wp-content/uploads/2025/04/CLUB-PONY-HEADER.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
         "https://www.paard.nl/event/midge-ure/": {
           "checkedAt": "2026-11-15",
           "event": {
@@ -6591,9 +6541,121 @@
             "cancelled": false,
             "via": "json-ld"
           }
+        },
+        "https://www.paard.nl/event/paardcafe-club-pony-129/": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paard.nl/event/paardcafe-club-pony-129/",
+            "title": "Paardcafé: Club Pony",
+            "performers": [],
+            "date": "2027-01-28",
+            "startDate": "2027-01-28T23:30",
+            "venueName": "Café",
+            "image": "https://www.paard.nl/wp-content/uploads/2025/04/CLUB-PONY-HEADER-2.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paard.nl/event/paardcafe-club-pony-128/": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paard.nl/event/paardcafe-club-pony-128/",
+            "title": "Paardcafé: Club Pony",
+            "performers": [],
+            "date": "2027-01-28",
+            "startDate": "2027-01-28T23:30",
+            "venueName": "Café",
+            "image": "https://www.paard.nl/wp-content/uploads/2025/04/CLUB-PONY-HEADER-2.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paard.nl/event/paardcafe-club-pony-127/": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paard.nl/event/paardcafe-club-pony-127/",
+            "title": "Paardcafé: Club Pony",
+            "performers": [],
+            "date": "2027-01-21",
+            "startDate": "2027-01-21T23:30",
+            "venueName": "Café",
+            "image": "https://www.paard.nl/wp-content/uploads/2025/04/CLUB-PONY-HEADER.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paard.nl/event/paardcafe-club-pony-126/": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paard.nl/event/paardcafe-club-pony-126/",
+            "title": "Paardcafé: Club Pony",
+            "performers": [],
+            "date": "2027-01-21",
+            "startDate": "2027-01-21T23:30",
+            "venueName": "Café",
+            "image": "https://www.paard.nl/wp-content/uploads/2025/04/CLUB-PONY-HEADER.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paard.nl/event/paardcafe-club-pony-125/": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paard.nl/event/paardcafe-club-pony-125/",
+            "title": "Paardcafé: Club Pony",
+            "performers": [],
+            "date": "2027-01-14",
+            "startDate": "2027-01-14T23:30",
+            "venueName": "Café",
+            "image": "https://www.paard.nl/wp-content/uploads/2025/04/CLUB-PONY-HEADER-2.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paard.nl/event/paardcafe-club-pony-124/": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paard.nl/event/paardcafe-club-pony-124/",
+            "title": "Paardcafé: Club Pony",
+            "performers": [],
+            "date": "2027-01-14",
+            "startDate": "2027-01-14T23:30",
+            "venueName": "Café",
+            "image": "https://www.paard.nl/wp-content/uploads/2025/04/CLUB-PONY-HEADER-2.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paard.nl/event/paardcafe-club-pony-123/": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paard.nl/event/paardcafe-club-pony-123/",
+            "title": "Paardcafé: Club Pony",
+            "performers": [],
+            "date": "2027-01-07",
+            "startDate": "2027-01-07T23:30",
+            "venueName": "Café",
+            "image": "https://www.paard.nl/wp-content/uploads/2025/04/CLUB-PONY-HEADER.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paard.nl/event/paardcafe-club-pony-122/": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paard.nl/event/paardcafe-club-pony-122/",
+            "title": "Paardcafé: Club Pony",
+            "performers": [],
+            "date": "2027-01-07",
+            "startDate": "2027-01-07T23:30",
+            "venueName": "Café",
+            "image": "https://www.paard.nl/wp-content/uploads/2025/04/CLUB-PONY-HEADER.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
         }
       },
-      "listedAt": "2026-12-10"
+      "listedAt": "2026-12-11"
     },
     "013": {
       "access": {
@@ -8650,7 +8712,7 @@
           }
         },
         "https://www.013.nl/programma/164402/joy": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.013.nl/programma/164402/joy",
             "title": "JOY",
@@ -8666,7 +8728,7 @@
           }
         },
         "https://www.013.nl/programma/163999/kensington": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.013.nl/programma/163999/kensington",
             "title": "Kensington",
@@ -8776,9 +8838,41 @@
             "cancelled": false,
             "via": "json-ld"
           }
+        },
+        "https://www.013.nl/programma/164306/draugveil": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.013.nl/programma/164306/draugveil",
+            "title": "Draugveil",
+            "performers": [
+              "Draugveil"
+            ],
+            "date": "2027-04-03",
+            "startDate": "2027-04-03T20:00:00+02:00",
+            "venueName": "Little Devil",
+            "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Draugveil-web-banner-03042027.jpg?mtime=1796141439",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.013.nl/programma/164777/cannibal-corpse": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.013.nl/programma/164777/cannibal-corpse",
+            "title": "Cannibal Corpse",
+            "performers": [
+              "Cannibal Corpse"
+            ],
+            "date": "2027-10-03",
+            "startDate": "2027-10-03T19:00:00+02:00",
+            "venueName": "Poppodium 013 - Main",
+            "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Cannibal-Corpse-banner-31027.jpg?mtime=1796896954",
+            "cancelled": false,
+            "via": "json-ld"
+          }
         }
       },
-      "listedAt": "2026-12-10"
+      "listedAt": "2026-12-11"
     },
     "paradiso": {
       "access": {
@@ -8917,22 +9011,6 @@
             "startDate": "2026-12-12T18:30:00+01:00",
             "venueName": "Paradiso",
             "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Marou-Massin-1790089729.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.paradiso.nl/programma/standing-on-the-corner/2949479": {
-          "checkedAt": "2026-12-05",
-          "event": {
-            "url": "https://www.paradiso.nl/programma/standing-on-the-corner/2949479",
-            "title": "Standing on the Corner",
-            "performers": [
-              "Standing On The Corner"
-            ],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T21:00:00+01:00",
-            "venueName": "Paradiso",
-            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/SOTC-2026.jpg",
             "cancelled": false,
             "via": "json-ld"
           }
@@ -9479,22 +9557,6 @@
             "via": "json-ld"
           }
         },
-        "https://www.paradiso.nl/programma/saam-sultan/2925704": {
-          "checkedAt": "2026-12-05",
-          "event": {
-            "url": "https://www.paradiso.nl/programma/saam-sultan/2925704",
-            "title": "Saam Sultan",
-            "performers": [
-              "Saam Sultan"
-            ],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T18:30:00+01:00",
-            "venueName": "Paradiso",
-            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/press-shot-lowres-1788167319.jpeg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
         "https://www.paradiso.nl/programma/milolaathetlukken/2926585": {
           "checkedAt": "2026-12-10",
           "event": {
@@ -9603,23 +9665,6 @@
             "startDate": "2027-01-31T19:30:00+01:00",
             "venueName": "Paradiso",
             "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Radie-Peat-2026.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.paradiso.nl/programma/froukje/2896656": {
-          "checkedAt": "2026-12-05",
-          "event": {
-            "url": "https://www.paradiso.nl/programma/froukje/2896656",
-            "title": "Froukje + Jaïr Faria",
-            "performers": [
-              "Froukje",
-              "Jaïr Faria"
-            ],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T18:30:00+01:00",
-            "venueName": "Paradiso",
-            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/froukje_web_2026-1779809267.jpg",
             "cancelled": false,
             "via": "json-ld"
           }
@@ -10041,7 +10086,7 @@
           }
         },
         "https://www.paradiso.nl/programma/liv/2947221": {
-          "checkedAt": "2026-11-29",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/house-of-liv/2947221",
             "title": "House of LIV",
@@ -10819,7 +10864,7 @@
           }
         },
         "https://www.paradiso.nl/programma/protomartyr/2911672": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/protomartyr/2911672",
             "title": "Protomartyr",
@@ -10930,23 +10975,6 @@
             "via": "json-ld"
           }
         },
-        "https://www.paradiso.nl/programma/zing-nederlands-met-me/2943255": {
-          "checkedAt": "2026-12-06",
-          "event": {
-            "url": "https://www.paradiso.nl/programma/zing-nederlands-met-me/2943255",
-            "title": "Zing Nederlands Met Me",
-            "performers": [
-              "Caroline Dest",
-              "Mark van der Feen"
-            ],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T13:00:00+01:00",
-            "venueName": "Theater de Omval",
-            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/banner-ZNMM-7sep26-Large.jpeg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
         "https://www.paradiso.nl/programma/thijs-boontjes/2942861": {
           "checkedAt": "2026-12-05",
           "event": {
@@ -10964,7 +10992,7 @@
           }
         },
         "https://www.paradiso.nl/programma/hot-chip/2945123": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/hot-chip/2945123",
             "title": "Hot Chip",
@@ -10980,7 +11008,7 @@
           }
         },
         "https://www.paradiso.nl/programma/ocie-elliott/2947626": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/ocie-elliott/2947626",
             "title": "Ocie Elliott + The National Forest",
@@ -10996,7 +11024,7 @@
           }
         },
         "https://www.paradiso.nl/programma/steinza/2945279": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/steinza/2945279",
             "title": "Steinza",
@@ -11026,7 +11054,7 @@
           }
         },
         "https://www.paradiso.nl/programma/madra-salach/2944059": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/madra-salach/2944059",
             "title": "Madra Salach",
@@ -11058,7 +11086,7 @@
           }
         },
         "https://www.paradiso.nl/programma/westside-cowboy/2932816": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/westside-cowboy/2932816",
             "title": "Westside Cowboy",
@@ -11074,7 +11102,7 @@
           }
         },
         "https://www.paradiso.nl/programma/oskar-med-k/2947245": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/oskar-med-k/2947245",
             "title": "Oskar Med K",
@@ -11104,7 +11132,7 @@
           }
         },
         "https://www.paradiso.nl/programma/the-meffs/2946675": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/the-meffs/2946675",
             "title": "The Meffs",
@@ -11120,7 +11148,7 @@
           }
         },
         "https://www.paradiso.nl/programma/aili-orson/2939185": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/aili-orson/2939185",
             "title": "Aili & Orson",
@@ -11203,7 +11231,7 @@
           }
         },
         "https://www.paradiso.nl/programma/french-79/2884875": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/french-79/2884875",
             "title": "French 79",
@@ -11285,7 +11313,7 @@
           }
         },
         "https://www.paradiso.nl/programma/brooke-combe/2943426": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/brooke-combe/2943426",
             "title": "Brooke Combe",
@@ -11366,7 +11394,7 @@
           }
         },
         "https://www.paradiso.nl/programma/in-color/2930841": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/in-color/2930841",
             "title": "In Color",
@@ -11414,7 +11442,7 @@
           }
         },
         "https://www.paradiso.nl/programma/kagami/2943591": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/kagami/2943591",
             "title": "KAGAMI",
@@ -11495,7 +11523,7 @@
           }
         },
         "https://www.paradiso.nl/programma/marianne-beaulieu/2930613": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/marianne-beaulieu/2930613",
             "title": "Marianne Beaulieu",
@@ -11559,7 +11587,7 @@
           }
         },
         "https://www.paradiso.nl/programma/omasta/2944653": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/omasta/2944653",
             "title": "Omasta",
@@ -11662,7 +11690,7 @@
           }
         },
         "https://www.paradiso.nl/programma/shygirl-swallow-live/2944204": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/shygirl-swallow-live/2944204",
             "title": "Shygirl - Swallow! Live",
@@ -11678,7 +11706,7 @@
           }
         },
         "https://www.paradiso.nl/programma/quinn-oulton/2938868": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/quinn-oulton/2938868",
             "title": "Quinn Oulton",
@@ -11710,7 +11738,7 @@
           }
         },
         "https://www.paradiso.nl/programma/kula-shaker/2942831": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/kula-shaker/2942831",
             "title": "Kula Shaker",
@@ -11726,7 +11754,7 @@
           }
         },
         "https://www.paradiso.nl/programma/wende/2931992": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/wende/2931992",
             "title": "Wende + MAYTE",
@@ -11775,7 +11803,7 @@
           }
         },
         "https://www.paradiso.nl/programma/eosine/2940800": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/eosine/2940800",
             "title": "Eosine",
@@ -11823,7 +11851,7 @@
           }
         },
         "https://www.paradiso.nl/programma/wende/2931988": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/wende/2931988",
             "title": "Wende + MAYTE",
@@ -11858,7 +11886,7 @@
           }
         },
         "https://www.paradiso.nl/programma/keshavara/2942229": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/keshavara/2942229",
             "title": "Keshavara",
@@ -11921,7 +11949,7 @@
           }
         },
         "https://www.paradiso.nl/programma/slow-fiction/2940840": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/slow-fiction/2940840",
             "title": "Slow Fiction",
@@ -11937,7 +11965,7 @@
           }
         },
         "https://www.paradiso.nl/programma/longo-longo/2939233": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/longo-longo/2939233",
             "title": "Longo Longo",
@@ -11953,7 +11981,7 @@
           }
         },
         "https://www.paradiso.nl/programma/banji/2939819": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/banji/2939819",
             "title": "Banji",
@@ -12001,7 +12029,7 @@
           }
         },
         "https://www.paradiso.nl/programma/tramhaus/2893793": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/tramhaus/2893793",
             "title": "Tramhaus",
@@ -12017,7 +12045,7 @@
           }
         },
         "https://www.paradiso.nl/programma/fpqxl-valentine-special/2918737": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/fpqxl-valentine-special/2918737",
             "title": "FPQXL Valentine Special",
@@ -12031,7 +12059,7 @@
           }
         },
         "https://www.paradiso.nl/programma/soak/2927334": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/soak/2927334",
             "title": "SOAK",
@@ -12096,7 +12124,7 @@
           }
         },
         "https://www.paradiso.nl/programma/wende/2931984": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/wende/2931984",
             "title": "Wende + MAYTE",
@@ -12161,7 +12189,7 @@
           }
         },
         "https://www.paradiso.nl/programma/emeli-sande/2923567": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/emeli-sande/2923567",
             "title": "Emeli Sandé",
@@ -12272,7 +12300,7 @@
           }
         },
         "https://www.paradiso.nl/programma/tiny-habits/2932820": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/tiny-habits/2932820",
             "title": "Tiny Habits",
@@ -12288,7 +12316,7 @@
           }
         },
         "https://www.paradiso.nl/programma/the-velveteers/2930750": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/the-velveteers/2930750",
             "title": "The Velveteers",
@@ -12338,7 +12366,7 @@
           }
         },
         "https://www.paradiso.nl/programma/friendly-fires/2933529": {
-          "checkedAt": "2026-12-02",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/friendly-fires/2933529",
             "title": "Friendly Fires",
@@ -12402,7 +12430,7 @@
           }
         },
         "https://www.paradiso.nl/programma/gilla-band/2896446": {
-          "checkedAt": "2026-11-24",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/gilla-band/2896446",
             "title": "Gilla Band + Makeshift Art Bar",
@@ -12419,7 +12447,7 @@
           }
         },
         "https://www.paradiso.nl/programma/laugh-maroc/2892709": {
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/laugh-maroc/2892709",
             "title": "Laugh Maroc",
@@ -12457,7 +12485,7 @@
           }
         },
         "https://www.paradiso.nl/programma/science-cocktails-food-health-and-the-limits-to-growth/2925263": {
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/science-cocktails-food-health-and-the-limits-to-growth/2925263",
             "title": "Science & Cocktails: Food, Health and the Limits to Growth",
@@ -12474,7 +12502,7 @@
           }
         },
         "https://www.paradiso.nl/programma/michael-prins/2847418": {
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/michael-prins/2847418",
             "title": "Michael Prins + DEHAZE",
@@ -12522,7 +12550,7 @@
           }
         },
         "https://www.paradiso.nl/programma/b-movie-lust-sound-in-west-berlin/2951710": {
-          "checkedAt": "2026-11-29",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/b-movie-lust-sound-in-west-berlin/2951710",
             "title": "B-MOVIE: Lust & Sound in West-Berlin",
@@ -12616,7 +12644,7 @@
           }
         },
         "https://www.paradiso.nl/programma/fright-years/2940795": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/fright-years/2940795",
             "title": "Fright Years",
@@ -12777,7 +12805,7 @@
           }
         },
         "https://www.paradiso.nl/programma/bluai/2929166": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/bluai/2929166",
             "title": "BLUAI",
@@ -12793,7 +12821,7 @@
           }
         },
         "https://www.paradiso.nl/programma/squeeze/2926677": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/squeeze/2926677",
             "title": "Squeeze",
@@ -12889,7 +12917,7 @@
           }
         },
         "https://www.paradiso.nl/programma/jools-holland-and-his-rhythm-and-blues-orchestra/2921821": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/jools-holland-and-his-rhythm-and-blues-orchestra/2921821",
             "title": "Jools Holland and his Rhythm and Blues Orchestra",
@@ -12958,7 +12986,7 @@
           }
         },
         "https://www.paradiso.nl/programma/leo-middea/2894261": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/leo-middea/2894261",
             "title": "Leo Middea",
@@ -13031,7 +13059,7 @@
           }
         },
         "https://www.paradiso.nl/programma/ash-grunwald/2921715": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/ash-grunwald/2921715",
             "title": "Ash Grunwald",
@@ -13095,7 +13123,7 @@
           }
         },
         "https://www.paradiso.nl/programma/alice-mae/2892161": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/alice-mae/2892161",
             "title": "Alice Mae",
@@ -13189,7 +13217,7 @@
           }
         },
         "https://www.paradiso.nl/programma/slow-pulp/2911639": {
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/slow-pulp/2911639",
             "title": "Slow Pulp",
@@ -13221,12 +13249,13 @@
           }
         },
         "https://www.paradiso.nl/programma/doodseskader/2885344": {
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/doodseskader/2885344",
-            "title": "Doodseskader",
+            "title": "Doodseskader + Nemode",
             "performers": [
-              "Doodseskader"
+              "Doodseskader",
+              "Nemode"
             ],
             "date": "2026-12-19",
             "startDate": "2026-12-19T18:30:00+01:00",
@@ -13301,7 +13330,7 @@
           }
         },
         "https://www.paradiso.nl/programma/sawyer-hill/2897151": {
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/sawyer-hill/2897151",
             "title": "Sawyer Hill",
@@ -13428,7 +13457,7 @@
           }
         },
         "https://www.paradiso.nl/programma/luka-bloom/2892764": {
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.paradiso.nl/programma/luka-bloom/2892764",
             "title": "Luka Bloom",
@@ -15202,26 +15231,6 @@
             "via": "json-ld"
           }
         },
-        "https://www.paradiso.nl/programma/closecall-invites-passion-deez-friends-dip/2953931": {
-          "checkedAt": "2026-12-06",
-          "event": {
-            "url": "https://www.paradiso.nl/programma/closecall-invites-passion-deez-friends-dip/2953931",
-            "title": "CLOSECALL Invites PASSION DEEZ & Friends || DIP",
-            "performers": [
-              "Passion DEEZ b2b DANN",
-              "Deng Deng",
-              "Say Lez",
-              "Special Guest",
-              "TBA"
-            ],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T21:00:00+01:00",
-            "venueName": "Paradiso",
-            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/CloseCallPassionDeez_Banner-Large.jpeg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
         "https://www.paradiso.nl/programma/we-love-00s/2955165": {
           "checkedAt": "2026-12-06",
           "event": {
@@ -15625,47 +15634,71 @@
             "cancelled": false,
             "via": "json-ld"
           }
+        },
+        "https://www.paradiso.nl/programma/stem-op-een-vrouw-presenteert-feministische-politiek/2963023": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/stem-op-een-vrouw-presenteert-feministische-politiek/2963023",
+            "title": "Stem op een Vrouw presenteert: Feministische Politiek",
+            "performers": [
+              "Stem op een Vrouw",
+              "Damn, Honey",
+              "Naaz",
+              "Hedy d'Ancona",
+              "Lisa Loeb",
+              "Kathleen Ferrier",
+              "Rachel Rumai Diaz",
+              "Nagham Koor",
+              "Savannah Bay"
+            ],
+            "date": "2027-02-15",
+            "startDate": "2027-02-15T19:00:00+01:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Julia.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/tmaro/2947675": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/tmaro/2947675",
+            "title": "Tmaro",
+            "performers": [
+              "Tmaro"
+            ],
+            "date": "2027-04-03",
+            "startDate": "2027-04-03T17:30:00+02:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Tmaro-2027.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
+        },
+        "https://www.paradiso.nl/programma/blof/2951450": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.paradiso.nl/programma/blof/2951450",
+            "title": "BLØF",
+            "performers": [
+              "BLØF"
+            ],
+            "date": "2027-04-22",
+            "startDate": "2027-04-22T18:30:00+02:00",
+            "venueName": "Paradiso",
+            "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/BL%E2%94%9C%C3%BFF_SHOOT1122_01-door-Ali-Mousavi-Laika-Agency-16x9.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
         }
       },
-      "listedAt": "2026-12-10"
+      "listedAt": "2026-12-11"
     },
     "doornroosje": {
       "access": {
         "lastStatus": 200
       },
       "pages": {
-        "https://www.doornroosje.nl/event/gotu-jim-4/": {
-          "checkedAt": "2026-12-10",
-          "event": {
-            "url": "https://www.doornroosje.nl/event/gotu-jim-4/",
-            "title": "Gotu Jim",
-            "performers": [
-              "Gotu Jim"
-            ],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T20:15:00+00:00",
-            "venueName": "Doornroosje - Rode zaal",
-            "image": "https://www.doornroosje.nl/app/uploads/2026/05/WEB-foto-13-1200x630.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.doornroosje.nl/event/frytz-2/": {
-          "checkedAt": "2026-12-10",
-          "event": {
-            "url": "https://www.doornroosje.nl/event/frytz-2/",
-            "title": "frytz",
-            "performers": [
-              "frytz"
-            ],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T20:30:00+00:00",
-            "venueName": "Doornroosje - Paarse zaal",
-            "image": "https://www.doornroosje.nl/app/uploads/2025/11/frytz_Pressefoto_B_web-1200x630.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
         "https://www.doornroosje.nl/event/j-bernardt-4/": {
           "checkedAt": "2026-12-10",
           "event": {
@@ -16147,7 +16180,7 @@
           }
         },
         "https://www.doornroosje.nl/event/the-skints-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/the-skints-2/",
             "title": "The Skints",
@@ -16163,7 +16196,7 @@
           }
         },
         "https://www.doornroosje.nl/event/de-jukebox-21/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/de-jukebox-21/",
             "title": "De Jukebox #21",
@@ -16179,7 +16212,7 @@
           }
         },
         "https://www.doornroosje.nl/event/de-jukebox-22/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/de-jukebox-22/",
             "title": "De Jukebox #22",
@@ -16195,7 +16228,7 @@
           }
         },
         "https://www.doornroosje.nl/event/de-jukebox-23/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/de-jukebox-23/",
             "title": "De Jukebox #23",
@@ -16211,7 +16244,7 @@
           }
         },
         "https://www.doornroosje.nl/event/de-jukebox-24/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/de-jukebox-24/",
             "title": "De Jukebox #24",
@@ -16227,15 +16260,15 @@
           }
         },
         "https://www.doornroosje.nl/event/de-jukebox-25/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/de-jukebox-25/",
-            "title": "De Jukebox #25",
+            "title": "De Jukebox #18",
             "performers": [
-              "De Jukebox #25"
+              "De Jukebox #18"
             ],
-            "date": "2027-07-14",
-            "startDate": "2027-07-14T14:30:00+00:00",
+            "date": "2026-12-23",
+            "startDate": "2026-12-23T14:30:00+00:00",
             "venueName": "Doornroosje",
             "image": "https://www.doornroosje.nl/app/uploads/2025/12/De-Jukebox-omslag-2-scaled.png",
             "cancelled": false,
@@ -16243,7 +16276,7 @@
           }
         },
         "https://www.doornroosje.nl/event/kovacs-4/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/kovacs-4/",
             "title": "Kovacs",
@@ -16259,7 +16292,7 @@
           }
         },
         "https://www.doornroosje.nl/event/wende-14/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/wende-14/",
             "title": "Wende",
@@ -16323,7 +16356,7 @@
           }
         },
         "https://www.doornroosje.nl/event/wende-12/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/wende-12/",
             "title": "Wende",
@@ -16339,7 +16372,7 @@
           }
         },
         "https://www.doornroosje.nl/event/wende-13/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/wende-13/",
             "title": "Wende",
@@ -16354,40 +16387,8 @@
             "via": "json-ld"
           }
         },
-        "https://www.doornroosje.nl/event/l-a-sagne-x-femme-fugazi/": {
-          "checkedAt": "2026-12-04",
-          "event": {
-            "url": "https://www.doornroosje.nl/event/l-a-sagne-x-femme-fugazi/",
-            "title": "L.A. Sagne x FEMME FUGAZI",
-            "performers": [
-              "L.A. Sagne x FEMME FUGAZI"
-            ],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T20:00:00+00:00",
-            "venueName": "Waalhalla",
-            "image": "https://www.doornroosje.nl/app/uploads/2026/05/web-banner-1200x630.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
-        "https://www.doornroosje.nl/event/state-power/": {
-          "checkedAt": "2026-12-04",
-          "event": {
-            "url": "https://www.doornroosje.nl/event/state-power/",
-            "title": "State Power + Dad Magic",
-            "performers": [
-              "State Power + Dad Magic"
-            ],
-            "date": "2026-12-10",
-            "startDate": "2026-12-10T22:00:00+00:00",
-            "venueName": "Merleyn",
-            "image": "https://www.doornroosje.nl/app/uploads/2026/06/State-Power-1200x630.jpg",
-            "cancelled": false,
-            "via": "json-ld"
-          }
-        },
         "https://www.doornroosje.nl/event/abel-ghekiere/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/abel-ghekiere/",
             "title": "Abel Ghekiere",
@@ -16397,7 +16398,7 @@
             "date": "2026-12-11",
             "startDate": "2026-12-11T22:00:00+00:00",
             "venueName": "Merleyn",
-            "image": "https://www.doornroosje.nl/app/uploads/2026/04/WEB-foto-6.jpg",
+            "image": "https://www.doornroosje.nl/app/uploads/2026/04/WEB-foto-6-1200x630.jpg",
             "cancelled": false,
             "via": "json-ld"
           }
@@ -16419,7 +16420,7 @@
           }
         },
         "https://www.doornroosje.nl/event/haevn-9/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/haevn-9/",
             "title": "HAEVN",
@@ -16435,7 +16436,7 @@
           }
         },
         "https://www.doornroosje.nl/event/michael-prins-4/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/michael-prins-4/",
             "title": "Michael Prins",
@@ -16451,7 +16452,7 @@
           }
         },
         "https://www.doornroosje.nl/event/library-card/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/library-card/",
             "title": "Library Card",
@@ -16467,7 +16468,7 @@
           }
         },
         "https://www.doornroosje.nl/event/klezmagic/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/klezmagic/",
             "title": "Klezmagic",
@@ -16499,7 +16500,7 @@
           }
         },
         "https://www.doornroosje.nl/event/clean-petes-kerstshow-5/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/clean-petes-kerstshow-5/",
             "title": "Clean Pete's Kerstshow",
@@ -16515,7 +16516,7 @@
           }
         },
         "https://www.doornroosje.nl/event/smells-like-alternative-18/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/smells-like-alternative-18/",
             "title": "Smells Like Alternative",
@@ -16531,7 +16532,7 @@
           }
         },
         "https://www.doornroosje.nl/event/clean-petes-kerstmatinee-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/clean-petes-kerstmatinee-2/",
             "title": "Clean Pete's Kerstmatinee",
@@ -16547,7 +16548,7 @@
           }
         },
         "https://www.doornroosje.nl/event/stippenlift-4/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/stippenlift-4/",
             "title": "Stippenlift",
@@ -16563,7 +16564,7 @@
           }
         },
         "https://www.doornroosje.nl/event/indie-disco-53/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/indie-disco-53/",
             "title": "Indie Disco",
@@ -16579,7 +16580,7 @@
           }
         },
         "https://www.doornroosje.nl/event/mich-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/mich-2/",
             "title": "MICH",
@@ -16611,7 +16612,7 @@
           }
         },
         "https://www.doornroosje.nl/event/clitteband-emirhanx/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/clitteband-emirhanx/",
             "title": "Clitteband & Emirhan X",
@@ -16627,7 +16628,7 @@
           }
         },
         "https://www.doornroosje.nl/event/alice-olsthoorn/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/alice-olsthoorn/",
             "title": "Alice Olsthoorn",
@@ -16659,7 +16660,7 @@
           }
         },
         "https://www.doornroosje.nl/event/lotte-melief/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/lotte-melief/",
             "title": "Lotte Melief",
@@ -16675,7 +16676,7 @@
           }
         },
         "https://www.doornroosje.nl/event/dewolff-6/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/dewolff-6/",
             "title": "DeWolff",
@@ -16707,7 +16708,7 @@
           }
         },
         "https://www.doornroosje.nl/event/julien-clerc-3/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/julien-clerc-3/",
             "title": "Julien Clerc",
@@ -16723,7 +16724,7 @@
           }
         },
         "https://www.doornroosje.nl/event/het-nest-10-jaar/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/het-nest-10-jaar/",
             "title": "Het Nest 10 jaar",
@@ -16739,7 +16740,7 @@
           }
         },
         "https://www.doornroosje.nl/event/dope-purple/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/dope-purple/",
             "title": "Dope Purple",
@@ -16755,7 +16756,7 @@
           }
         },
         "https://www.doornroosje.nl/event/robin-scherpen/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/robin-scherpen/",
             "title": "Robin Scherpen",
@@ -16899,7 +16900,7 @@
           }
         },
         "https://www.doornroosje.nl/event/master-peace/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/master-peace/",
             "title": "Master Peace",
@@ -16915,7 +16916,7 @@
           }
         },
         "https://www.doornroosje.nl/event/the-rasmus/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/the-rasmus/",
             "title": "The Rasmus",
@@ -16931,7 +16932,7 @@
           }
         },
         "https://www.doornroosje.nl/event/heideroosjes-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/heideroosjes-2/",
             "title": "Heideroosjes",
@@ -16947,7 +16948,7 @@
           }
         },
         "https://www.doornroosje.nl/event/kakkmaddafakka-3/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/kakkmaddafakka-3/",
             "title": "KAKKMADDAFAKKA",
@@ -16995,7 +16996,7 @@
           }
         },
         "https://www.doornroosje.nl/event/de-staat-16/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/de-staat-16/",
             "title": "De Staat",
@@ -17011,7 +17012,7 @@
           }
         },
         "https://www.doornroosje.nl/event/rezn-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/rezn-2/",
             "title": "REZN + Coltaine",
@@ -17027,7 +17028,7 @@
           }
         },
         "https://www.doornroosje.nl/event/de-staat-13/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/de-staat-13/",
             "title": "De Staat",
@@ -17059,7 +17060,7 @@
           }
         },
         "https://www.doornroosje.nl/event/de-staat-14/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/de-staat-14/",
             "title": "De Staat",
@@ -17075,7 +17076,7 @@
           }
         },
         "https://www.doornroosje.nl/event/de-staat-15/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/de-staat-15/",
             "title": "De Staat",
@@ -17091,7 +17092,7 @@
           }
         },
         "https://www.doornroosje.nl/event/hallo-venray-4/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/hallo-venray-4/",
             "title": "Hallo Venray",
@@ -17107,7 +17108,7 @@
           }
         },
         "https://www.doornroosje.nl/event/come-as-you-are-3/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/come-as-you-are-3/",
             "title": "Come As You Are",
@@ -17155,7 +17156,7 @@
           }
         },
         "https://www.doornroosje.nl/event/pussy-riot-riot-days/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/pussy-riot-riot-days/",
             "title": "Pussy Riot: Riot Days",
@@ -17187,7 +17188,7 @@
           }
         },
         "https://www.doornroosje.nl/event/roosbeef-7/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/roosbeef-7/",
             "title": "Roosbeef",
@@ -17235,7 +17236,7 @@
           }
         },
         "https://www.doornroosje.nl/event/the-haunted-youth-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/the-haunted-youth-2/",
             "title": "The Haunted Youth",
@@ -17251,7 +17252,7 @@
           }
         },
         "https://www.doornroosje.nl/event/dressed-like-boys-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/dressed-like-boys-2/",
             "title": "Dressed Like Boys",
@@ -17267,7 +17268,7 @@
           }
         },
         "https://www.doornroosje.nl/event/personal-trainer-8/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/personal-trainer-8/",
             "title": "Personal Trainer",
@@ -17283,7 +17284,7 @@
           }
         },
         "https://www.doornroosje.nl/event/striptopia/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/striptopia/",
             "title": "Striptopia",
@@ -17299,7 +17300,7 @@
           }
         },
         "https://www.doornroosje.nl/event/getdown-services/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/getdown-services/",
             "title": "Getdown Services",
@@ -17331,7 +17332,7 @@
           }
         },
         "https://www.doornroosje.nl/event/eddie-9v/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/eddie-9v/",
             "title": "Eddie 9V",
@@ -17347,7 +17348,7 @@
           }
         },
         "https://www.doornroosje.nl/event/absynthe-minded-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/absynthe-minded-2/",
             "title": "Absynthe Minded",
@@ -17363,7 +17364,7 @@
           }
         },
         "https://www.doornroosje.nl/event/dubioza-kolektiv-5/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/dubioza-kolektiv-5/",
             "title": "Dubioza Kolektiv",
@@ -17379,7 +17380,7 @@
           }
         },
         "https://www.doornroosje.nl/event/shaemless-3/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/shaemless-3/",
             "title": "Shaemless",
@@ -17395,7 +17396,7 @@
           }
         },
         "https://www.doornroosje.nl/event/flaire-3/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/flaire-3/",
             "title": "Flaire",
@@ -17411,7 +17412,7 @@
           }
         },
         "https://www.doornroosje.nl/event/boundaries/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/boundaries/",
             "title": "Boundaries + supports",
@@ -17427,7 +17428,7 @@
           }
         },
         "https://www.doornroosje.nl/event/ao-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/ao-2/",
             "title": "Ão",
@@ -17475,7 +17476,7 @@
           }
         },
         "https://www.doornroosje.nl/event/uuhai/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/uuhai/",
             "title": "UUHAI + Manticora e.a.",
@@ -17739,7 +17740,7 @@
           }
         },
         "https://www.doornroosje.nl/event/x-factor-hardcore-classics-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/x-factor-hardcore-classics-2/",
             "title": "X-Factor Hardcore Classics",
@@ -17771,7 +17772,7 @@
           }
         },
         "https://www.doornroosje.nl/event/freq/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/freq/",
             "title": "freq",
@@ -17787,7 +17788,7 @@
           }
         },
         "https://www.doornroosje.nl/event/parasol-nye-5/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/parasol-nye-5/",
             "title": "Parasol NYE",
@@ -17803,7 +17804,7 @@
           }
         },
         "https://www.doornroosje.nl/event/tribe-2/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/tribe-2/",
             "title": "TRIBE",
@@ -17915,7 +17916,7 @@
           }
         },
         "https://www.doornroosje.nl/event/groeten-uit-zingelong-11/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/groeten-uit-zingelong-11/",
             "title": "Groeten uit Zingelong",
@@ -17931,7 +17932,7 @@
           }
         },
         "https://www.doornroosje.nl/event/robert-finlay/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/robert-finlay/",
             "title": "Robert Finley",
@@ -17947,7 +17948,7 @@
           }
         },
         "https://www.doornroosje.nl/event/chest/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/chest/",
             "title": "chest.",
@@ -18203,7 +18204,7 @@
           }
         },
         "https://www.doornroosje.nl/event/spit-for-the-masses/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/spit-for-the-masses/",
             "title": "Spit For The Masses + Radeloos///Ziedend",
@@ -18331,7 +18332,7 @@
           }
         },
         "https://www.doornroosje.nl/event/tom-forever/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/tom-forever/",
             "title": "Tom Forever",
@@ -18347,7 +18348,7 @@
           }
         },
         "https://www.doornroosje.nl/event/bezerkus-bingo-3/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/bezerkus-bingo-3/",
             "title": "BEZERKUS BINGO",
@@ -18363,7 +18364,7 @@
           }
         },
         "https://www.doornroosje.nl/event/shtepi/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/shtepi/",
             "title": "Shtëpi",
@@ -18379,7 +18380,7 @@
           }
         },
         "https://www.doornroosje.nl/event/kensington-5/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/kensington-5/",
             "title": "Kensington",
@@ -18395,7 +18396,7 @@
           }
         },
         "https://www.doornroosje.nl/event/smells-like-80s-7/": {
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "event": {
             "url": "https://www.doornroosje.nl/event/smells-like-80s-7/",
             "title": "Smells Like 80s",
@@ -18569,9 +18570,25 @@
             "cancelled": false,
             "via": "json-ld"
           }
+        },
+        "https://www.doornroosje.nl/event/shovel-dance-collective/": {
+          "checkedAt": "2026-12-11",
+          "event": {
+            "url": "https://www.doornroosje.nl/event/shovel-dance-collective/",
+            "title": "Shovel Dance Collective",
+            "performers": [
+              "Shovel Dance Collective"
+            ],
+            "date": "2027-04-16",
+            "startDate": "2027-04-16T22:00:00+00:00",
+            "venueName": "Merleyn",
+            "image": "https://www.doornroosje.nl/app/uploads/2026/12/WEB-foto-5.jpg",
+            "cancelled": false,
+            "via": "json-ld"
+          }
         }
       },
-      "listedAt": "2026-12-10"
+      "listedAt": "2026-12-11"
     }
   }
 }

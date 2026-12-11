@@ -1,27 +1,27 @@
 {
-  "catalogUpdatedAt": "2026-12-10T21:05:43.824Z",
-  "auditedFor": "2026-12-10",
-  "totalPublished": 1900,
-  "greekPublished": 449,
+  "catalogUpdatedAt": "2026-12-11T22:08:49.739Z",
+  "auditedFor": "2026-12-11",
+  "totalPublished": 1919,
+  "greekPublished": 445,
   "imageCoverage": {
-    "withImage": 1117,
-    "withoutImage": 783
+    "withImage": 1131,
+    "withoutImage": 788
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 449,
-      "withImage": 397,
+      "events": 445,
+      "withImage": 393,
       "withoutImage": 52
     },
     "NL": {
-      "events": 1342,
-      "withImage": 709,
-      "withoutImage": 633
+      "events": 1362,
+      "withImage": 727,
+      "withoutImage": 635
     },
     "BE": {
-      "events": 109,
+      "events": 112,
       "withImage": 11,
-      "withoutImage": 98
+      "withoutImage": 101
     }
   },
   "sources": {
@@ -56,21 +56,21 @@
       "greekEvents": 23
     },
     "more": {
-      "events": 317,
-      "withImage": 317,
+      "events": 312,
+      "withImage": 312,
       "withoutImage": 0,
-      "greekEvents": 317
+      "greekEvents": 312
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1119,
-      "withImage": 412,
-      "withoutImage": 707,
+      "events": 1128,
+      "withImage": 416,
+      "withoutImage": 712,
       "greekEvents": 0
     },
     "rocking": {
@@ -80,8 +80,8 @@
       "greekEvents": 57
     },
     "venue-official": {
-      "events": 310,
-      "withImage": 302,
+      "events": 324,
+      "withImage": 316,
       "withoutImage": 8,
       "greekEvents": 0
     }
@@ -121,11 +121,12 @@
     },
     {
       "name": "Gagarin 205",
-      "events": 26,
-      "withImage": 24,
+      "events": 27,
+      "withImage": 25,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
       ]
     },
     {
@@ -134,6 +135,14 @@
       "withImage": 0,
       "sources": [
         "rocking"
+      ]
+    },
+    {
+      "name": "Kyttaro Live",
+      "events": 15,
+      "withImage": 15,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -148,22 +157,6 @@
       "name": "gazarte",
       "events": 14,
       "withImage": 14,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Kyttaro Live",
-      "events": 13,
-      "withImage": 13,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Klakaz",
-      "events": 11,
-      "withImage": 11,
       "sources": [
         "more"
       ]
@@ -211,28 +204,20 @@
       ]
     },
     {
+      "name": "Klakaz",
+      "events": 10,
+      "withImage": 10,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Piraeus Club Academy",
       "events": 9,
       "withImage": 8,
       "sources": [
         "more",
         "rocking"
-      ]
-    },
-    {
-      "name": "Half Note Jazz Club",
-      "events": 8,
-      "withImage": 8,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Stage7",
-      "events": 8,
-      "withImage": 8,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -260,7 +245,23 @@
       ]
     },
     {
+      "name": "Death Disco",
+      "events": 8,
+      "withImage": 8,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "CHRISTMAS THEATER",
+      "events": 8,
+      "withImage": 8,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Half Note Jazz Club",
       "events": 8,
       "withImage": 8,
       "sources": [
@@ -292,7 +293,7 @@
       ]
     },
     {
-      "name": "Death Disco",
+      "name": "Stage7",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -303,22 +304,6 @@
       "name": "Μουσειο Προσφυγων",
       "events": 7,
       "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
-      "events": 6,
-      "withImage": 6,
       "sources": [
         "more"
       ]
@@ -340,6 +325,22 @@
       ]
     },
     {
+      "name": "Oddity Club",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "MIKRI SKINI - Mikri Skini",
       "events": 5,
       "withImage": 5,
@@ -348,7 +349,7 @@
       ]
     },
     {
-      "name": "Oddity Club",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
       "events": 5,
       "withImage": 5,
       "sources": [
