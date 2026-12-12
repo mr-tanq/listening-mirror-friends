@@ -1,39 +1,39 @@
 {
-  "catalogUpdatedAt": "2026-12-11T22:08:49.739Z",
-  "auditedFor": "2026-12-11",
-  "totalPublished": 1919,
-  "greekPublished": 445,
+  "catalogUpdatedAt": "2026-12-12T20:57:08.832Z",
+  "auditedFor": "2026-12-12",
+  "totalPublished": 1865,
+  "greekPublished": 421,
   "imageCoverage": {
-    "withImage": 1131,
-    "withoutImage": 788
+    "withImage": 1094,
+    "withoutImage": 771
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 445,
-      "withImage": 393,
-      "withoutImage": 52
+      "events": 421,
+      "withImage": 371,
+      "withoutImage": 50
     },
     "NL": {
-      "events": 1362,
-      "withImage": 727,
-      "withoutImage": 635
+      "events": 1333,
+      "withImage": 712,
+      "withoutImage": 621
     },
     "BE": {
-      "events": 112,
+      "events": 111,
       "withImage": 11,
-      "withoutImage": 101
+      "withoutImage": 100
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 33,
-      "withImage": 31,
+      "events": 32,
+      "withImage": 30,
       "withoutImage": 2,
-      "greekEvents": 33
+      "greekEvents": 32
     },
     "festivalinfo": {
-      "events": 19,
-      "withImage": 3,
+      "events": 18,
+      "withImage": 2,
       "withoutImage": 16,
       "greekEvents": 0
     },
@@ -44,22 +44,22 @@
       "greekEvents": 11
     },
     "fuzzclub-calendar": {
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 6
+      "greekEvents": 5
     },
     "gagarin-calendar": {
-      "events": 23,
-      "withImage": 23,
+      "events": 12,
+      "withImage": 12,
       "withoutImage": 0,
-      "greekEvents": 23
+      "greekEvents": 12
     },
     "more": {
-      "events": 312,
-      "withImage": 312,
+      "events": 304,
+      "withImage": 304,
       "withoutImage": 0,
-      "greekEvents": 312
+      "greekEvents": 304
     },
     "official": {
       "events": 6,
@@ -68,28 +68,28 @@
       "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1128,
-      "withImage": 416,
-      "withoutImage": 712,
+      "events": 1106,
+      "withImage": 410,
+      "withoutImage": 696,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 57,
-      "withImage": 7,
-      "withoutImage": 50,
-      "greekEvents": 57
+      "events": 54,
+      "withImage": 6,
+      "withoutImage": 48,
+      "greekEvents": 54
     },
     "venue-official": {
-      "events": 324,
-      "withImage": 316,
-      "withoutImage": 8,
+      "events": 317,
+      "withImage": 308,
+      "withoutImage": 9,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 23,
-      "withImage": 23,
+      "published": 12,
+      "withImage": 12,
       "warning": null
     },
     "floyd-calendar": {
@@ -98,35 +98,25 @@
       "warning": null
     },
     "fuzzclub-calendar": {
-      "published": 6,
-      "withImage": 6,
+      "published": 5,
+      "withImage": 5,
       "warning": null
     },
     "anclub-index": {
-      "published": 33,
-      "withImage": 31,
+      "published": 32,
+      "withImage": 30,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 37,
-      "withImage": 34,
+      "events": 35,
+      "withImage": 32,
       "sources": [
         "anclub-index",
-        "more",
-        "rocking"
-      ]
-    },
-    {
-      "name": "Gagarin 205",
-      "events": 27,
-      "withImage": 25,
-      "sources": [
-        "gagarin-calendar",
         "rocking",
-        "official"
+        "more"
       ]
     },
     {
@@ -138,11 +128,13 @@
       ]
     },
     {
-      "name": "Kyttaro Live",
-      "events": 15,
-      "withImage": 15,
+      "name": "Gagarin 205",
+      "events": 16,
+      "withImage": 14,
       "sources": [
-        "more"
+        "rocking",
+        "gagarin-calendar",
+        "official"
       ]
     },
     {
@@ -154,7 +146,15 @@
       ]
     },
     {
-      "name": "gazarte",
+      "name": "Kyttaro Live",
+      "events": 15,
+      "withImage": 15,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Gagarin 205 Live Music Space",
       "events": 14,
       "withImage": 14,
       "sources": [
@@ -162,9 +162,9 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
-      "events": 11,
-      "withImage": 11,
+      "name": "gazarte",
+      "events": 13,
+      "withImage": 13,
       "sources": [
         "more"
       ]
@@ -186,13 +186,11 @@
       ]
     },
     {
-      "name": "Fuzz Club",
-      "events": 10,
-      "withImage": 9,
+      "name": "Klakaz",
+      "events": 11,
+      "withImage": 11,
       "sources": [
-        "fuzzclub-calendar",
-        "more",
-        "rocking"
+        "more"
       ]
     },
     {
@@ -204,7 +202,7 @@
       ]
     },
     {
-      "name": "Klakaz",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
       "events": 10,
       "withImage": 10,
       "sources": [
@@ -212,27 +210,12 @@
       ]
     },
     {
-      "name": "Piraeus Club Academy",
+      "name": "Fuzz Club",
       "events": 9,
       "withImage": 8,
       "sources": [
+        "fuzzclub-calendar",
         "more",
-        "rocking"
-      ]
-    },
-    {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
-      "events": 8,
-      "withImage": 8,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Temple Athens",
-      "events": 8,
-      "withImage": 1,
-      "sources": [
         "rocking"
       ]
     },
@@ -242,6 +225,15 @@
       "withImage": 8,
       "sources": [
         "more"
+      ]
+    },
+    {
+      "name": "Piraeus Club Academy",
+      "events": 8,
+      "withImage": 7,
+      "sources": [
+        "more",
+        "rocking"
       ]
     },
     {
@@ -277,23 +269,7 @@
       ]
     },
     {
-      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
-      "events": 7,
-      "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Circus Entertainment Hub",
-      "events": 7,
-      "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Stage7",
+      "name": "Κεντρο ελεγχου τηλεορασεων",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -309,7 +285,23 @@
       ]
     },
     {
-      "name": "Universe | S-2000",
+      "name": "Temple Athens",
+      "events": 7,
+      "withImage": 0,
+      "sources": [
+        "rocking"
+      ]
+    },
+    {
+      "name": "Circus Entertainment Hub",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Stage7",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -325,15 +317,15 @@
       ]
     },
     {
-      "name": "Oddity Club",
-      "events": 5,
-      "withImage": 5,
+      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
+      "events": 6,
+      "withImage": 6,
       "sources": [
         "more"
       ]
     },
     {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
+      "name": "Universe | S-2000",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -365,15 +357,7 @@
       ]
     },
     {
-      "name": "Route 06",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "ROHAS ATHENS LIVE STAGE",
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -382,6 +366,14 @@
     },
     {
       "name": "Αλσος λαιβ",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Oddity Club",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -405,14 +397,6 @@
       ]
     },
     {
-      "name": "Γυαλινο Μουσικο Θεατρο",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Principal Club Theater",
       "events": 3,
       "withImage": 2,
@@ -430,7 +414,23 @@
       ]
     },
     {
+      "name": "ROHAS ATHENS LIVE STAGE",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Athens Conservatoire (in Greek)",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Route 06",
       "events": 3,
       "withImage": 3,
       "sources": [
@@ -439,14 +439,14 @@
     }
   ],
   "venueWarnings": {
-    "gagarin": "",
+    "gagarin": "Official venue calendar is not iCalendar",
     "floyd": "",
     "fuzz": "",
     "anclub": ""
   },
   "technopolisMusic": {
-    "status": "empty",
-    "message": "Official music category has no announced events",
+    "status": "unrecognized",
+    "message": "Official page structure not recognized",
     "url": "https://athens-technopolis.gr/index.php/en/component/djevents/events?cid=16"
   }
 }
