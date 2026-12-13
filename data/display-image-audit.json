@@ -1,54 +1,53 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T21:01:02.740Z",
-  "catalogUpdatedAt": "2026-12-12T20:57:08.832Z",
-  "auditedFor": "2026-12-12",
+  "generatedAt": "2026-12-13T20:12:02.330Z",
+  "catalogUpdatedAt": "2026-12-13T20:08:05.619Z",
+  "auditedFor": "2026-12-13",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1864,
-    "eventPoster": 1093,
-    "artistPhoto": 395,
-    "noImage": 376,
-    "posterWithPhotoBackup": 456
+    "total": 1831,
+    "eventPoster": 1067,
+    "artistPhoto": 390,
+    "noImage": 374,
+    "posterWithPhotoBackup": 455
   },
   "byCountry": {
+    "NL": {
+      "total": 1313,
+      "eventPoster": 699,
+      "artistPhoto": 319,
+      "noImage": 295,
+      "posterWithPhotoBackup": 374
+    },
     "GR": {
-      "total": 421,
-      "eventPoster": 371,
+      "total": 406,
+      "eventPoster": 357,
       "artistPhoto": 16,
-      "noImage": 34,
+      "noImage": 33,
       "posterWithPhotoBackup": 74
     },
-    "NL": {
-      "total": 1332,
-      "eventPoster": 711,
-      "artistPhoto": 324,
-      "noImage": 297,
-      "posterWithPhotoBackup": 375
-    },
     "BE": {
-      "total": 111,
+      "total": 112,
       "eventPoster": 11,
       "artistPhoto": 55,
-      "noImage": 45,
+      "noImage": 46,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
     "artist-not-found": 154,
+    "album-cover-rejected": 105,
     "ambiguous-artist": 96,
-    "not-in-artist-cache": 8,
-    "album-cover-rejected": 101,
     "artist-has-no-photo": 11,
+    "not-in-artist-cache": 5,
     "provider-error-backoff": 2,
-    "lookup-expired": 3,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1080,
+      "deezer": 1088,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -59,80 +58,8 @@
       }
     }
   },
-  "missingNext14Days": 63,
+  "missingNext14Days": 59,
   "missingNext14DaysSamples": [
-    {
-      "id": "rocking-20261212-27637",
-      "artist": "1000 Mods",
-      "date": "2026-12-12",
-      "country": "GR",
-      "venue": "Principal Club Theater",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-474075",
-      "artist": "Disco Inferno met Discophonic Orchestra – 5 YEARS MAASTRICHT",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "Muziekgieterij",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-498525",
-      "artist": "Elias Mazian b2b Tsepo",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-451014",
-      "artist": "Mammoth",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-498444",
-      "artist": "Music Lab - Meervaart Studio x Melkweg",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-449254",
-      "artist": "Muziekfeest van het Jaar",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "Ziggo Dome",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-453741",
-      "artist": "Nacht van de Nederpop XXL",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "AFAS Live",
-      "reason": "not-in-artist-cache"
-    },
-    {
-      "id": "podiuminfo-498678",
-      "artist": "Sub Rosa Label Night",
-      "date": "2026-12-12",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-501648",
-      "artist": "Utrechtse Meezingerij met Dickens Kerstkoor Mizzelto",
-      "date": "2026-12-12",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-456935",
       "artist": "Filmconcert Hitchcock: The Lodger",
@@ -380,49 +307,81 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "album-cover-rejected"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
-      "id": "podiuminfo-449753",
-      "artist": "Classic Hits",
-      "date": "2026-12-27",
+      "id": "podiuminfo-504214",
+      "artist": "No Screaming At Pigeons",
+      "date": "2026-12-18",
+      "country": "NL",
+      "venue": "Vera",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-505284",
+      "artist": "Rabo Open Winter Stage",
+      "date": "2026-12-18",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-451603",
+      "artist": "A*Fever - The Ultimate ABBA Tribute",
+      "date": "2026-12-19",
       "country": "NL",
       "venue": "Grenswerk",
       "reason": "artist-not-found"
     },
     {
-      "id": "podiuminfo-503236",
-      "artist": "De Kakkerlakke Kerstmatinee 2.0",
-      "date": "2026-12-27",
+      "id": "podiuminfo-455406",
+      "artist": "Beach Boys' Best",
+      "date": "2026-12-19",
       "country": "NL",
-      "venue": "Muziekgieterij",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-503252",
-      "artist": "Robin’s B-day Mosh",
-      "date": "2026-12-27",
-      "country": "NL",
-      "venue": "Baroeg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-450988",
-      "artist": "The James Brown Experience",
-      "date": "2026-12-27",
-      "country": "NL",
-      "venue": "Paard",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "rocking-20261227-27591",
-      "artist": "Κίτρινα Ποδήλατα",
-      "date": "2026-12-27",
-      "country": "GR",
-      "venue": "Κύτταρο",
+      "venue": "Ziggo Dome",
       "reason": "artist-has-no-photo"
     },
+    {
+      "id": "podiuminfo-449463",
+      "artist": "Christmas Sing-a-long band",
+      "date": "2026-12-19",
+      "country": "NL",
+      "venue": "Effenaar",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-484047",
+      "artist": "Finale Grote Prijs van Dordt",
+      "date": "2026-12-19",
+      "country": "NL",
+      "venue": "Bibelot",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-499674",
+      "artist": "Grote Prijs van Dordt 2026 - Finale",
+      "date": "2026-12-19",
+      "country": "NL",
+      "venue": "Bibelot",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-499514",
+      "artist": "Marmoucha Orchestra’s Ode to the Icons",
+      "date": "2026-12-19",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-505285",
+      "artist": "Rabo Open Winter Stage",
+      "date": "2026-12-19",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-449754",
       "artist": "Classic Hits",
@@ -517,7 +476,7 @@
       "date": "2027-01-03",
       "country": "NL",
       "venue": "dB's",
-      "reason": "lookup-expired"
+      "reason": "artist-not-found"
     },
     {
       "id": "podiuminfo-449758",
@@ -533,6 +492,14 @@
       "date": "2027-01-03",
       "country": "NL",
       "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-507384",
+      "artist": "Reggae Arnhem New Years Opening",
+      "date": "2027-01-06",
+      "country": "NL",
+      "venue": "Willemeen",
       "reason": "artist-not-found"
     },
     {
@@ -557,7 +524,7 @@
       "date": "2027-01-07",
       "country": "NL",
       "venue": "Grenswerk",
-      "reason": "lookup-expired"
+      "reason": "artist-not-found"
     },
     {
       "id": "podiuminfo-498544",
@@ -702,6 +669,38 @@
       "country": "GR",
       "venue": "Κύτταρο",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-453878",
+      "artist": "ACinDC",
+      "date": "2027-01-15",
+      "country": "NL",
+      "venue": "Bibelot",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-505560",
+      "artist": "EPEX 2027 - Friday",
+      "date": "2027-01-15",
+      "country": "NL",
+      "venue": "Vera",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-507296",
+      "artist": "Fabel",
+      "date": "2027-01-15",
+      "country": "NL",
+      "venue": "Paard",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-456896",
+      "artist": "Isabel Pronk & Friends - Dansen op een Vulkaan",
+      "date": "2027-01-15",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-has-no-photo"
     }
   ]
 }

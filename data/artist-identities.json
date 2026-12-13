@@ -1099,8 +1099,8 @@
       "reason": "HTTP 503"
     },
     "classic hits": {
-      "retryAfter": "2026-12-05",
-      "reason": "not-found"
+      "retryAfter": "2026-12-15",
+      "reason": "HTTP 503"
     },
     "the james brown experience": {
       "retryAfter": "2026-12-08",
@@ -1108,14 +1108,6 @@
     },
     "muziekfeest van het jaar": {
       "retryAfter": "2027-01-08",
-      "reason": "not-found"
-    },
-    "disco inferno met discophonic orchestra": {
-      "retryAfter": "2026-12-05",
-      "reason": "not-found"
-    },
-    "utrechtse meezingerij": {
-      "retryAfter": "2026-12-05",
       "reason": "not-found"
     },
     "glitter grotesque": {
@@ -1201,10 +1193,6 @@
     "jazz στο μουσειο": {
       "retryAfter": "2027-01-07",
       "reason": "not-found"
-    },
-    "1000 mods": {
-      "retryAfter": "2026-12-14",
-      "reason": "HTTP 503"
     }
   }
 }

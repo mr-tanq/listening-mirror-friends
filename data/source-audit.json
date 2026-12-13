@@ -1,122 +1,131 @@
 {
-  "catalogUpdatedAt": "2026-12-12T20:57:08.832Z",
-  "auditedFor": "2026-12-12",
-  "totalPublished": 1865,
-  "greekPublished": 421,
+  "catalogUpdatedAt": "2026-12-13T20:08:05.619Z",
+  "auditedFor": "2026-12-13",
+  "totalPublished": 1833,
+  "greekPublished": 406,
   "imageCoverage": {
-    "withImage": 1094,
-    "withoutImage": 771
+    "withImage": 1069,
+    "withoutImage": 764
   },
   "imageCoverageByCountry": {
-    "GR": {
-      "events": 421,
-      "withImage": 371,
-      "withoutImage": 50
-    },
     "NL": {
-      "events": 1333,
-      "withImage": 712,
-      "withoutImage": 621
+      "events": 1315,
+      "withImage": 701,
+      "withoutImage": 614
+    },
+    "GR": {
+      "events": 406,
+      "withImage": 357,
+      "withoutImage": 49
     },
     "BE": {
-      "events": 111,
+      "events": 112,
       "withImage": 11,
-      "withoutImage": 100
+      "withoutImage": 101
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 32,
-      "withImage": 30,
+      "events": 31,
+      "withImage": 29,
       "withoutImage": 2,
-      "greekEvents": 32
+      "greekEvents": 31
     },
     "festivalinfo": {
-      "events": 18,
+      "events": 17,
       "withImage": 2,
-      "withoutImage": 16,
+      "withoutImage": 15,
       "greekEvents": 0
     },
     "floyd-calendar": {
-      "events": 11,
-      "withImage": 11,
+      "events": 9,
+      "withImage": 9,
       "withoutImage": 0,
-      "greekEvents": 11
+      "greekEvents": 9
     },
     "fuzzclub-calendar": {
+      "events": 4,
+      "withImage": 4,
+      "withoutImage": 0,
+      "greekEvents": 4
+    },
+    "gagarin-calendar": {
+      "events": 23,
+      "withImage": 23,
+      "withoutImage": 0,
+      "greekEvents": 23
+    },
+    "more": {
+      "events": 284,
+      "withImage": 284,
+      "withoutImage": 0,
+      "greekEvents": 284
+    },
+    "official": {
       "events": 5,
       "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 5
-    },
-    "gagarin-calendar": {
-      "events": 12,
-      "withImage": 12,
-      "withoutImage": 0,
-      "greekEvents": 12
-    },
-    "more": {
-      "events": 304,
-      "withImage": 304,
-      "withoutImage": 0,
-      "greekEvents": 304
-    },
-    "official": {
-      "events": 6,
-      "withImage": 6,
-      "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1106,
-      "withImage": 410,
-      "withoutImage": 696,
+      "events": 1098,
+      "withImage": 407,
+      "withoutImage": 691,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 54,
+      "events": 53,
       "withImage": 6,
-      "withoutImage": 48,
-      "greekEvents": 54
+      "withoutImage": 47,
+      "greekEvents": 53
     },
     "venue-official": {
-      "events": 317,
-      "withImage": 308,
+      "events": 309,
+      "withImage": 300,
       "withoutImage": 9,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 12,
-      "withImage": 12,
+      "published": 23,
+      "withImage": 23,
       "warning": null
     },
     "floyd-calendar": {
-      "published": 11,
-      "withImage": 11,
+      "published": 9,
+      "withImage": 9,
       "warning": null
     },
     "fuzzclub-calendar": {
-      "published": 5,
-      "withImage": 5,
+      "published": 4,
+      "withImage": 4,
       "warning": null
     },
     "anclub-index": {
-      "published": 32,
-      "withImage": 30,
+      "published": 31,
+      "withImage": 29,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 35,
-      "withImage": 32,
+      "events": 34,
+      "withImage": 31,
       "sources": [
         "anclub-index",
         "rocking",
         "more"
+      ]
+    },
+    {
+      "name": "Gagarin 205",
+      "events": 26,
+      "withImage": 24,
+      "sources": [
+        "gagarin-calendar",
+        "rocking"
       ]
     },
     {
@@ -128,24 +137,6 @@
       ]
     },
     {
-      "name": "Gagarin 205",
-      "events": 16,
-      "withImage": 14,
-      "sources": [
-        "rocking",
-        "gagarin-calendar",
-        "official"
-      ]
-    },
-    {
-      "name": "ΙΛΙΟΝ Plus",
-      "events": 15,
-      "withImage": 15,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Kyttaro Live",
       "events": 15,
       "withImage": 15,
@@ -154,7 +145,7 @@
       ]
     },
     {
-      "name": "Gagarin 205 Live Music Space",
+      "name": "gazarte",
       "events": 14,
       "withImage": 14,
       "sources": [
@@ -162,19 +153,11 @@
       ]
     },
     {
-      "name": "gazarte",
-      "events": 13,
-      "withImage": 13,
+      "name": "ΙΛΙΟΝ Plus",
+      "events": 14,
+      "withImage": 14,
       "sources": [
         "more"
-      ]
-    },
-    {
-      "name": "Floyd Live Music Venue",
-      "events": 11,
-      "withImage": 11,
-      "sources": [
-        "floyd-calendar"
       ]
     },
     {
@@ -194,14 +177,6 @@
       ]
     },
     {
-      "name": "ARCH",
-      "events": 10,
-      "withImage": 10,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
       "events": 10,
       "withImage": 10,
@@ -210,36 +185,26 @@
       ]
     },
     {
-      "name": "Fuzz Club",
-      "events": 9,
-      "withImage": 8,
+      "name": "Floyd Live Music Venue",
+      "events": 10,
+      "withImage": 10,
       "sources": [
-        "fuzzclub-calendar",
         "more",
-        "rocking"
+        "floyd-calendar"
       ]
     },
     {
-      "name": "gazarte roof stage",
-      "events": 8,
-      "withImage": 8,
+      "name": "Half Note Jazz Club",
+      "events": 9,
+      "withImage": 9,
       "sources": [
         "more"
       ]
     },
     {
-      "name": "Piraeus Club Academy",
-      "events": 8,
-      "withImage": 7,
-      "sources": [
-        "more",
-        "rocking"
-      ]
-    },
-    {
-      "name": "Death Disco",
-      "events": 8,
-      "withImage": 8,
+      "name": "ARCH",
+      "events": 9,
+      "withImage": 9,
       "sources": [
         "more"
       ]
@@ -253,11 +218,13 @@
       ]
     },
     {
-      "name": "Half Note Jazz Club",
+      "name": "Fuzz Club",
       "events": 8,
-      "withImage": 8,
+      "withImage": 7,
       "sources": [
-        "more"
+        "fuzzclub-calendar",
+        "more",
+        "rocking"
       ]
     },
     {
@@ -269,7 +236,15 @@
       ]
     },
     {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
+      "name": "gazarte roof stage",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Death Disco",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -293,7 +268,16 @@
       ]
     },
     {
-      "name": "Circus Entertainment Hub",
+      "name": "Piraeus Club Academy",
+      "events": 7,
+      "withImage": 6,
+      "sources": [
+        "more",
+        "rocking"
+      ]
+    },
+    {
+      "name": "Κεντρο ελεγχου τηλεορασεων",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -325,14 +309,6 @@
       ]
     },
     {
-      "name": "Universe | S-2000",
-      "events": 5,
-      "withImage": 5,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "MIKRI SKINI - Mikri Skini",
       "events": 5,
       "withImage": 5,
@@ -349,6 +325,14 @@
       ]
     },
     {
+      "name": "Circus Entertainment Hub",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Principal Club Theater: Mylos Area",
       "events": 5,
       "withImage": 2,
@@ -357,7 +341,7 @@
       ]
     },
     {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
+      "name": "Αλσος λαιβ",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -365,7 +349,7 @@
       ]
     },
     {
-      "name": "Αλσος λαιβ",
+      "name": "Universe | S-2000",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -397,16 +381,7 @@
       ]
     },
     {
-      "name": "Principal Club Theater",
-      "events": 3,
-      "withImage": 2,
-      "sources": [
-        "rocking",
-        "official"
-      ]
-    },
-    {
-      "name": "Μεγαρο Μουσικης Κομοτηνης",
+      "name": "ROHAS ATHENS LIVE STAGE",
       "events": 3,
       "withImage": 3,
       "sources": [
@@ -414,7 +389,7 @@
       ]
     },
     {
-      "name": "ROHAS ATHENS LIVE STAGE",
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
       "events": 3,
       "withImage": 3,
       "sources": [
@@ -436,17 +411,41 @@
       "sources": [
         "more"
       ]
+    },
+    {
+      "name": "Δημοτικο Θεατρο «Βαγγελης Παπαθανασιου»",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Gagarin 205 Live Music Space",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "gazarte - origin stage",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
     }
   ],
   "venueWarnings": {
-    "gagarin": "Official venue calendar is not iCalendar",
+    "gagarin": "",
     "floyd": "",
     "fuzz": "",
     "anclub": ""
   },
   "technopolisMusic": {
-    "status": "unrecognized",
-    "message": "Official page structure not recognized",
+    "status": "empty",
+    "message": "Official music category has no announced events",
     "url": "https://athens-technopolis.gr/index.php/en/component/djevents/events?cid=16"
   }
 }
