@@ -1,27 +1,27 @@
 {
-  "catalogUpdatedAt": "2026-12-13T20:08:05.619Z",
-  "auditedFor": "2026-12-13",
-  "totalPublished": 1833,
-  "greekPublished": 406,
+  "catalogUpdatedAt": "2026-12-14T22:59:52.707Z",
+  "auditedFor": "2026-12-14",
+  "totalPublished": 1820,
+  "greekPublished": 405,
   "imageCoverage": {
-    "withImage": 1069,
-    "withoutImage": 764
+    "withImage": 1060,
+    "withoutImage": 760
   },
   "imageCoverageByCountry": {
     "NL": {
-      "events": 1315,
-      "withImage": 701,
-      "withoutImage": 614
+      "events": 1302,
+      "withImage": 692,
+      "withoutImage": 610
     },
     "GR": {
-      "events": 406,
+      "events": 405,
       "withImage": 357,
-      "withoutImage": 49
+      "withoutImage": 48
     },
     "BE": {
-      "events": 112,
+      "events": 113,
       "withImage": 11,
-      "withoutImage": 101
+      "withoutImage": 102
     }
   },
   "sources": {
@@ -50,10 +50,10 @@
       "greekEvents": 4
     },
     "gagarin-calendar": {
-      "events": 23,
-      "withImage": 23,
+      "events": 22,
+      "withImage": 22,
       "withoutImage": 0,
-      "greekEvents": 23
+      "greekEvents": 22
     },
     "more": {
       "events": 284,
@@ -62,34 +62,34 @@
       "greekEvents": 284
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1098,
-      "withImage": 407,
-      "withoutImage": 691,
+      "events": 1088,
+      "withImage": 400,
+      "withoutImage": 688,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 53,
+      "events": 52,
       "withImage": 6,
-      "withoutImage": 47,
-      "greekEvents": 53
+      "withoutImage": 46,
+      "greekEvents": 52
     },
     "venue-official": {
-      "events": 309,
-      "withImage": 300,
+      "events": 307,
+      "withImage": 298,
       "withoutImage": 9,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 23,
-      "withImage": 23,
+      "published": 22,
+      "withImage": 22,
       "warning": null
     },
     "floyd-calendar": {
@@ -125,15 +125,24 @@
       "withImage": 24,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
       ]
     },
     {
       "name": "Το Τρένο Στο Ρουφ",
-      "events": 17,
+      "events": 16,
       "withImage": 0,
       "sources": [
         "rocking"
+      ]
+    },
+    {
+      "name": "ΙΛΙΟΝ Plus",
+      "events": 15,
+      "withImage": 15,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -146,16 +155,16 @@
     },
     {
       "name": "gazarte",
-      "events": 14,
-      "withImage": 14,
+      "events": 13,
+      "withImage": 13,
       "sources": [
         "more"
       ]
     },
     {
-      "name": "ΙΛΙΟΝ Plus",
-      "events": 14,
-      "withImage": 14,
+      "name": "Klakaz",
+      "events": 12,
+      "withImage": 12,
       "sources": [
         "more"
       ]
@@ -169,15 +178,15 @@
       ]
     },
     {
-      "name": "Klakaz",
-      "events": 11,
-      "withImage": 11,
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "events": 10,
+      "withImage": 10,
       "sources": [
         "more"
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "name": "ARCH",
       "events": 10,
       "withImage": 10,
       "sources": [
@@ -194,15 +203,7 @@
       ]
     },
     {
-      "name": "Half Note Jazz Club",
-      "events": 9,
-      "withImage": 9,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "ARCH",
+      "name": "AUX CLUB",
       "events": 9,
       "withImage": 9,
       "sources": [
@@ -218,17 +219,7 @@
       ]
     },
     {
-      "name": "Fuzz Club",
-      "events": 8,
-      "withImage": 7,
-      "sources": [
-        "fuzzclub-calendar",
-        "more",
-        "rocking"
-      ]
-    },
-    {
-      "name": "AUX CLUB",
+      "name": "Half Note Jazz Club",
       "events": 8,
       "withImage": 8,
       "sources": [
@@ -236,11 +227,13 @@
       ]
     },
     {
-      "name": "gazarte roof stage",
-      "events": 7,
+      "name": "Fuzz Club",
+      "events": 8,
       "withImage": 7,
       "sources": [
-        "more"
+        "fuzzclub-calendar",
+        "more",
+        "rocking"
       ]
     },
     {
@@ -301,7 +294,7 @@
       ]
     },
     {
-      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
+      "name": "gazarte roof stage",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -309,17 +302,9 @@
       ]
     },
     {
-      "name": "MIKRI SKINI - Mikri Skini",
-      "events": 5,
-      "withImage": 5,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
-      "events": 5,
-      "withImage": 5,
+      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
+      "events": 6,
+      "withImage": 6,
       "sources": [
         "more"
       ]
@@ -349,6 +334,14 @@
       ]
     },
     {
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Universe | S-2000",
       "events": 4,
       "withImage": 4,
@@ -358,6 +351,14 @@
     },
     {
       "name": "Oddity Club",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -389,7 +390,7 @@
       ]
     },
     {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
+      "name": "MIKRI SKINI - Mikri Skini",
       "events": 3,
       "withImage": 3,
       "sources": [

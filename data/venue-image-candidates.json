@@ -1,79 +1,7 @@
 {
-  "generatedAt": "2026-12-13T20:11:30.516Z",
+  "generatedAt": "2026-12-14T23:03:16.588Z",
   "note": "Official artwork matched to catalogue concerts. Images can be direct-linked from validated official public event pages without rehosting when imageUse is direct-link. Explicitly permitted assets remain separately supported; pending and denied do not publish.",
   "candidates": [
-    {
-      "eventId": "podiuminfo-504327",
-      "venue": "patronaat",
-      "eventUrl": "https://patronaat.nl/event/artin-muziek-13-12-26/",
-      "image": "https://patronaat.nl/app/uploads/2026/10/Artin-Muziek.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-453495",
-      "venue": "paard",
-      "eventUrl": "https://www.paard.nl/event/davina-michelle-extra-show/",
-      "image": "https://www.paard.nl/wp-content/uploads/2026/02/PRDps_Mailheader-DAVINA-MICHELLE-13-12-2026.png",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-471862",
-      "venue": "013",
-      "eventUrl": "https://www.013.nl/programma/132513/green-lung",
-      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Green-Lung-2026.jpg?mtime=1778581612",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-476695",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/hermanos-gutierrez/2896806",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/DSC8274-1.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-455959",
-      "venue": "013",
-      "eventUrl": "https://www.013.nl/programma/125403/moving-pictures",
-      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Moving-Pictures.jpg?mtime=1769683762",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-453115",
-      "venue": "patronaat",
-      "eventUrl": "https://patronaat.nl/event/niels-geusebroek-sings-coldplay-13-12-26/",
-      "image": "https://patronaat.nl/app/uploads/2026/02/Niels-Geusebroek-Persfoto-PREF-scaled-e1772002391279.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-476362",
-      "venue": "doornroosje",
-      "eventUrl": "https://www.doornroosje.nl/event/rikas/",
-      "image": "https://www.doornroosje.nl/app/uploads/2026/05/WEB-foto-17-1200x630.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-496107",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/tomo-katsurada-x-jonny-nash/2939050",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Tomo-and-Jonny-press-shot-horizontal-by-Aime-Galbraith-1790326484.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
     {
       "eventId": "podiuminfo-476697",
       "venue": "paradiso",
@@ -2668,6 +2596,15 @@
       "displayMode": "direct-link"
     },
     {
+      "eventId": "venue-013-2027-02-14-tiny-housesessions",
+      "venue": "013",
+      "eventUrl": "https://www.013.nl/programma/164490/tiny-housesessions",
+      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Valentine-edition-Tiny-Housesessions.jpg?mtime=1796911948",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
       "eventId": "podiuminfo-494242",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/in-color/2930841",
@@ -4458,12 +4395,21 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-03-24-bluai",
+      "eventId": "podiuminfo-495145",
+      "venue": "paard",
+      "eventUrl": "https://www.paard.nl/event/amimea-2/",
+      "image": "https://www.paard.nl/wp-content/uploads/2026/09/PRDps_Mailheader_AMIMEA.png",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "podiuminfo-494251",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/bluai/2929166",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/BLAUI-@-website-banner-Large.jpeg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
@@ -4476,16 +4422,25 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-03-24-getdown-services",
+      "eventId": "podiuminfo-492295",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/getdown-services/2919733",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/untitled-1788253273.jpg",
-      "confidence": 1,
+      "confidence": 0.9,
+      "published": false,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "podiuminfo-495618",
+      "venue": "paard",
+      "eventUrl": "https://www.paard.nl/event/personal-trainer-3/",
+      "image": "https://www.paard.nl/wp-content/uploads/2026/09/PersonalTrainer2026-TomvanHuisstede-0292-1-600x600.jpg",
+      "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-013-2027-03-24-saxon",
+      "eventId": "podiuminfo-499869",
       "venue": "013",
       "eventUrl": "https://www.013.nl/programma/161931/saxon",
       "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/SAXON-Promo-2023-Credit-Lea-Stephan_2026-10-23-123401_hjoo.jpg?mtime=1792758841",
@@ -5974,6 +5929,15 @@
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/birdpen/2951344",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/BirdPen-20261.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-05-12-joshua-milo",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/joshua-milo/2955610",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Artist-Pic-2-Credit-Pip-Van-Eeden-1795601027.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"

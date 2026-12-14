@@ -1,53 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T20:12:02.330Z",
-  "catalogUpdatedAt": "2026-12-13T20:08:05.619Z",
-  "auditedFor": "2026-12-13",
+  "generatedAt": "2026-12-14T23:03:47.672Z",
+  "catalogUpdatedAt": "2026-12-14T22:59:52.707Z",
+  "auditedFor": "2026-12-14",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1831,
+    "total": 1824,
     "eventPoster": 1067,
-    "artistPhoto": 390,
-    "noImage": 374,
-    "posterWithPhotoBackup": 455
+    "artistPhoto": 388,
+    "noImage": 369,
+    "posterWithPhotoBackup": 453
   },
   "byCountry": {
     "NL": {
-      "total": 1313,
+      "total": 1306,
       "eventPoster": 699,
-      "artistPhoto": 319,
-      "noImage": 295,
-      "posterWithPhotoBackup": 374
+      "artistPhoto": 317,
+      "noImage": 290,
+      "posterWithPhotoBackup": 373
     },
     "GR": {
-      "total": 406,
+      "total": 405,
       "eventPoster": 357,
       "artistPhoto": 16,
-      "noImage": 33,
-      "posterWithPhotoBackup": 74
+      "noImage": 32,
+      "posterWithPhotoBackup": 73
     },
     "BE": {
-      "total": 112,
+      "total": 113,
       "eventPoster": 11,
       "artistPhoto": 55,
-      "noImage": 46,
+      "noImage": 47,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "artist-not-found": 154,
-    "album-cover-rejected": 105,
-    "ambiguous-artist": 96,
+    "artist-not-found": 153,
+    "ambiguous-artist": 95,
+    "album-cover-rejected": 104,
     "artist-has-no-photo": 11,
     "not-in-artist-cache": 5,
-    "provider-error-backoff": 2,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1088,
+      "deezer": 1092,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -58,72 +57,8 @@
       }
     }
   },
-  "missingNext14Days": 59,
+  "missingNext14Days": 52,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-456935",
-      "artist": "Filmconcert Hitchcock: The Lodger",
-      "date": "2026-12-13",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "rocking-20261213-27562",
-      "artist": "Glitter Grotesque: Let's Swing in New Orleans",
-      "date": "2026-12-13",
-      "country": "GR",
-      "venue": "Το Τρένο Στο Ρουφ",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-452109",
-      "artist": "Ladysmith Black Mambazo",
-      "date": "2026-12-13",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-451111",
-      "artist": "Muziekfeest van het Jaar",
-      "date": "2026-12-13",
-      "country": "NL",
-      "venue": "Ziggo Dome",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-494179",
-      "artist": "Rabo Open Stage: JEN",
-      "date": "2026-12-13",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-483527",
-      "artist": "Rita Antonopoulou & Revans",
-      "date": "2026-12-13",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-498441",
-      "artist": "Surf Punk Massacre IV",
-      "date": "2026-12-13",
-      "country": "NL",
-      "venue": "dB's",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-454795",
-      "artist": "Tineke Postma Group - Theo Bleckmann",
-      "date": "2026-12-13",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-494630",
       "artist": "Songwriter Night",
@@ -379,17 +314,73 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-500928",
+      "artist": "Ritual – The Dutch Ghost Experience",
+      "date": "2026-12-19",
+      "country": "NL",
+      "venue": "Willemeen",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-453066",
+      "artist": "Five Dollar Shake",
+      "date": "2026-12-20",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "rocking-20261220-27590",
+      "artist": "inner:i",
+      "date": "2026-12-20",
+      "country": "GR",
+      "venue": "Temple Athens",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-505286",
+      "artist": "Rabo Open Winter Stage",
+      "date": "2026-12-20",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-465012",
+      "artist": "Yuri Honing Acoustic Quartet – This Is Not David Bowie",
+      "date": "2026-12-20",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "rocking-20261220-27635",
+      "artist": "Το Χριστουγεννιάτικο Παζάρι Δίσκων Του AN CLUB",
+      "date": "2026-12-20",
+      "country": "GR",
+      "venue": "AN Club",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-505281",
+      "artist": "Rabo Open Winter Stage",
+      "date": "2026-12-21",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-505282",
+      "artist": "Rabo Open Winter Stage",
+      "date": "2026-12-22",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
     }
   ],
   "missingOtherSamples": [
-    {
-      "id": "podiuminfo-449754",
-      "artist": "Classic Hits",
-      "date": "2026-12-28",
-      "country": "NL",
-      "venue": "Grenswerk",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-449755",
       "artist": "Classic Hits",
@@ -701,6 +692,14 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-has-no-photo"
+    },
+    {
+      "id": "podiuminfo-502959",
+      "artist": "KELLAR",
+      "date": "2027-01-15",
+      "country": "NL",
+      "venue": "013",
+      "reason": "ambiguous-artist"
     }
   ]
 }
