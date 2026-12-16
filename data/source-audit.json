@@ -1,22 +1,22 @@
 {
-  "catalogUpdatedAt": "2026-12-14T22:59:52.707Z",
-  "auditedFor": "2026-12-14",
-  "totalPublished": 1820,
-  "greekPublished": 405,
+  "catalogUpdatedAt": "2026-12-16T01:26:18.190Z",
+  "auditedFor": "2026-12-16",
+  "totalPublished": 1849,
+  "greekPublished": 404,
   "imageCoverage": {
-    "withImage": 1060,
-    "withoutImage": 760
+    "withImage": 1079,
+    "withoutImage": 770
   },
   "imageCoverageByCountry": {
-    "NL": {
-      "events": 1302,
-      "withImage": 692,
-      "withoutImage": 610
-    },
     "GR": {
-      "events": 405,
-      "withImage": 357,
+      "events": 404,
+      "withImage": 356,
       "withoutImage": 48
+    },
+    "NL": {
+      "events": 1332,
+      "withImage": 712,
+      "withoutImage": 620
     },
     "BE": {
       "events": 113,
@@ -26,10 +26,10 @@
   },
   "sources": {
     "anclub-index": {
-      "events": 31,
-      "withImage": 29,
+      "events": 32,
+      "withImage": 30,
       "withoutImage": 2,
-      "greekEvents": 31
+      "greekEvents": 32
     },
     "festivalinfo": {
       "events": 17,
@@ -50,27 +50,27 @@
       "greekEvents": 4
     },
     "gagarin-calendar": {
-      "events": 22,
-      "withImage": 22,
+      "events": 23,
+      "withImage": 23,
       "withoutImage": 0,
-      "greekEvents": 22
+      "greekEvents": 23
     },
     "more": {
-      "events": 284,
-      "withImage": 284,
+      "events": 282,
+      "withImage": 282,
       "withoutImage": 0,
-      "greekEvents": 284
+      "greekEvents": 282
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1088,
-      "withImage": 400,
-      "withoutImage": 688,
+      "events": 1117,
+      "withImage": 419,
+      "withoutImage": 698,
       "greekEvents": 0
     },
     "rocking": {
@@ -80,16 +80,16 @@
       "greekEvents": 52
     },
     "venue-official": {
-      "events": 307,
-      "withImage": 298,
+      "events": 308,
+      "withImage": 299,
       "withoutImage": 9,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 22,
-      "withImage": 22,
+      "published": 23,
+      "withImage": 23,
       "warning": null
     },
     "floyd-calendar": {
@@ -103,16 +103,16 @@
       "warning": null
     },
     "anclub-index": {
-      "published": 31,
-      "withImage": 29,
+      "published": 32,
+      "withImage": 30,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 34,
-      "withImage": 31,
+      "events": 35,
+      "withImage": 32,
       "sources": [
         "anclub-index",
         "rocking",
@@ -125,8 +125,7 @@
       "withImage": 24,
       "sources": [
         "gagarin-calendar",
-        "rocking",
-        "official"
+        "rocking"
       ]
     },
     {
@@ -154,6 +153,14 @@
       ]
     },
     {
+      "name": "Klakaz",
+      "events": 13,
+      "withImage": 13,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "gazarte",
       "events": 13,
       "withImage": 13,
@@ -162,23 +169,15 @@
       ]
     },
     {
-      "name": "Klakaz",
-      "events": 12,
-      "withImage": 12,
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "events": 10,
+      "withImage": 10,
       "sources": [
         "more"
       ]
     },
     {
       "name": "B. & M. THEOCHARAKI FOUNDATION",
-      "events": 11,
-      "withImage": 11,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
       "events": 10,
       "withImage": 10,
       "sources": [
@@ -211,22 +210,6 @@
       ]
     },
     {
-      "name": "CHRISTMAS THEATER",
-      "events": 8,
-      "withImage": 8,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Half Note Jazz Club",
-      "events": 8,
-      "withImage": 8,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Fuzz Club",
       "events": 8,
       "withImage": 7,
@@ -237,7 +220,7 @@
       ]
     },
     {
-      "name": "Death Disco",
+      "name": "Half Note Jazz Club",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -270,7 +253,15 @@
       ]
     },
     {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
+      "name": "CHRISTMAS THEATER",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Stage7",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -278,7 +269,7 @@
       ]
     },
     {
-      "name": "Stage7",
+      "name": "Death Disco",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -311,6 +302,14 @@
     },
     {
       "name": "Circus Entertainment Hub",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Universe | S-2000",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -342,7 +341,7 @@
       ]
     },
     {
-      "name": "Universe | S-2000",
+      "name": "Κεντρο ελεγχου τηλεορασεων",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -374,11 +373,27 @@
       ]
     },
     {
+      "name": "gazarte - origin stage",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Eightball",
       "events": 4,
       "withImage": 1,
       "sources": [
         "rocking"
+      ]
+    },
+    {
+      "name": "Χωρος Τεχνης Ιδιομελο",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -398,6 +413,14 @@
       ]
     },
     {
+      "name": "Μεγαρο Μουσικης Κομοτηνης",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Athens Conservatoire (in Greek)",
       "events": 3,
       "withImage": 3,
@@ -407,30 +430,6 @@
     },
     {
       "name": "Route 06",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Δημοτικο Θεατρο «Βαγγελης Παπαθανασιου»",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Gagarin 205 Live Music Space",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "gazarte - origin stage",
       "events": 3,
       "withImage": 3,
       "sources": [

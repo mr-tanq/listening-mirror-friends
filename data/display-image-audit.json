@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T23:03:47.672Z",
-  "catalogUpdatedAt": "2026-12-14T22:59:52.707Z",
-  "auditedFor": "2026-12-14",
+  "generatedAt": "2026-12-16T01:30:14.199Z",
+  "catalogUpdatedAt": "2026-12-16T01:26:18.190Z",
+  "auditedFor": "2026-12-16",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1824,
-    "eventPoster": 1067,
-    "artistPhoto": 388,
-    "noImage": 369,
-    "posterWithPhotoBackup": 453
+    "total": 1844,
+    "eventPoster": 1075,
+    "artistPhoto": 402,
+    "noImage": 367,
+    "posterWithPhotoBackup": 454
   },
   "byCountry": {
-    "NL": {
-      "total": 1306,
-      "eventPoster": 699,
-      "artistPhoto": 317,
-      "noImage": 290,
-      "posterWithPhotoBackup": 373
-    },
     "GR": {
-      "total": 405,
-      "eventPoster": 357,
+      "total": 404,
+      "eventPoster": 356,
       "artistPhoto": 16,
       "noImage": 32,
       "posterWithPhotoBackup": 73
     },
+    "NL": {
+      "total": 1327,
+      "eventPoster": 708,
+      "artistPhoto": 330,
+      "noImage": 289,
+      "posterWithPhotoBackup": 374
+    },
     "BE": {
       "total": 113,
       "eventPoster": 11,
-      "artistPhoto": 55,
-      "noImage": 47,
+      "artistPhoto": 56,
+      "noImage": 46,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "artist-not-found": 153,
     "ambiguous-artist": 95,
-    "album-cover-rejected": 104,
+    "artist-not-found": 150,
+    "album-cover-rejected": 105,
     "artist-has-no-photo": 11,
     "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1092,
+      "deezer": 1104,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -57,56 +57,8 @@
       }
     }
   },
-  "missingNext14Days": 52,
+  "missingNext14Days": 51,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-494630",
-      "artist": "Songwriter Night",
-      "date": "2026-12-14",
-      "country": "NL",
-      "venue": "Muziekgieterij",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-494631",
-      "artist": "Armel",
-      "date": "2026-12-15",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-502018",
-      "artist": "Dinsdagochtend Concert: Daniel Juberias",
-      "date": "2026-12-15",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-505470",
-      "artist": "Grote Prijs van Leidsche Rijn",
-      "date": "2026-12-15",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-491529",
-      "artist": "Jagged Edge Live",
-      "date": "2026-12-15",
-      "country": "NL",
-      "venue": "AFAS Live",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-501301",
-      "artist": "La Época All Stars. Asalto Navideño",
-      "date": "2026-12-15",
-      "country": "NL",
-      "venue": "Paradiso",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-493011",
       "artist": "Fanny",
@@ -378,49 +330,57 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
-    {
-      "id": "podiuminfo-449755",
-      "artist": "Classic Hits",
-      "date": "2026-12-29",
-      "country": "NL",
-      "venue": "Grenswerk",
-      "reason": "artist-not-found"
     },
     {
-      "id": "rocking-20261229-27644",
-      "artist": "Mechanimal",
-      "date": "2026-12-29",
-      "country": "GR",
-      "venue": "Ίλιον Plus",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-505409",
-      "artist": "Rosie Stuart",
-      "date": "2026-12-29",
+      "id": "venue-paradiso-2026-12-22-tba",
+      "artist": "TBA",
+      "date": "2026-12-22",
       "country": "NL",
       "venue": "Paradiso",
-      "reason": "ambiguous-artist"
+      "reason": "not-in-artist-cache"
     },
     {
-      "id": "podiuminfo-449756",
-      "artist": "Classic Hits",
-      "date": "2026-12-30",
+      "id": "podiuminfo-449763",
+      "artist": "Dennis van Aarssen Kerstshow",
+      "date": "2026-12-23",
       "country": "NL",
-      "venue": "Grenswerk",
+      "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
     },
     {
-      "id": "podiuminfo-505468",
-      "artist": "Onveilig Gevoel",
-      "date": "2026-12-30",
+      "id": "podiuminfo-505283",
+      "artist": "Rabo Open Winter Stage",
+      "date": "2026-12-23",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-500401",
+      "artist": "W1 Cafe: Wij steunen 3FM Serious Request",
+      "date": "2026-12-23",
       "country": "NL",
       "venue": "Willemeen",
       "reason": "artist-not-found"
     },
+    {
+      "id": "podiuminfo-504455",
+      "artist": "FABEL All Night",
+      "date": "2026-12-26",
+      "country": "NL",
+      "venue": "Paard",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "anclub-2026-12-26-%CE%B1%CE%B3%CF%81%CE%B9%CE%BF%20%CE%BC%CE%B5%CE%BB%CE%B9%20%CE%B1%CF%86%CE%B9%CE%B5%CF%81%CF%89%CE%",
+      "artist": "ΑΓΡΙΟ ΜΕΛΙ ''ΑΦΙΕΡΩΜΑ ΣΤΑ ΔΙΑΦΑΝΑ ΚΡΙΝΑ''",
+      "date": "2026-12-26",
+      "country": "GR",
+      "venue": "AN Club",
+      "reason": "artist-not-found"
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-502210",
       "artist": "Nationaal Jeugd Fanfare Orkest",
@@ -700,6 +660,46 @@
       "country": "NL",
       "venue": "013",
       "reason": "ambiguous-artist"
+    },
+    {
+      "id": "rocking-20270115-27645",
+      "artist": "King Garcia",
+      "date": "2027-01-15",
+      "country": "GR",
+      "venue": "Temple Athens",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-457879",
+      "artist": "Blue Grass Boogiemen & Pieternel",
+      "date": "2027-01-16",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-492134",
+      "artist": "Breakdown",
+      "date": "2027-01-16",
+      "country": "NL",
+      "venue": "Baroeg",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-505561",
+      "artist": "EPEX 2027 - Saturday",
+      "date": "2027-01-16",
+      "country": "NL",
+      "venue": "Vera",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-496024",
+      "artist": "Ondergang III w/ Die Tödin",
+      "date": "2027-01-16",
+      "country": "NL",
+      "venue": "Willemeen",
+      "reason": "artist-not-found"
     }
   ]
 }
