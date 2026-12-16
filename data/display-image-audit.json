@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T01:30:14.199Z",
-  "catalogUpdatedAt": "2026-12-16T01:26:18.190Z",
+  "generatedAt": "2026-12-16T16:14:53.345Z",
+  "catalogUpdatedAt": "2026-12-16T16:10:59.343Z",
   "auditedFor": "2026-12-16",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1844,
-    "eventPoster": 1075,
+    "total": 1856,
+    "eventPoster": 1087,
     "artistPhoto": 402,
     "noImage": 367,
-    "posterWithPhotoBackup": 454
+    "posterWithPhotoBackup": 456
   },
   "byCountry": {
     "GR": {
-      "total": 404,
-      "eventPoster": 356,
+      "total": 410,
+      "eventPoster": 362,
       "artistPhoto": 16,
       "noImage": 32,
       "posterWithPhotoBackup": 73
     },
     "NL": {
-      "total": 1327,
-      "eventPoster": 708,
+      "total": 1333,
+      "eventPoster": 714,
       "artistPhoto": 330,
       "noImage": 289,
-      "posterWithPhotoBackup": 374
+      "posterWithPhotoBackup": 376
     },
     "BE": {
       "total": 113,
@@ -46,7 +46,7 @@
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1104,
+      "deezer": 1106,
       "manual-pin": 4
     },
     "theAudioDB": {

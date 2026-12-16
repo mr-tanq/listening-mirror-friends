@@ -7924,7 +7924,7 @@
         "text": "Photo: heather-c / Wikimedia · CC BY-SA 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Otis_Gibbs_2009_(cropped).jpg"
       },
-      "checkedAt": "2026-12-16T01:24:32.002Z"
+      "checkedAt": "2026-12-16T16:09:07.855Z"
     },
     "rymden": {
       "name": "Rymden",
@@ -7936,7 +7936,7 @@
         "text": "Photo: Tore Sætre / Wikimedia · CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Rymden_Oslo_Jazzfestival_2024_(181721).jpg"
       },
-      "checkedAt": "2026-12-16T01:24:32.002Z"
+      "checkedAt": "2026-12-16T16:09:07.855Z"
     },
     "whitechapel": {
       "name": "Whitechapel",
@@ -7956,7 +7956,7 @@
         "text": "Photo: Abbi London / Wikimedia · CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Whitechapel_(c)abbilondon.jpg"
       },
-      "checkedAt": "2026-12-16T01:24:32.002Z"
+      "checkedAt": "2026-12-16T16:09:07.855Z"
     },
     "the bootleg beatles": {
       "name": "The Bootleg Beatles",
@@ -7968,7 +7968,7 @@
         "text": "Photo: TROS / Wikimedia · CC BY-SA 3.0 NL",
         "url": "https://commons.wikimedia.org/wiki/File:The_Bootleg_Beatles.jpg"
       },
-      "checkedAt": "2026-12-16T01:24:32.002Z"
+      "checkedAt": "2026-12-16T16:09:07.855Z"
     },
     "ayra starr": {
       "name": "Ayra Starr",
@@ -14848,6 +14848,34 @@
       },
       "wikidata": "Q17332887",
       "checkedAt": "2026-12-16T01:24:30.713Z"
+    },
+    "fun lovin criminals": {
+      "name": "Fun Lovin' Criminals",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/be5c334701d754ed8fa0562c80980091/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 3114,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/3114",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/3114"
+      },
+      "checkedAt": "2026-12-16T16:08:17.322Z"
+    },
+    "stratovarius": {
+      "name": "Stratovarius",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/8aa6788ccd2135ec6dbc802a9aee65e4/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 1904,
+      "matchedBy": "exact-unique-name",
+      "sourceUrl": "https://www.deezer.com/artist/1904",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/1904"
+      },
+      "checkedAt": "2026-12-16T16:08:18.522Z"
     }
   },
   "attempted": {
@@ -15813,12 +15841,14 @@
       "urgentRetried": true
     },
     "de grote zeppos kerstshow": {
-      "retryAfter": "2027-01-08",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "dj gzas guests simadi troubles": {
-      "retryAfter": "2027-01-08",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "rita mosss": {
       "retryAfter": "2027-01-08",
@@ -16938,8 +16968,9 @@
       "urgentRetried": true
     },
     "μπιγαλης": {
-      "retryAfter": "2027-01-10",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "pulsor by bloom huda": {
       "retryAfter": "2027-01-10",
@@ -16979,8 +17010,9 @@
       "urgentRetried": true
     },
     "γιωργος παπαγεωργιου και οι polkar": {
-      "retryAfter": "2027-01-12",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "twinsanity x road duck": {
       "retryAfter": "2027-01-12",
@@ -17077,8 +17109,9 @@
       "reason": "not-found"
     },
     "χριστουγεννιατικο ρεβεγιον χατζηνασιος": {
-      "retryAfter": "2027-01-13",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "πρωτοχρονιατικο ρεβεγιον χατζηνασιος": {
       "retryAfter": "2027-01-13",
@@ -17405,8 +17438,9 @@
       "urgentRetried": true
     },
     "παυλινα βουλγαρακη": {
-      "retryAfter": "2026-12-19",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "μπρατιμια": {
       "retryAfter": "2026-12-19",
@@ -17773,12 +17807,14 @@
       "urgentRetried": true
     },
     "οι γυναικες δημιουργουν χρυσουλα κεχαγιογλου": {
-      "retryAfter": "2026-12-24",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "ρεβεγιον χριστουγεννων στου γραμμενου στο κυτταρο": {
-      "retryAfter": "2026-12-24",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "george zervos": {
       "retryAfter": "2026-12-24",
@@ -17977,16 +18013,6 @@
     "the hague songbook exchange": {
       "retryAfter": "2026-12-26",
       "reason": "not-found"
-    },
-    "tony junior": {
-      "retryAfter": "2027-01-25",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        1645365,
-        117684882,
-        117684872,
-        168329927
-      ]
     },
     "humpty dumpty records 20 ans": {
       "retryAfter": "2026-12-26",
@@ -18483,8 +18509,9 @@
       "reason": "not-found"
     },
     "αποστολια ζωη": {
-      "retryAfter": "2027-01-02",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "δημητρης μπασης ρεβεγιον παραμονης πρωτοχρονιας": {
       "retryAfter": "2027-01-02",
@@ -18590,12 +18617,14 @@
       "urgentRetried": true
     },
     "νικος χριστοπουλος": {
-      "retryAfter": "2027-01-03",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "ρεβεγιον χριστουγεννων στο melissa music theater": {
-      "retryAfter": "2027-01-03",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "cinema on stage": {
       "retryAfter": "2027-01-12",
@@ -19134,8 +19163,9 @@
       "reason": "album-cover-as-portrait"
     },
     "de grote kerst sing a long show": {
-      "retryAfter": "2027-01-07",
-      "reason": "not-found"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "jpegmafia": {
       "retryAfter": "2027-02-06",
@@ -19942,6 +19972,65 @@
     "negative approach": {
       "retryAfter": "2027-01-15",
       "reason": "album-cover-as-portrait"
+    },
+    "η αγγελω και τα αγορια της στο metron stage": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "london calling": {
+      "retryAfter": "2027-02-14",
+      "reason": "ambiguous-same-name",
+      "deezerCandidates": [
+        172473,
+        224826625
+      ]
+    },
+    "hidden in the basement w drunk jackals": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "black body radiation and μπερδεμενο ποιημα": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "γιαννης γιοκαρινης": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "orishas": {
+      "retryAfter": "2027-02-14",
+      "reason": "ambiguous-same-name",
+      "deezerCandidates": [
+        2832,
+        86832672
+      ]
+    },
+    "bad movies": {
+      "retryAfter": "2027-01-15",
+      "reason": "album-cover-as-portrait"
+    },
+    "wayfarer usa": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "helena casella": {
+      "retryAfter": "2027-01-15",
+      "reason": "album-cover-as-portrait"
+    },
+    "bob marley tribute door rootsriders": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "stratovarius fabio lione s dawn of victory": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "the heavy hearts vendetta": {
+      "retryAfter": "2027-01-15",
+      "reason": "no-photo",
+      "deezerCandidates": [
+        344862321
+      ]
     }
   },
   "wikimediaAttempted": {
@@ -22741,6 +22830,131 @@
       "reason": "no-confirmed-musician"
     },
     "dynamax jp": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "η αγγελω και τα αγορια της στο metron stage": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "negative approach": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "photo-license-or-size-rejected"
+    },
+    "london calling": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "wayfarer": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "hidden in the basement w drunk jackals": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "miki matt hill all night": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "reactivate 2027": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "the smiths presumably": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "ηλιας ασβεστοπουλος": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "ρεσιταλ πιανου": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "camy huot": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "pulsor by bloom huda": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "revue bizarre": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "black body radiation and μπερδεμενο ποιημα": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "bloom huda": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "hiroko yamamura adriana lopez": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "jan akkerman 80": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "radie peat": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-licensed-commons-photo"
+    },
+    "sim": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "peter hammill 2027": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "spite emmure": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "κωστας τουρνας": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "odetari": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-licensed-commons-photo"
+    },
+    "sledeon": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-01-30",
+      "reason": "no-confirmed-musician"
+    },
+    "irste kruikenconcert": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-30",
       "reason": "no-confirmed-musician"

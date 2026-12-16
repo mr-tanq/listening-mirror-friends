@@ -1103,8 +1103,8 @@
       "reason": "HTTP 503"
     },
     "the james brown experience": {
-      "retryAfter": "2026-12-16",
-      "reason": "HTTP 503"
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
     },
     "glitter grotesque": {
       "retryAfter": "2027-01-07",
@@ -1189,6 +1189,62 @@
     "jazz στο μουσειο": {
       "retryAfter": "2027-01-07",
       "reason": "not-found"
+    },
+    "rosie stuart": {
+      "retryAfter": "2026-12-18",
+      "reason": "HTTP 500"
+    },
+    "fanny": {
+      "retryAfter": "2026-12-18",
+      "reason": "HTTP 500"
+    },
+    "mosa jazz": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "the intimate sessions": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "zuidas": {
+      "retryAfter": "2026-12-18",
+      "reason": "fetch failed"
+    },
+    "def": {
+      "retryAfter": "2026-12-18",
+      "reason": "fetch failed"
+    },
+    "salvia": {
+      "retryAfter": "2026-12-18",
+      "reason": "fetch failed"
+    },
+    "top 2000 live": {
+      "retryAfter": "2026-12-18",
+      "reason": "fetch failed"
+    },
+    "μπαμπης παπαδοπουλος": {
+      "retryAfter": "2026-12-18",
+      "reason": "fetch failed"
+    },
+    "ντοπιο χαρντκορ φεστ": {
+      "retryAfter": "2026-12-18",
+      "reason": "fetch failed"
+    },
+    "club le bon": {
+      "retryAfter": "2026-12-18",
+      "reason": "fetch failed"
+    },
+    "hidden xmas deluxe 2026": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "hutcafe org 24": {
+      "retryAfter": "2027-01-15",
+      "reason": "not-found"
+    },
+    "jack": {
+      "retryAfter": "2026-12-18",
+      "reason": "HTTP 503"
     }
   }
 }

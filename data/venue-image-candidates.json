@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:29:42.898Z",
+  "generatedAt": "2026-12-16T16:14:20.346Z",
   "note": "Official artwork matched to catalogue concerts. Images can be direct-linked from validated official public event pages without rehosting when imageUse is direct-link. Explicitly permitted assets remain separately supported; pending and denied do not publish.",
   "candidates": [
     {
@@ -51,7 +51,7 @@
       "eventId": "podiuminfo-482144",
       "venue": "paard",
       "eventUrl": "https://www.paard.nl/event/city-of-the-sun/",
-      "image": "https://www.paard.nl/wp-content/uploads/2026/06/PRDps_Mailheader-CITY-OF-THE-SUN-.jpg?t=1791471544&t=1791471544",
+      "image": "https://www.paard.nl/wp-content/uploads/2026/06/PRDps_Mailheader-CITY-OF-THE-SUN-.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -1695,7 +1695,7 @@
     {
       "eventId": "podiuminfo-495857",
       "venue": "paard",
-      "eventUrl": "https://www.paard.nl/event/another-taste/",
+      "eventUrl": "https://www.paard.nl/event/another-taste-2/",
       "image": "https://www.paard.nl/wp-content/uploads/2026/09/Another-Taste-press-photo-1-horizontal-_credit-Ruth-Neije-Bijvank-600x600.jpg",
       "confidence": 0.9,
       "published": true,
@@ -4098,6 +4098,15 @@
       "displayMode": "direct-link"
     },
     {
+      "eventId": "venue-paradiso-2027-03-16-orishas",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/orishas/2964458",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/orishas-klein-press.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
       "eventId": "venue-patronaat-2027-03-17-clouseau-phil",
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/clouseau-17-03-27/",
@@ -4588,6 +4597,15 @@
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/dubioza-kolektiv-5/",
       "image": "https://www.doornroosje.nl/app/uploads/2026/06/Dubioza-Kolektiv-web-1080x630.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paard-2027-03-27-edwin-evers-band",
+      "venue": "paard",
+      "eventUrl": "https://www.paard.nl/event/edwin-evers-band-3/",
+      "image": "https://www.paard.nl/wp-content/uploads/2026/10/PRDps_Websiteheader-kopie-1.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -5358,6 +5376,15 @@
       "displayMode": "direct-link"
     },
     {
+      "eventId": "venue-effenaar-2027-04-18-bar-hollandia",
+      "venue": "effenaar",
+      "eventUrl": "https://www.effenaar.nl/agenda/bar-hollandia-18apr",
+      "image": "https://d12y285rxlbnxt.cloudfront.net/styles/1400w/s3/2026-08/Bar%20Hollandia%20Editie%201%20-%20Square%20website%20Beeldmerk%20only.png?itok=fvPv2VpA",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
       "eventId": "venue-effenaar-2027-04-18-high-fade",
       "venue": "effenaar",
       "eventUrl": "https://www.effenaar.nl/agenda/high-fade",
@@ -5659,6 +5686,24 @@
       "venue": "013",
       "eventUrl": "https://www.013.nl/programma/152188/de-jukebox",
       "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Club-Goud-JukeBox-XL-2025-Henny-van-Roomen-Fotografie-042web-2.jpg?mtime=1786455279",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-04-28-helena-casella",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/helena-casella/2961104",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/helena-banner.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-013-2027-04-29-fun-lovin-criminals",
+      "venue": "013",
+      "eventUrl": "https://www.013.nl/programma/164830/fun-lovin-criminals",
+      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/fun-loving-crimnal-formaat-Website-Foto-5.jpg?mtime=1796978446",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -5974,6 +6019,51 @@
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/valerie-june-2/",
       "image": "https://www.doornroosje.nl/app/uploads/2026/12/WEB-foto-3-1088x630.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-effenaar-2027-05-14-bob-marley-tribute-door-rootsriders",
+      "venue": "effenaar",
+      "eventUrl": "https://www.effenaar.nl/agenda/bob-marley-tribute-door-rootsriders-ft-mo-ali-exodus",
+      "image": "https://d12y285rxlbnxt.cloudfront.net/2026-05/_%E2%80%93%201920x1080%20Websiteroots27.png",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-05-14-london-calling",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/london-calling/2951714",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/LCZaterdag-SabrineBaakman-webf.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-013-2027-05-14-stratovarius-fabio-lione-s-dawn-of-victory",
+      "venue": "013",
+      "eventUrl": "https://www.013.nl/programma/163906/stratovarius-fabio-liones-dawn-of-victory",
+      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/905793069_1678256660331642_3116317501824685198_n.jpeg?mtime=1795532377",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-effenaar-2027-05-15-bettie-serveert",
+      "venue": "effenaar",
+      "eventUrl": "https://www.effenaar.nl/agenda/bettie-serveert",
+      "image": "https://d12y285rxlbnxt.cloudfront.net/styles/1400w/s3/2026-03/%20%E2%80%93%20Square%20afbeelding%20only%20bettie%20serv.png?itok=Bxe8lZZI",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-05-15-london-calling",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/london-calling/2951722",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/191025-The-Murder-Capital-Paradiso-Bibian-Bingen-lores.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"

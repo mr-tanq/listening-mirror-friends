@@ -1,22 +1,22 @@
 {
-  "catalogUpdatedAt": "2026-12-16T01:26:18.190Z",
+  "catalogUpdatedAt": "2026-12-16T16:10:59.343Z",
   "auditedFor": "2026-12-16",
-  "totalPublished": 1849,
-  "greekPublished": 404,
+  "totalPublished": 1850,
+  "greekPublished": 410,
   "imageCoverage": {
-    "withImage": 1079,
-    "withoutImage": 770
+    "withImage": 1081,
+    "withoutImage": 769
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 404,
-      "withImage": 356,
+      "events": 410,
+      "withImage": 362,
       "withoutImage": 48
     },
     "NL": {
-      "events": 1332,
-      "withImage": 712,
-      "withoutImage": 620
+      "events": 1327,
+      "withImage": 708,
+      "withoutImage": 619
     },
     "BE": {
       "events": 113,
@@ -26,10 +26,10 @@
   },
   "sources": {
     "anclub-index": {
-      "events": 32,
-      "withImage": 30,
+      "events": 33,
+      "withImage": 31,
       "withoutImage": 2,
-      "greekEvents": 32
+      "greekEvents": 33
     },
     "festivalinfo": {
       "events": 17,
@@ -50,27 +50,27 @@
       "greekEvents": 4
     },
     "gagarin-calendar": {
-      "events": 23,
-      "withImage": 23,
+      "events": 22,
+      "withImage": 22,
       "withoutImage": 0,
-      "greekEvents": 23
+      "greekEvents": 22
     },
     "more": {
-      "events": 282,
-      "withImage": 282,
+      "events": 287,
+      "withImage": 287,
       "withoutImage": 0,
-      "greekEvents": 282
+      "greekEvents": 287
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
       "events": 1117,
-      "withImage": 419,
-      "withoutImage": 698,
+      "withImage": 420,
+      "withoutImage": 697,
       "greekEvents": 0
     },
     "rocking": {
@@ -80,16 +80,16 @@
       "greekEvents": 52
     },
     "venue-official": {
-      "events": 308,
-      "withImage": 299,
+      "events": 303,
+      "withImage": 294,
       "withoutImage": 9,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 23,
-      "withImage": 23,
+      "published": 22,
+      "withImage": 22,
       "warning": null
     },
     "floyd-calendar": {
@@ -103,16 +103,16 @@
       "warning": null
     },
     "anclub-index": {
-      "published": 32,
-      "withImage": 30,
+      "published": 33,
+      "withImage": 31,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 35,
-      "withImage": 32,
+      "events": 36,
+      "withImage": 33,
       "sources": [
         "anclub-index",
         "rocking",
@@ -125,7 +125,16 @@
       "withImage": 24,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
+      ]
+    },
+    {
+      "name": "ΙΛΙΟΝ Plus",
+      "events": 17,
+      "withImage": 17,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -134,14 +143,6 @@
       "withImage": 0,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "ΙΛΙΟΝ Plus",
-      "events": 15,
-      "withImage": 15,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -202,21 +203,21 @@
       ]
     },
     {
+      "name": "Fuzz Club",
+      "events": 9,
+      "withImage": 8,
+      "sources": [
+        "fuzzclub-calendar",
+        "more",
+        "rocking"
+      ]
+    },
+    {
       "name": "AUX CLUB",
       "events": 9,
       "withImage": 9,
       "sources": [
         "more"
-      ]
-    },
-    {
-      "name": "Fuzz Club",
-      "events": 8,
-      "withImage": 7,
-      "sources": [
-        "fuzzclub-calendar",
-        "more",
-        "rocking"
       ]
     },
     {
@@ -241,6 +242,14 @@
       "withImage": 0,
       "sources": [
         "rocking"
+      ]
+    },
+    {
+      "name": "Circus Entertainment Hub",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -294,14 +303,6 @@
     },
     {
       "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Circus Entertainment Hub",
       "events": 6,
       "withImage": 6,
       "sources": [
