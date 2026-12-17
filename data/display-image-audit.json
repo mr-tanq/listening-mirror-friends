@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T16:14:53.345Z",
-  "catalogUpdatedAt": "2026-12-16T16:10:59.343Z",
-  "auditedFor": "2026-12-16",
+  "generatedAt": "2026-12-17T11:54:03.918Z",
+  "catalogUpdatedAt": "2026-12-17T11:49:58.804Z",
+  "auditedFor": "2026-12-17",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1856,
-    "eventPoster": 1087,
-    "artistPhoto": 402,
-    "noImage": 367,
-    "posterWithPhotoBackup": 456
+    "total": 1877,
+    "eventPoster": 1092,
+    "artistPhoto": 405,
+    "noImage": 380,
+    "posterWithPhotoBackup": 458
   },
   "byCountry": {
     "GR": {
-      "total": 410,
-      "eventPoster": 362,
+      "total": 415,
+      "eventPoster": 367,
       "artistPhoto": 16,
       "noImage": 32,
-      "posterWithPhotoBackup": 73
+      "posterWithPhotoBackup": 75
     },
     "NL": {
-      "total": 1333,
+      "total": 1349,
       "eventPoster": 714,
-      "artistPhoto": 330,
-      "noImage": 289,
+      "artistPhoto": 334,
+      "noImage": 301,
       "posterWithPhotoBackup": 376
     },
     "BE": {
       "total": 113,
       "eventPoster": 11,
-      "artistPhoto": 56,
-      "noImage": 46,
+      "artistPhoto": 55,
+      "noImage": 47,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "ambiguous-artist": 95,
-    "artist-not-found": 150,
-    "album-cover-rejected": 105,
-    "artist-has-no-photo": 11,
+    "ambiguous-artist": 97,
+    "artist-not-found": 156,
+    "album-cover-rejected": 108,
+    "artist-has-no-photo": 13,
     "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1106,
+      "deezer": 1115,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -57,40 +57,8 @@
       }
     }
   },
-  "missingNext14Days": 51,
+  "missingNext14Days": 48,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-493011",
-      "artist": "Fanny",
-      "date": "2026-12-16",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-499437",
-      "artist": "Mosa Jazz – Christmas Edition",
-      "date": "2026-12-16",
-      "country": "NL",
-      "venue": "Muziekgieterij",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-505517",
-      "artist": "Rabo Open Stage: The Intimate Sessions",
-      "date": "2026-12-16",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-501932",
-      "artist": "Zuidas",
-      "date": "2026-12-16",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-500080",
       "artist": "Def",
@@ -137,6 +105,14 @@
       "date": "2026-12-17",
       "country": "GR",
       "venue": "Bad Tooth",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-488848",
+      "artist": "Bar Hollandia: Mart Hoogkamer, Django Wagner e.a.",
+      "date": "2026-12-18",
+      "country": "NL",
+      "venue": "Effenaar",
       "reason": "artist-not-found"
     },
     {
@@ -377,6 +353,30 @@
       "date": "2026-12-26",
       "country": "GR",
       "venue": "AN Club",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-449753",
+      "artist": "Classic Hits",
+      "date": "2026-12-27",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-503236",
+      "artist": "De Kakkerlakke Kerstmatinee 2.0",
+      "date": "2026-12-27",
+      "country": "NL",
+      "venue": "Muziekgieterij",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-503252",
+      "artist": "Robin’s B-day Mosh",
+      "date": "2026-12-27",
+      "country": "NL",
+      "venue": "Baroeg",
       "reason": "artist-not-found"
     }
   ],

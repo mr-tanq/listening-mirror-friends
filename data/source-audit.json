@@ -1,22 +1,22 @@
 {
-  "catalogUpdatedAt": "2026-12-16T16:10:59.343Z",
-  "auditedFor": "2026-12-16",
-  "totalPublished": 1850,
-  "greekPublished": 410,
+  "catalogUpdatedAt": "2026-12-17T11:49:58.804Z",
+  "auditedFor": "2026-12-17",
+  "totalPublished": 1880,
+  "greekPublished": 415,
   "imageCoverage": {
-    "withImage": 1081,
-    "withoutImage": 769
+    "withImage": 1095,
+    "withoutImage": 785
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 410,
-      "withImage": 362,
+      "events": 415,
+      "withImage": 367,
       "withoutImage": 48
     },
     "NL": {
-      "events": 1327,
-      "withImage": 708,
-      "withoutImage": 619
+      "events": 1352,
+      "withImage": 717,
+      "withoutImage": 635
     },
     "BE": {
       "events": 113,
@@ -26,10 +26,10 @@
   },
   "sources": {
     "anclub-index": {
-      "events": 33,
-      "withImage": 31,
+      "events": 34,
+      "withImage": 32,
       "withoutImage": 2,
-      "greekEvents": 33
+      "greekEvents": 34
     },
     "festivalinfo": {
       "events": 17,
@@ -50,27 +50,27 @@
       "greekEvents": 4
     },
     "gagarin-calendar": {
-      "events": 22,
-      "withImage": 22,
+      "events": 23,
+      "withImage": 23,
       "withoutImage": 0,
-      "greekEvents": 22
+      "greekEvents": 23
     },
     "more": {
-      "events": 287,
-      "withImage": 287,
+      "events": 291,
+      "withImage": 291,
       "withoutImage": 0,
-      "greekEvents": 287
+      "greekEvents": 291
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1117,
-      "withImage": 420,
-      "withoutImage": 697,
+      "events": 1136,
+      "withImage": 423,
+      "withoutImage": 713,
       "greekEvents": 0
     },
     "rocking": {
@@ -80,16 +80,16 @@
       "greekEvents": 52
     },
     "venue-official": {
-      "events": 303,
-      "withImage": 294,
+      "events": 309,
+      "withImage": 300,
       "withoutImage": 9,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 22,
-      "withImage": 22,
+      "published": 23,
+      "withImage": 23,
       "warning": null
     },
     "floyd-calendar": {
@@ -103,16 +103,16 @@
       "warning": null
     },
     "anclub-index": {
-      "published": 33,
-      "withImage": 31,
+      "published": 34,
+      "withImage": 32,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 36,
-      "withImage": 33,
+      "events": 38,
+      "withImage": 35,
       "sources": [
         "anclub-index",
         "rocking",
@@ -125,14 +125,13 @@
       "withImage": 24,
       "sources": [
         "gagarin-calendar",
-        "rocking",
-        "official"
+        "rocking"
       ]
     },
     {
       "name": "ΙΛΙΟΝ Plus",
-      "events": 17,
-      "withImage": 17,
+      "events": 18,
+      "withImage": 18,
       "sources": [
         "more"
       ]
@@ -165,14 +164,6 @@
       "name": "gazarte",
       "events": 13,
       "withImage": 13,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
-      "events": 10,
-      "withImage": 10,
       "sources": [
         "more"
       ]
@@ -213,7 +204,7 @@
       ]
     },
     {
-      "name": "AUX CLUB",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
       "events": 9,
       "withImage": 9,
       "sources": [
@@ -221,9 +212,9 @@
       ]
     },
     {
-      "name": "Half Note Jazz Club",
-      "events": 7,
-      "withImage": 7,
+      "name": "AUX CLUB",
+      "events": 9,
+      "withImage": 9,
       "sources": [
         "more"
       ]
@@ -242,6 +233,14 @@
       "withImage": 0,
       "sources": [
         "rocking"
+      ]
+    },
+    {
+      "name": "gazarte roof stage",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -265,6 +264,14 @@
       "name": "CHRISTMAS THEATER",
       "events": 7,
       "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Half Note Jazz Club",
+      "events": 6,
+      "withImage": 6,
       "sources": [
         "more"
       ]
@@ -294,14 +301,6 @@
       ]
     },
     {
-      "name": "gazarte roof stage",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
       "events": 6,
       "withImage": 6,
@@ -323,22 +322,6 @@
       "withImage": 2,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "Αλσος λαιβ",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -390,6 +373,30 @@
       ]
     },
     {
+      "name": "METRON STAGE",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Αλσος λαιβ",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Χωρος Τεχνης Ιδιομελο",
       "events": 3,
       "withImage": 3,
@@ -423,14 +430,6 @@
     },
     {
       "name": "Athens Conservatoire (in Greek)",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Route 06",
       "events": 3,
       "withImage": 3,
       "sources": [

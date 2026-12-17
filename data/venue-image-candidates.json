@@ -1,52 +1,7 @@
 {
-  "generatedAt": "2026-12-16T16:14:20.346Z",
+  "generatedAt": "2026-12-17T11:53:32.658Z",
   "note": "Official artwork matched to catalogue concerts. Images can be direct-linked from validated official public event pages without rehosting when imageUse is direct-link. Explicitly permitted assets remain separately supported; pending and denied do not publish.",
   "candidates": [
-    {
-      "eventId": "podiuminfo-452746",
-      "venue": "013",
-      "eventUrl": "https://www.013.nl/programma/126408/accept",
-      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/013-web-5.jpg?mtime=1771490817",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-449574",
-      "venue": "013",
-      "eventUrl": "https://www.013.nl/programma/124497/clean-petes-kerstshow",
-      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Clean-Pete-web-nieuw-1-3.jpg?mtime=1766414241",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-462554",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/ida/2886959",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/vlammen-content-shoot-by-lisa-hussaarts-19-1.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-478989",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/jungle-by-night/2905454",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/JungleByNight_web.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-503769",
-      "venue": "effenaar",
-      "eventUrl": "https://www.effenaar.nl/agenda/merol-16dec",
-      "image": "https://d12y285rxlbnxt.cloudfront.net/styles/1400w/s3/2026-01/26-11-20%20MEROL%20%E2%80%93%20Square%20afbeelding%20only.jpg?itok=C-hfIFwn",
-      "confidence": 0.9,
-      "published": false,
-      "displayMode": "direct-link"
-    },
     {
       "eventId": "podiuminfo-482144",
       "venue": "paard",
@@ -133,15 +88,6 @@
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/80s-verantwoord-kersteditie-18-12-26/",
       "image": "https://patronaat.nl/app/uploads/2026/10/80s-patronaat-square.png",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-488848",
-      "venue": "effenaar",
-      "eventUrl": "https://www.effenaar.nl/agenda/bar-hollandia",
-      "image": "https://d12y285rxlbnxt.cloudfront.net/2026-07/Bar%20Hollandia%20Editie%201%20-%20Wide%20%281%29.png",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -1249,7 +1195,7 @@
       "eventId": "venue-doornroosje-2027-01-20-de-jukebox-19",
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/de-jukebox-19/",
-      "image": "https://www.doornroosje.nl/app/uploads/2025/12/De-Jukebox-omslag-2-scaled.png",
+      "image": "https://www.doornroosje.nl/app/uploads/2025/12/De-Jukebox-omslag-2-1200x630.png",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -2219,6 +2165,15 @@
       "displayMode": "direct-link"
     },
     {
+      "eventId": "venue-doornroosje-2027-02-05-via-electronica-winter-editie",
+      "venue": "doornroosje",
+      "eventUrl": "https://www.doornroosje.nl/event/via-electronica-winter-editie/",
+      "image": "https://www.doornroosje.nl/app/uploads/2026/12/Via_Ticketbanner_Doornroosje_26_27.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
       "eventId": "venue-doornroosje-2027-02-06-emo-night-mainland",
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/emo-night-mainland-7/",
@@ -2313,6 +2268,15 @@
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/oscar-lindsey/2944460",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/CMOD012164-R1-056-26A_2-credit-Christian-Modica-1.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-02-09-kreidler",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/100-year-metropolis-w-live-film-score-by-kreidler/2964656",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/banner-website-@-metropoliskreidler-Large.jpeg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -2865,6 +2829,15 @@
       "displayMode": "direct-link"
     },
     {
+      "eventId": "venue-paradiso-2027-02-20-steve",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/steve/2964368",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/steve-digital-jw-web-res-1-1.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
       "eventId": "podiuminfo-461827",
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/the-reytons/",
@@ -3078,6 +3051,15 @@
       "image": "https://d12y285rxlbnxt.cloudfront.net/2026-09/%20%E2%80%93%201920x1080%20WebsiteBazart.png",
       "confidence": 0.9,
       "published": false,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-02-25-master-wen",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/master-wen/2963002",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Master-Wen-1797361767.jpg",
+      "confidence": 0.9,
+      "published": true,
       "displayMode": "direct-link"
     },
     {
@@ -3456,6 +3438,15 @@
       "image": "https://patronaat.nl/app/uploads/2026/09/BG0A3222-2-scaled.jpg",
       "confidence": 1,
       "published": false,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-03-04-klangphonics",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/klangphonics/2963720",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/1_1_Klang_Press-1797420496.jpg",
+      "confidence": 0.9,
+      "published": true,
       "displayMode": "direct-link"
     },
     {
@@ -4098,12 +4089,12 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-03-16-orishas",
+      "eventId": "podiuminfo-507753",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/orishas/2964458",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/orishas-klein-press.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
@@ -4584,39 +4575,39 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-doornroosje-2027-03-27-absynthe-minded",
+      "eventId": "podiuminfo-499341",
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/absynthe-minded-2/",
       "image": "https://www.doornroosje.nl/app/uploads/2026/10/WEB-foto-7-1088x630.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-doornroosje-2027-03-27-dubioza-kolektiv",
+      "eventId": "podiuminfo-481907",
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/dubioza-kolektiv-5/",
       "image": "https://www.doornroosje.nl/app/uploads/2026/06/Dubioza-Kolektiv-web-1080x630.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paard-2027-03-27-edwin-evers-band",
+      "eventId": "podiuminfo-500063",
       "venue": "paard",
       "eventUrl": "https://www.paard.nl/event/edwin-evers-band-3/",
       "image": "https://www.paard.nl/wp-content/uploads/2026/10/PRDps_Websiteheader-kopie-1.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-03-27-kalandra",
+      "eventId": "podiuminfo-491953",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/kalandra/2924600",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Kalandra-1787906269.jpg",
       "confidence": 1,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
@@ -4629,21 +4620,21 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-03-27-the-meffs",
+      "eventId": "podiuminfo-500616",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/the-meffs/2946675",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/1-1792856485.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-patronaat-2027-03-27-tributeconcert-riplive-remembering-2026",
+      "eventId": "podiuminfo-457903",
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/tributeconcert-riplive-remembering-2026-27-03-27/",
       "image": "https://patronaat.nl/app/uploads/2024/03/Publiciteitsfoto-RipLive-2024-fotografie-Franklin-van-der-Erf-klein.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
@@ -5362,6 +5353,15 @@
       "venue": "013",
       "eventUrl": "https://www.013.nl/programma/136084/roadburn-2027",
       "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Malleus4RB_1920x1080_NO-TXT.jpg?mtime=1793279571",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-effenaar-2027-04-17-sunken-lands",
+      "venue": "effenaar",
+      "eventUrl": "https://www.effenaar.nl/agenda/sunken-lands",
+      "image": "https://d12y285rxlbnxt.cloudfront.net/styles/1400w/s3/2026-12/%20%E2%80%93%20Square%20afbeelding%20onlySunkenlands.png?itok=fZEtIBfe",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"

@@ -1,401 +1,21 @@
 {
-  "updatedAt": "2026-12-16T16:10:59.343Z",
+  "updatedAt": "2026-12-17T11:49:58.804Z",
   "source": "podiuminfo+festivalinfo",
   "events": [
     {
-      "id": "more-cfb6cfeab12eb061",
-      "artist": "\" Έρωτας είναι... \"",
+      "id": "more-b5aa1911fe166ed7",
+      "artist": "0-100 seirene",
       "artists": [
-        "\" Έρωτας είναι... \""
+        "0-100 seirene"
       ],
-      "date": "2026-12-16",
-      "venue": "Κινηματοθεατρο Αστορια",
-      "city": "Hrakleio",
+      "date": "2026-12-17",
+      "venue": "ΙΛΙΟΝ Plus",
+      "city": "Athens",
       "country": "GR",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.more.com/gr-en/tickets/music/erotas-einai/",
-      "image": "https://www.more.com/getattachment/BC6AB818-892B-413A-B4C6-646AF7FDFAC6/evg_erotaseinai_1259_6023.png",
-      "source": "more",
-      "verification": "source-catalog"
-    },
-    {
-      "id": "podiuminfo-452746",
-      "artist": "Accept",
-      "artists": [
-        "Accept"
-      ],
-      "date": "2026-12-16",
-      "venue": "013",
-      "city": "Tilburg",
-      "country": "NL",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/452746/Accept/013/",
-      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/013-web-5.jpg?mtime=1771490817",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only",
-      "officialUrl": "https://www.013.nl/programma/126408/accept",
-      "officialMatch": {
-        "venue": "013",
-        "confidence": 0.9,
-        "via": "json-ld"
-      },
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: 013",
-        "url": "https://www.013.nl/programma/126408/accept"
-      }
-    },
-    {
-      "id": "podiuminfo-451715",
-      "artist": "Árstíðir",
-      "artists": [
-        "Árstíðir"
-      ],
-      "date": "2026-12-16",
-      "venue": "TivoliVredenburg",
-      "city": "Utrecht",
-      "country": "NL",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/451715/Arstidir/TivoliVredenburg/",
-      "image": "",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only"
-    },
-    {
-      "id": "podiuminfo-449574",
-      "artist": "Clean Pete's Kerstshow",
-      "artists": [
-        "Clean Pete's Kerstshow"
-      ],
-      "date": "2026-12-16",
-      "venue": "013",
-      "city": "Tilburg",
-      "country": "NL",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/449574/Clean-Petes-Kerstshow/013/",
-      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/Clean-Pete-web-nieuw-1-3.jpg?mtime=1766414241",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only",
-      "officialUrl": "https://www.013.nl/programma/124497/clean-petes-kerstshow",
-      "officialMatch": {
-        "venue": "013",
-        "confidence": 0.9,
-        "via": "json-ld"
-      },
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: 013",
-        "url": "https://www.013.nl/programma/124497/clean-petes-kerstshow"
-      }
-    },
-    {
-      "id": "podiuminfo-493011",
-      "artist": "Fanny",
-      "artists": [
-        "Fanny",
-        "Kid Sophie"
-      ],
-      "date": "2026-12-16",
-      "venue": "Botanique",
-      "city": "Brussels",
-      "country": "BE",
-      "genre": "Pop",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/493011/Fanny-Kid-Sophie/Botanique/",
-      "image": "",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only"
-    },
-    {
-      "id": "podiuminfo-469151",
-      "artist": "Hippotraktor",
-      "artists": [
-        "Hippotraktor"
-      ],
-      "date": "2026-12-16",
-      "venue": "Botanique",
-      "city": "Brussels",
-      "country": "BE",
-      "genre": "Metal",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/469151/Hippotraktor/Botanique/",
-      "image": "",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only"
-    },
-    {
-      "id": "podiuminfo-462554",
-      "artist": "IDA",
-      "artists": [
-        "IDA"
-      ],
-      "date": "2026-12-16",
-      "venue": "Paradiso",
-      "city": "Amsterdam",
-      "country": "NL",
-      "genre": "Indie / Pop",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/462554/IDA/Paradiso/",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/vlammen-content-shoot-by-lisa-hussaarts-19-1.jpg",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only",
-      "officialUrl": "https://www.paradiso.nl/programma/ida/2886959",
-      "officialMatch": {
-        "venue": "paradiso",
-        "confidence": 0.9,
-        "via": "json-ld"
-      },
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: Paradiso",
-        "url": "https://www.paradiso.nl/programma/ida/2886959"
-      }
-    },
-    {
-      "id": "podiuminfo-459801",
-      "artist": "Jaimi Faulkner",
-      "artists": [
-        "Jaimi Faulkner"
-      ],
-      "date": "2026-12-16",
-      "venue": "TivoliVredenburg",
-      "city": "Utrecht",
-      "country": "NL",
-      "genre": "Pop",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/459801/Jaimi-Faulkner/TivoliVredenburg/",
-      "image": "https://patronaat.nl/app/uploads/2026/04/0117JaimiFaulkner_Olivier016__byWardMevis-1-scaled-e1775571696676.jpg",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only"
-    },
-    {
-      "id": "podiuminfo-492426",
-      "artist": "Jan Van Duikeren & Marcel Veenendaal",
-      "artists": [
-        "Jan Van Duikeren & Marcel Veenendaal"
-      ],
-      "date": "2026-12-16",
-      "venue": "TivoliVredenburg",
-      "city": "Utrecht",
-      "country": "NL",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/492426/Jan-Van-Duikeren-Marcel-Veenendaal/TivoliVredenburg/",
-      "image": "",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only"
-    },
-    {
-      "id": "podiuminfo-478989",
-      "artist": "Jungle by Night",
-      "artists": [
-        "Jungle by Night"
-      ],
-      "date": "2026-12-16",
-      "venue": "Paradiso",
-      "city": "Amsterdam",
-      "country": "NL",
-      "genre": "Electronic",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/478989/Jungle-by-Night/Paradiso/",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/JungleByNight_web.jpg",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only",
-      "officialUrl": "https://www.paradiso.nl/programma/jungle-by-night/2905454",
-      "officialMatch": {
-        "venue": "paradiso",
-        "confidence": 0.9,
-        "via": "json-ld"
-      },
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: Paradiso",
-        "url": "https://www.paradiso.nl/programma/jungle-by-night/2905454"
-      }
-    },
-    {
-      "id": "podiuminfo-503769",
-      "artist": "MEROL",
-      "artists": [
-        "MEROL"
-      ],
-      "date": "2026-12-16",
-      "venue": "Effenaar",
-      "city": "Eindhoven",
-      "country": "NL",
-      "genre": "Pop",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/503769/MEROL/Effenaar/",
-      "image": "https://d12y285rxlbnxt.cloudfront.net/styles/1400w/s3/2026-01/26-11-20%20MEROL%20%E2%80%93%20Square%20afbeelding%20only.jpg?itok=C-hfIFwn",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only",
-      "officialUrl": "https://www.effenaar.nl/agenda/merol-16dec",
-      "officialMatch": {
-        "venue": "effenaar",
-        "confidence": 0.9,
-        "via": "json-ld"
-      }
-    },
-    {
-      "id": "podiuminfo-499437",
-      "artist": "Mosa Jazz – Christmas Edition",
-      "artists": [
-        "Mosa Jazz – Christmas Edition"
-      ],
-      "date": "2026-12-16",
-      "venue": "Muziekgieterij",
-      "city": "Maastricht",
-      "country": "NL",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/499437/Mosa-Jazz-Christmas-Edition/Muziekgieterij/",
-      "image": "",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only"
-    },
-    {
-      "id": "podiuminfo-458541",
-      "artist": "Opus Kink",
-      "artists": [
-        "Opus Kink"
-      ],
-      "date": "2026-12-16",
-      "venue": "Botanique",
-      "city": "Brussels",
-      "country": "BE",
-      "genre": "Alternative",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/458541/Opus-Kink/Botanique/",
-      "image": "",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only"
-    },
-    {
-      "id": "podiuminfo-505517",
-      "artist": "Rabo Open Stage: The Intimate Sessions",
-      "artists": [
-        "Rabo Open Stage: The Intimate Sessions"
-      ],
-      "date": "2026-12-16",
-      "venue": "TivoliVredenburg",
-      "city": "Utrecht",
-      "country": "NL",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/505517/Rabo-Open-Stage-The-Intimate-Sessions/TivoliVredenburg/",
-      "image": "",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only"
-    },
-    {
-      "id": "podiuminfo-474727",
-      "artist": "SBMG",
-      "artists": [
-        "SBMG"
-      ],
-      "date": "2026-12-16",
-      "venue": "Ziggo Dome",
-      "city": "Amsterdam",
-      "country": "NL",
       "genre": "Hip-Hop",
       "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/474727/SBMG/Ziggo-Dome/",
-      "image": "",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only"
-    },
-    {
-      "id": "podiuminfo-501932",
-      "artist": "Zuidas",
-      "artists": [
-        "Zuidas",
-        "WAAKS!",
-        "Muggy"
-      ],
-      "date": "2026-12-16",
-      "venue": "Willemeen",
-      "city": "Arnhem",
-      "country": "NL",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.podiuminfo.nl/concert/501932/Zuidas-WAAKS!-Muggy/Willemeen/",
-      "image": "",
-      "source": "podiuminfo-agenda",
-      "verification": "agenda-only"
-    },
-    {
-      "id": "more-48d7dd2beb9a462b",
-      "artist": "ΔΗΜΗΤΡΗΣ ΣΑΜΟΛΗΣ",
-      "artists": [
-        "ΔΗΜΗΤΡΗΣ ΣΑΜΟΛΗΣ"
-      ],
-      "date": "2026-12-16",
-      "venue": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
-      "city": "N. Kosmos",
-      "country": "GR",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.more.com/gr-en/tickets/music/dimitris-samolis-live-3/",
-      "image": "https://www.more.com/getattachment/C12D6976-D39F-4253-8A65-A6CCFD399D28/evg_demetressamoleslive_1238_6019.png",
-      "source": "more",
-      "verification": "source-catalog"
-    },
-    {
-      "id": "more-f72b0b5ab624671d",
-      "artist": "Η «Μουργέλα» ζωντανά στο Άλσος λάιβ",
-      "artists": [
-        "Η «Μουργέλα» ζωντανά στο Άλσος λάιβ"
-      ],
-      "date": "2026-12-16",
-      "venue": "Αλσος λαιβ",
-      "city": "Athena",
-      "country": "GR",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.more.com/gr-en/tickets/music/i-mourgela-zontana-sto-alsos-laib/",
-      "image": "https://www.more.com/getattachment/D2621B03-3187-42E4-8B41-6BEEB2CC387A/evg_emourgelazontanastoalsosl_1418_1652.png",
-      "source": "more",
-      "verification": "source-catalog"
-    },
-    {
-      "id": "more-57efe172227dbbcf",
-      "artist": "ΜΙΡΕΛΑ ΠΑΧΟΥ & ΑΔΑΜ ΤΣΑΡΟΥΧΗΣ",
-      "artists": [
-        "ΜΙΡΕΛΑ ΠΑΧΟΥ & ΑΔΑΜ ΤΣΑΡΟΥΧΗΣ"
-      ],
-      "date": "2026-12-16",
-      "venue": "Half Note Jazz Club",
-      "city": "Mets",
-      "country": "GR",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.more.com/gr-en/tickets/music/mirela-paxou-adam-tsarouxis-kai-auta-ta-xristougenna-mazi-sou/",
-      "image": "https://www.more.com/getattachment/764ABFA6-9499-459B-A984-B2CA45E64D1F/evg_mirelapakhouadamtsaroukhes_1512_899.png",
-      "source": "more",
-      "verification": "source-catalog"
-    },
-    {
-      "id": "more-c88a6d4adb7d74f1",
-      "artist": "Ο ΧΡΗΣΤΟΣ ΘΗΒΑΙΟΣ ΣΤΟ ΣΤΑΥΡΟ ΤΟΥ ΝΟΤΟΥ PLUS",
-      "artists": [
-        "Ο ΧΡΗΣΤΟΣ ΘΗΒΑΙΟΣ ΣΤΟ ΣΤΑΥΡΟ ΤΟΥ ΝΟΤΟΥ PLUS"
-      ],
-      "date": "2026-12-16",
-      "venue": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
-      "city": "N. Kosmos",
-      "country": "GR",
-      "genre": "",
-      "subgenre": "",
-      "url": "https://www.more.com/gr-en/tickets/music/o-xristos-thibaios-sto-stauro-tou-notou-plus/",
-      "image": "https://www.more.com/getattachment/48B83493-B3DC-4B26-A2F7-563C3ECA68A2/evg_okhrestosthebaiosstostaur_1332_3768.png",
+      "url": "https://www.more.com/gr-en/tickets/music/0-100-seirene-live-band-ilion-plus/",
+      "image": "https://www.more.com/getattachment/DCEF9AB6-2517-4062-88BF-FF34FCECF523/evg_0-100seirenelivebandilion_1822_5304.png",
       "source": "more",
       "verification": "source-catalog"
     },
@@ -1207,7 +827,7 @@
       "genre": "",
       "subgenre": "",
       "url": "https://www.podiuminfo.nl/concert/488848/Bar-Hollandia-Mart-Hoogkamer-Django-Wagner-e-a-/Effenaar/",
-      "image": "https://d12y285rxlbnxt.cloudfront.net/2026-07/Bar%20Hollandia%20Editie%201%20-%20Wide%20%281%29.png",
+      "image": "",
       "source": "podiuminfo-agenda",
       "verification": "agenda-only",
       "officialUrl": "https://www.effenaar.nl/agenda/bar-hollandia",
@@ -1216,12 +836,8 @@
         "confidence": 0.9,
         "via": "json-ld"
       },
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: Effenaar",
-        "url": "https://www.effenaar.nl/agenda/bar-hollandia"
-      }
+      "imageKind": "",
+      "imageSource": ""
     },
     {
       "id": "more-cd901d2482edb4da",
@@ -2318,7 +1934,7 @@
       "verification": "source-catalog"
     },
     {
-      "id": "floyd-2026-12-19-chelsea%20wolfe",
+      "id": "more-bda413d0df6a8c2b",
       "artist": "Chelsea Wolfe",
       "artists": [
         "Chelsea Wolfe"
@@ -3609,6 +3225,23 @@
       "verification": "agenda-only"
     },
     {
+      "id": "more-6ee5a66822275865",
+      "artist": "ΒΙΒΗΛΕΝΑ",
+      "artists": [
+        "ΒΙΒΗΛΕΝΑ"
+      ],
+      "date": "2026-12-20",
+      "venue": "Γυαλινο Μουσικο Θεατρο",
+      "city": "Nea Smirni",
+      "country": "GR",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.more.com/gr-en/tickets/music/bibilena-1/",
+      "image": "https://www.more.com/getattachment/FE2E16E6-5047-4BCE-B003-1397C9437236/evg_bibelena_1125_521.png",
+      "source": "more",
+      "verification": "source-catalog"
+    },
+    {
       "id": "more-cd16d2b19b019839",
       "artist": "ΓΥΜΝΑ ΚΑΛΩΔΙΑ",
       "artists": [
@@ -4177,7 +3810,7 @@
       "verification": "agenda-only"
     },
     {
-      "id": "anclub-2026-12-23-greek%20scene%20sings%20for%20ozzy%20fest%20vol%202",
+      "id": "more-4e6fa66eb79bcb54",
       "artist": "GREEK SCENE SINGS FOR OZZY FEST Vol 2",
       "artists": [
         "GREEK SCENE SINGS FOR OZZY FEST Vol 2"
@@ -4602,6 +4235,23 @@
       "verification": "source-catalog"
     },
     {
+      "id": "more-2c371e1fe3596207",
+      "artist": "EKEI XMAS Eve",
+      "artists": [
+        "EKEI XMAS Eve"
+      ],
+      "date": "2026-12-24",
+      "venue": "EKEI",
+      "city": "Athena",
+      "country": "GR",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.more.com/gr-en/tickets/music/christmas/ekei-xmas-eve-1/",
+      "image": "https://www.more.com/getattachment/192F402D-A12B-4EAE-9E3B-61C4CCF7091C/evg_ekeixmaseve_0158_1767.png",
+      "source": "more",
+      "verification": "source-catalog"
+    },
+    {
       "id": "podiuminfo-477386",
       "artist": "Gerson Main",
       "artists": [
@@ -4722,6 +4372,23 @@
       "verification": "source-catalog"
     },
     {
+      "id": "more-14a5ae85d2419b9e",
+      "artist": "ΡΕΒΕΓΙΟΝ ΧΡΙΣΤΟΥΓΕΝΝΩΝ ΣΤΟ GAZARTE",
+      "artists": [
+        "ΡΕΒΕΓΙΟΝ ΧΡΙΣΤΟΥΓΕΝΝΩΝ ΣΤΟ GAZARTE"
+      ],
+      "date": "2026-12-24",
+      "venue": "gazarte roof stage",
+      "city": "Gazi",
+      "country": "GR",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.more.com/gr-en/tickets/music/rebegion-xristougennon-sto-gazarte-roof-stage/",
+      "image": "https://www.more.com/getattachment/FE7E4474-3858-440C-9774-7511428133CF/evg_rebegionkhristougennonsto_1253_1881.png",
+      "source": "more",
+      "verification": "source-catalog"
+    },
+    {
       "id": "more-fa2376cb4a586761",
       "artist": "ΡΕΒΕΓΙΟΝ ΧΡΙΣΤΟΥΓΕΝΝΩΝ ΣΤΟ MELISSA MUSIC THEATER",
       "artists": [
@@ -4769,6 +4436,23 @@
       "subgenre": "",
       "url": "https://www.more.com/gr-en/tickets/music/xristougenniatiko-rebegion-xatzinasios-theofanous-kanarakis-medusa/",
       "image": "https://www.more.com/getattachment/88C6F24C-91B7-4B7C-8DA6-65B07414C9C3/evg_khristougenniatikorebegion_1757_5514.png",
+      "source": "more",
+      "verification": "source-catalog"
+    },
+    {
+      "id": "more-ea974a1a59c46e6e",
+      "artist": "EKEI XMAS",
+      "artists": [
+        "EKEI XMAS"
+      ],
+      "date": "2026-12-25",
+      "venue": "EKEI",
+      "city": "Athena",
+      "country": "GR",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.more.com/gr-en/tickets/music/christmas/ekei-xmas-1/",
+      "image": "https://www.more.com/getattachment/1F74C404-D4A0-4063-8D1D-7B1A3EC33FC1/evg_ekeixmas_0136_1767.png",
       "source": "more",
       "verification": "source-catalog"
     },
@@ -5100,6 +4784,23 @@
       "verification": "venue-index"
     },
     {
+      "id": "more-46c6dc9b59452333",
+      "artist": "Βασίλης Καζούλης - «…όσα αγαπώ ξανά»",
+      "artists": [
+        "Βασίλης Καζούλης - «…όσα αγαπώ ξανά»"
+      ],
+      "date": "2026-12-26",
+      "venue": "METRON STAGE",
+      "city": "Gazi",
+      "country": "GR",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.more.com/gr-en/tickets/music/basilis-kazoulis-osa-agapo-ksana/",
+      "image": "https://www.more.com/getattachment/73265B71-D887-4947-B303-E3D0010ABFB0/evg_basileskazoules-osaagapox_1800_5472.png",
+      "source": "more",
+      "verification": "source-catalog"
+    },
+    {
       "id": "more-eddbe0d86f126382",
       "artist": "ΜΙΑ ΦΟΡΑ ΚΙ ΕΝΑΝ ΚΑΙΡΟ… ΤΑ ΧΡΙΣΤΟΥΓΕΝΝΑ!",
       "artists": [
@@ -5217,6 +4918,30 @@
       "verification": "agenda-only"
     },
     {
+      "id": "venue-paradiso-2026-12-27-dollyfesto",
+      "artist": "Dollyfesto",
+      "artists": [
+        "Dollyfesto"
+      ],
+      "date": "2026-12-27",
+      "venue": "Paradiso",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.paradiso.nl/programma/dollyfesto/2960385",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/2026-12-09.jpg",
+      "imageKind": "event-poster",
+      "imageSource": "venue-official-direct-link",
+      "imageCredit": {
+        "text": "Image: Paradiso",
+        "url": "https://www.paradiso.nl/programma/dollyfesto/2960385"
+      },
+      "source": "venue-official",
+      "verification": "official-venue-page",
+      "officialUrl": "https://www.paradiso.nl/programma/dollyfesto/2960385"
+    },
+    {
       "id": "more-4113309eb89f9ce9",
       "artist": "EDEN presents HECTOR OAKS",
       "artists": [
@@ -5234,7 +4959,7 @@
       "verification": "source-catalog"
     },
     {
-      "id": "more-e2a0c911d8965d4c",
+      "id": "anclub-2026-12-27-eternal%20conspiracy%20of%20warheads%20release%20show%20chemical%20infection%20standards%20of%20brut",
       "artist": "Eternal (Conspiracy Of Warheads Release Show) / Chemical Infection / Standards Of Brutality",
       "artists": [
         "Eternal (Conspiracy Of Warheads Release Show) / Chemical Infection / Standards Of Brutality"
@@ -5544,7 +5269,7 @@
       "verification": "source-catalog"
     },
     {
-      "id": "fuzzclub-2026-12-27-%CF%83%CE%BA%CE%B9%CE%B1%CE%B4%CE%B1%CF%81%CE%B5%CF%83%CE%B5%CF%82",
+      "id": "more-2f2680cc2c818c33",
       "artist": "Σκιαδαρέσες",
       "artists": [
         "Σκιαδαρέσες"
@@ -10417,6 +10142,23 @@
       }
     },
     {
+      "id": "anclub-2027-01-17-oxymora%20riotdolls%20chromatyx",
+      "artist": "Oxymora / Riotdolls / Chromatyx",
+      "artists": [
+        "Oxymora / Riotdolls / Chromatyx"
+      ],
+      "date": "2027-01-17",
+      "venue": "AN Club",
+      "city": "Athens",
+      "country": "GR",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.anclub.gr/events/oxymora-riotdolls-chromatyx",
+      "image": "https://cdn.prod.website-files.com/62c6793bda9d6e114dad28a1/6b23acd1296d0e959c30a162_FINAL_POST%20(1).jpg",
+      "source": "anclub-index",
+      "verification": "venue-index"
+    },
+    {
       "id": "venue-paradiso-2027-01-17-paradiso-korendagen-2027",
       "artist": "Paradiso Korendagen 2027",
       "artists": [
@@ -10890,7 +10632,7 @@
       "genre": "",
       "subgenre": "",
       "url": "https://www.doornroosje.nl/event/de-jukebox-19/",
-      "image": "https://www.doornroosje.nl/app/uploads/2025/12/De-Jukebox-omslag-2-scaled.png",
+      "image": "https://www.doornroosje.nl/app/uploads/2025/12/De-Jukebox-omslag-2-1200x630.png",
       "source": "venue-official",
       "verification": "official-venue-page",
       "officialUrl": "https://www.doornroosje.nl/event/de-jukebox-19/",
@@ -11126,6 +10868,23 @@
       "genre": "Alternative",
       "subgenre": "",
       "url": "https://www.podiuminfo.nl/concert/478994/J-Bernardt/Vera/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-507714",
+      "artist": "Lotronic",
+      "artists": [
+        "Lotronic"
+      ],
+      "date": "2027-01-21",
+      "venue": "Muziekgieterij",
+      "city": "Maastricht",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507714/Lotronic/Muziekgieterij/",
       "image": "",
       "source": "podiuminfo-agenda",
       "verification": "agenda-only"
@@ -12954,6 +12713,23 @@
       "genre": "",
       "subgenre": "",
       "url": "https://www.podiuminfo.nl/concert/502488/Dinsdagochtend-Concert-Duo-Lebhaft/TivoliVredenburg/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-507552",
+      "artist": "Food for Funk - The Reunion",
+      "artists": [
+        "Food for Funk - The Reunion"
+      ],
+      "date": "2027-01-26",
+      "venue": "Paradiso",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507552/Food-for-Funk-The-Reunion/Paradiso/",
       "image": "",
       "source": "podiuminfo-agenda",
       "verification": "agenda-only"
@@ -16848,7 +16624,12 @@
       },
       "source": "venue-official",
       "verification": "official-venue-page",
-      "officialUrl": "https://www.doornroosje.nl/event/via-electronica-winter-editie/"
+      "officialUrl": "https://www.doornroosje.nl/event/via-electronica-winter-editie/",
+      "officialMatch": {
+        "venue": "doornroosje",
+        "confidence": 0.9,
+        "via": "json-ld"
+      }
     },
     {
       "id": "more-99a9798f7f9261fc",
@@ -17911,6 +17692,23 @@
       "verification": "venue-index"
     },
     {
+      "id": "podiuminfo-507559",
+      "artist": "ALTÉGO",
+      "artists": [
+        "ALTÉGO"
+      ],
+      "date": "2027-02-08",
+      "venue": "Melkweg",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507559/ALTEGO/Melkweg/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
       "id": "podiuminfo-499374",
       "artist": "Oscar Lindsey",
       "artists": [
@@ -18014,7 +17812,12 @@
       "source": "venue-official",
       "verification": "official-venue-page",
       "officialUrl": "https://www.paradiso.nl/programma/100-year-metropolis-w-live-film-score-by-kreidler/2964656",
-      "genreEvidence": "metadata"
+      "genreEvidence": "metadata",
+      "officialMatch": {
+        "venue": "paradiso",
+        "confidence": 0.9,
+        "via": "json-ld"
+      }
     },
     {
       "id": "podiuminfo-503815",
@@ -18825,6 +18628,23 @@
       "verification": "agenda-only"
     },
     {
+      "id": "podiuminfo-507733",
+      "artist": "Kreukelzone: JO & THE FOLK",
+      "artists": [
+        "Kreukelzone: JO & THE FOLK"
+      ],
+      "date": "2027-02-12",
+      "venue": "TivoliVredenburg",
+      "city": "Utrecht",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507733/Kreukelzone-JO-THE-FOLK/TivoliVredenburg/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
       "id": "podiuminfo-493520",
       "artist": "Lee Fields",
       "artists": [
@@ -19073,7 +18893,7 @@
       "verification": "agenda-only"
     },
     {
-      "id": "anclub-2027-02-12-%CE%B5%CE%B9%CF%83%CE%B2%CE%BF%CE%BB%CE%B5%CE%B1%CF%82%20friends%2040%20%CF%87%CF%81%CE%BF%CE%BD%CE%",
+      "id": "more-68bd5d3c50a0944e",
       "artist": "ΕΙΣΒΟΛΕΑΣ & FRIENDS - ''40 ΧΡΟΝΙΑ AN CLUB''",
       "artists": [
         "ΕΙΣΒΟΛΕΑΣ & FRIENDS - 40 ΧΡΟΝΙΑ AN CLUB",
@@ -19573,6 +19393,23 @@
         "text": "Image: 013",
         "url": "https://www.013.nl/programma/153886/uncle-acid-and-the-deadbeats"
       }
+    },
+    {
+      "id": "more-f1351c927e91ecb5",
+      "artist": "VODKA JUNIORS & FERAL KIDS! 40 χρόνια ΑΝ CLUB",
+      "artists": [
+        "VODKA JUNIORS & FERAL KIDS! 40 χρόνια ΑΝ CLUB"
+      ],
+      "date": "2027-02-13",
+      "venue": "AN Club",
+      "city": "Athens",
+      "country": "GR",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.more.com/gr-en/tickets/music/vodka-juniors-live-athens-40-xronia-an-club/",
+      "image": "https://www.more.com/getattachment/C7F2F13C-C560-4F07-A671-020A82B18E08/evg_vodkajuniorsliveathens40k_1230_2006.png",
+      "source": "more",
+      "verification": "source-catalog"
     },
     {
       "id": "podiuminfo-501020",
@@ -21683,7 +21520,7 @@
       "verification": "source-catalog"
     },
     {
-      "id": "anclub-2027-02-19-%CF%87%CE%B1%CF%84%CE%B6%CE%B7%CF%86%CF%81%CE%B1%CE%B3%CE%BA%CE%B5%CF%84%CE%B1%2040%20%CF%87%CF%81%C",
+      "id": "more-4ee76c8dc6a69da1",
       "artist": "ΧΑΤΖΗΦΡΑΓΚΕΤΑ - ''40 ΧΡΟΝΙΑ ΑΝ CLUB''",
       "artists": [
         "ΧΑΤΖΗΦΡΑΓΚΕΤΑ - ''40 ΧΡΟΝΙΑ ΑΝ CLUB''"
@@ -22112,7 +21949,12 @@
       },
       "source": "venue-official",
       "verification": "official-venue-page",
-      "officialUrl": "https://www.paradiso.nl/programma/steve/2964368"
+      "officialUrl": "https://www.paradiso.nl/programma/steve/2964368",
+      "officialMatch": {
+        "venue": "paradiso",
+        "confidence": 0.9,
+        "via": "json-ld"
+      }
     },
     {
       "id": "podiuminfo-461827",
@@ -22201,7 +22043,24 @@
       "verification": "agenda-only"
     },
     {
-      "id": "floyd-2027-02-20-villagers%20of%20ioannina%20city",
+      "id": "podiuminfo-507737",
+      "artist": "Utrechtse Meezingerij",
+      "artists": [
+        "Utrechtse Meezingerij"
+      ],
+      "date": "2027-02-20",
+      "venue": "TivoliVredenburg",
+      "city": "Utrecht",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507737/Utrechtse-Meezingerij/TivoliVredenburg/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "more-7302dc06e69ad769",
       "artist": "Villagers Of Ioannina City",
       "artists": [
         "VILLAGERS OF IOANNINA CITY",
@@ -22276,7 +22135,7 @@
       "verification": "source-catalog"
     },
     {
-      "id": "more-90a1e56a65e8ab45",
+      "id": "anclub-2027-02-20-%CF%84%CE%B1%CE%BA%CE%B9%20%CF%84%CF%83%CE%B1%CE%BD%20dj%20alx%2040%20%CF%87%CF%81%CE%BF%CE%BD%CE%B9",
       "artist": "ΤΑΚΙ ΤΣΑΝ & DJ ALX - ''40 ΧΡΟΝΙΑ AN CLUB''",
       "artists": [
         "ΤΑΚΙ ΤΣΑΝ & DJ ALX - 40 ΧΡΟΝΙΑ AN CLUB",
@@ -23481,7 +23340,12 @@
       },
       "source": "venue-official",
       "verification": "official-venue-page",
-      "officialUrl": "https://www.paradiso.nl/programma/master-wen/2963002"
+      "officialUrl": "https://www.paradiso.nl/programma/master-wen/2963002",
+      "officialMatch": {
+        "venue": "paradiso",
+        "confidence": 0.9,
+        "via": "json-ld"
+      }
     },
     {
       "id": "podiuminfo-483878",
@@ -24704,6 +24568,30 @@
       "verification": "agenda-only"
     },
     {
+      "id": "venue-doornroosje-2027-02-27-planet-rose",
+      "artist": "Planet Rose",
+      "artists": [
+        "Planet Rose"
+      ],
+      "date": "2027-02-27",
+      "venue": "Doornroosje",
+      "city": "Nijmegen",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.doornroosje.nl/event/planet-rose-31/",
+      "image": "https://www.doornroosje.nl/app/uploads/2026/12/PLANET-ROSE-event-banner.jpg",
+      "imageKind": "event-poster",
+      "imageSource": "venue-official-direct-link",
+      "imageCredit": {
+        "text": "Image: Doornroosje",
+        "url": "https://www.doornroosje.nl/event/planet-rose-31/"
+      },
+      "source": "venue-official",
+      "verification": "official-venue-page",
+      "officialUrl": "https://www.doornroosje.nl/event/planet-rose-31/"
+    },
+    {
       "id": "podiuminfo-500899",
       "artist": "Ruthee",
       "artists": [
@@ -25574,6 +25462,30 @@
       }
     },
     {
+      "id": "venue-doornroosje-2027-03-02-science-cocktails",
+      "artist": "Science & Cocktails",
+      "artists": [
+        "Science & Cocktails"
+      ],
+      "date": "2027-03-02",
+      "venue": "Doornroosje",
+      "city": "Nijmegen",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.doornroosje.nl/event/science-cocktails/",
+      "image": "https://www.doornroosje.nl/app/uploads/2026/12/Bannerfoto-website-1200x630.jpg",
+      "imageKind": "event-poster",
+      "imageSource": "venue-official-direct-link",
+      "imageCredit": {
+        "text": "Image: Doornroosje",
+        "url": "https://www.doornroosje.nl/event/science-cocktails/"
+      },
+      "source": "venue-official",
+      "verification": "official-venue-page",
+      "officialUrl": "https://www.doornroosje.nl/event/science-cocktails/"
+    },
+    {
       "id": "podiuminfo-479910",
       "artist": "South Arcade",
       "artists": [
@@ -26167,7 +26079,12 @@
       },
       "source": "venue-official",
       "verification": "official-venue-page",
-      "officialUrl": "https://www.paradiso.nl/programma/klangphonics/2963720"
+      "officialUrl": "https://www.paradiso.nl/programma/klangphonics/2963720",
+      "officialMatch": {
+        "venue": "paradiso",
+        "confidence": 0.9,
+        "via": "json-ld"
+      }
     },
     {
       "id": "podiuminfo-467906",
@@ -27961,6 +27878,23 @@
       "verification": "agenda-only"
     },
     {
+      "id": "podiuminfo-507580",
+      "artist": "Pussy Riot: Riot Days",
+      "artists": [
+        "Pussy Riot: Riot Days"
+      ],
+      "date": "2027-03-09",
+      "venue": "Melkweg",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507580/Pussy-Riot-Riot-Days/Melkweg/",
+      "image": "https://www.doornroosje.nl/app/uploads/2026/09/WEB-foto-15-1200x630.jpg",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
       "id": "podiuminfo-498005",
       "artist": "The Jackets",
       "artists": [
@@ -28570,6 +28504,23 @@
         "confidence": 0.9,
         "via": "json-ld"
       }
+    },
+    {
+      "id": "podiuminfo-507747",
+      "artist": "Pretty Sick",
+      "artists": [
+        "Pretty Sick"
+      ],
+      "date": "2027-03-11",
+      "venue": "Botanique",
+      "city": "Brussels",
+      "country": "BE",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507747/Pretty-Sick/Botanique/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
     },
     {
       "id": "podiuminfo-505038",
@@ -29355,6 +29306,24 @@
       }
     },
     {
+      "id": "podiuminfo-507751",
+      "artist": "EDLP",
+      "artists": [
+        "EDLP",
+        "Garden Walk"
+      ],
+      "date": "2027-03-13",
+      "venue": "Willemeen",
+      "city": "Arnhem",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507751/EDLP-Garden-Walk/Willemeen/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
       "id": "podiuminfo-503811",
       "artist": "Ellende",
       "artists": [
@@ -30034,7 +30003,7 @@
       }
     },
     {
-      "id": "venue-paradiso-2027-03-16-orishas",
+      "id": "podiuminfo-507753",
       "artist": "Orishas",
       "artists": [
         "Orishas"
@@ -30045,16 +30014,10 @@
       "country": "NL",
       "genre": "",
       "subgenre": "",
-      "url": "https://www.paradiso.nl/programma/orishas/2964458",
+      "url": "https://www.podiuminfo.nl/concert/507753/Orishas/Paradiso/",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/orishas-klein-press.jpg",
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: Paradiso",
-        "url": "https://www.paradiso.nl/programma/orishas/2964458"
-      },
-      "source": "venue-official",
-      "verification": "official-venue-page",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only",
       "officialUrl": "https://www.paradiso.nl/programma/orishas/2964458",
       "officialMatch": {
         "venue": "paradiso",
@@ -30672,6 +30635,23 @@
       "genre": "",
       "subgenre": "",
       "url": "https://www.podiuminfo.nl/concert/473748/Black-Out-Wegsfeer/Bibelot/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-507756",
+      "artist": "Brothers of Salma",
+      "artists": [
+        "Brothers of Salma"
+      ],
+      "date": "2027-03-19",
+      "venue": "TivoliVredenburg",
+      "city": "Utrecht",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507756/Brothers-of-Salma/TivoliVredenburg/",
       "image": "",
       "source": "podiuminfo-agenda",
       "verification": "agenda-only"
@@ -31311,8 +31291,8 @@
       }
     },
     {
-      "id": "more-20a9413358deac99",
-      "artist": "Igorrr",
+      "id": "gagarin-2027-03-20-igorrr",
+      "artist": "IGORRR",
       "artists": [
         "IGORRR",
         "Igorrr",
@@ -31324,11 +31304,11 @@
       "city": "Athens",
       "country": "GR",
       "genre": "Metal / Experimental / Electronic / Rock",
-      "subgenre": "Avant-Garde Metal",
+      "subgenre": "",
       "url": "https://gagarin205.gr/event/igorrr/",
       "image": "https://www.more.com/getattachment/F9A9E263-ECDE-47D1-A543-E7342583B9E6/evg_igorrathens_1452_854.png",
-      "source": "official",
-      "verification": "venue-page"
+      "source": "gagarin-calendar",
+      "verification": "venue-calendar"
     },
     {
       "id": "podiuminfo-493843",
@@ -31560,7 +31540,7 @@
       }
     },
     {
-      "id": "more-9256f6cbb9511c7d",
+      "id": "anclub-2027-03-20-u%20k%20subs",
       "artist": "U.K. SUBS",
       "artists": [
         "U.K. SUBS"
@@ -32336,6 +32316,23 @@
       }
     },
     {
+      "id": "podiuminfo-507588",
+      "artist": "Grote Komeet",
+      "artists": [
+        "Grote Komeet"
+      ],
+      "date": "2027-03-24",
+      "venue": "Hall Of Fame",
+      "city": "Tilburg",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507588/Grote-Komeet/Hall-Of-Fame/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
       "id": "podiuminfo-503705",
       "artist": "Knives",
       "artists": [
@@ -32496,7 +32493,7 @@
       }
     },
     {
-      "id": "floyd-2027-03-24-soen",
+      "id": "more-3e67df3f2c94b631",
       "artist": "SOEN",
       "artists": [
         "SOEN"
@@ -32528,6 +32525,31 @@
       "image": "",
       "source": "podiuminfo-agenda",
       "verification": "agenda-only"
+    },
+    {
+      "id": "venue-paradiso-2027-03-25-aloboi",
+      "artist": "Aloboi",
+      "artists": [
+        "Aloboi",
+        "Ahsen615 (live visuals)"
+      ],
+      "date": "2027-03-25",
+      "venue": "Paradiso",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.paradiso.nl/programma/aloboi/2964486",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/1900x1900-000000-80-0-0-1.jpg",
+      "imageKind": "event-poster",
+      "imageSource": "venue-official-direct-link",
+      "imageCredit": {
+        "text": "Image: Paradiso",
+        "url": "https://www.paradiso.nl/programma/aloboi/2964486"
+      },
+      "source": "venue-official",
+      "verification": "official-venue-page",
+      "officialUrl": "https://www.paradiso.nl/programma/aloboi/2964486"
     },
     {
       "id": "podiuminfo-496699",
@@ -33311,7 +33333,24 @@
       "verification": "agenda-only"
     },
     {
-      "id": "venue-doornroosje-2027-03-27-absynthe-minded",
+      "id": "podiuminfo-497740",
+      "artist": "Absolem",
+      "artists": [
+        "Absolem"
+      ],
+      "date": "2027-03-27",
+      "venue": "Botanique",
+      "city": "Brussels",
+      "country": "BE",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/497740/Absolem/Botanique/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-499341",
       "artist": "Absynthe Minded",
       "artists": [
         "Absynthe Minded"
@@ -33322,26 +33361,36 @@
       "country": "NL",
       "genre": "Pop",
       "subgenre": "",
-      "url": "https://www.doornroosje.nl/event/absynthe-minded-2/",
+      "url": "https://www.podiuminfo.nl/concert/499341/Absynthe-Minded/Doornroosje/",
       "image": "https://www.doornroosje.nl/app/uploads/2026/10/WEB-foto-7-1088x630.jpg",
-      "source": "venue-official",
-      "verification": "official-venue-page",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only",
       "officialUrl": "https://www.doornroosje.nl/event/absynthe-minded-2/",
       "officialMatch": {
         "venue": "doornroosje",
         "confidence": 0.9,
         "via": "json-ld"
-      },
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: Doornroosje",
-        "url": "https://www.doornroosje.nl/event/absynthe-minded-2/"
-      },
-      "genreEvidence": "metadata"
+      }
     },
     {
-      "id": "venue-paradiso-2027-03-27-ash-grunwald",
+      "id": "podiuminfo-504655",
+      "artist": "Apocalypse Heavy V3",
+      "artists": [
+        "Apocalypse Heavy V3"
+      ],
+      "date": "2027-03-27",
+      "venue": "Willemeen",
+      "city": "Arnhem",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/504655/Apocalypse-Heavy-V3/Willemeen/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-492296",
       "artist": "Ash Grunwald",
       "artists": [
         "Ash Grunwald"
@@ -33352,22 +33401,30 @@
       "country": "NL",
       "genre": "Rock",
       "subgenre": "",
-      "url": "https://www.paradiso.nl/programma/ash-grunwald/2921715",
+      "url": "https://www.podiuminfo.nl/concert/492296/Ash-Grunwald/Paradiso/",
       "image": "",
-      "source": "venue-official",
-      "verification": "official-venue-page",
-      "officialUrl": "https://www.paradiso.nl/programma/ash-grunwald/2921715",
-      "officialMatch": {
-        "venue": "paradiso",
-        "confidence": 0.9,
-        "via": "json-ld"
-      },
-      "imageKind": "",
-      "imageSource": "",
-      "genreEvidence": "metadata"
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
     },
     {
-      "id": "venue-doornroosje-2027-03-27-dubioza-kolektiv",
+      "id": "podiuminfo-500319",
+      "artist": "Current 93",
+      "artists": [
+        "Current 93"
+      ],
+      "date": "2027-03-27",
+      "venue": "TivoliVredenburg",
+      "city": "Utrecht",
+      "country": "NL",
+      "genre": "Alternative",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/500319/Current-93/TivoliVredenburg/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-481907",
       "artist": "Dubioza Kolektiv",
       "artists": [
         "Dubioza Kolektiv"
@@ -33378,53 +33435,124 @@
       "country": "NL",
       "genre": "Alternative",
       "subgenre": "",
-      "url": "https://www.doornroosje.nl/event/dubioza-kolektiv-5/",
+      "url": "https://www.podiuminfo.nl/concert/481907/Dubioza-Kolektiv/Doornroosje/",
       "image": "https://www.doornroosje.nl/app/uploads/2026/06/Dubioza-Kolektiv-web-1080x630.jpg",
-      "source": "venue-official",
-      "verification": "official-venue-page",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only",
       "officialUrl": "https://www.doornroosje.nl/event/dubioza-kolektiv-5/",
       "officialMatch": {
         "venue": "doornroosje",
         "confidence": 0.9,
         "via": "json-ld"
-      },
-      "genreEvidence": "metadata",
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: Doornroosje",
-        "url": "https://www.doornroosje.nl/event/dubioza-kolektiv-5/"
       }
     },
     {
-      "id": "venue-paard-2027-03-27-edwin-evers-band",
-      "artist": "EDWIN EVERS BAND",
+      "id": "podiuminfo-505473",
+      "artist": "Edgar André",
       "artists": [
-        "EDWIN EVERS BAND"
+        "Edgar André"
+      ],
+      "date": "2027-03-27",
+      "venue": "Botanique",
+      "city": "Brussels",
+      "country": "BE",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/505473/Edgar-Andre/Botanique/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-500063",
+      "artist": "Edwin Evers Band - Classics Tour Part 2",
+      "artists": [
+        "Edwin Evers Band - Classics Tour Part 2"
       ],
       "date": "2027-03-27",
       "venue": "Paard",
       "city": "Den Haag",
       "country": "NL",
-      "genre": "Pop",
+      "genre": "",
       "subgenre": "",
-      "url": "https://www.paard.nl/event/edwin-evers-band-3/",
+      "url": "https://www.podiuminfo.nl/concert/500063/Edwin-Evers-Band-Classics-Tour-Part-2/Paard/",
       "image": "https://www.paard.nl/wp-content/uploads/2026/10/PRDps_Websiteheader-kopie-1.jpg",
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: Paard",
-        "url": "https://www.paard.nl/event/edwin-evers-band-3/"
-      },
-      "source": "venue-official",
-      "verification": "official-venue-page",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only",
       "officialUrl": "https://www.paard.nl/event/edwin-evers-band-3/",
-      "genreEvidence": "metadata",
       "officialMatch": {
         "venue": "paard",
         "confidence": 0.9,
         "via": "json-ld"
       }
+    },
+    {
+      "id": "podiuminfo-507766",
+      "artist": "Fallujah",
+      "artists": [
+        "Fallujah"
+      ],
+      "date": "2027-03-27",
+      "venue": "Patronaat",
+      "city": "Haarlem",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/507766/Fallujah/Patronaat/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-493529",
+      "artist": "Hallo Venray",
+      "artists": [
+        "Hallo Venray"
+      ],
+      "date": "2027-03-27",
+      "venue": "Vera",
+      "city": "Groningen",
+      "country": "NL",
+      "genre": "Rock",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/493529/Hallo-Venray/Vera/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-456836",
+      "artist": "Hannah Mae",
+      "artists": [
+        "Hannah Mae"
+      ],
+      "date": "2027-03-27",
+      "venue": "AFAS Live",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/456836/Hannah-Mae/AFAS-Live/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-496119",
+      "artist": "Job Dutchtuber & Billy The Kit - ECHTE VRIENDEN de tour",
+      "artists": [
+        "Job Dutchtuber & Billy The Kit - ECHTE VRIENDEN de tour"
+      ],
+      "date": "2027-03-27",
+      "venue": "Melkweg",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/496119/Job-Dutchtuber-Billy-The-Kit-ECHTE-VRIENDEN-de-tour/Melkweg/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
     },
     {
       "id": "more-597712d701177ed4",
@@ -33444,7 +33572,7 @@
       "verification": "source-catalog"
     },
     {
-      "id": "venue-paradiso-2027-03-27-kalandra",
+      "id": "podiuminfo-491953",
       "artist": "Kalandra",
       "artists": [
         "Kalandra",
@@ -33456,23 +33584,84 @@
       "country": "NL",
       "genre": "Folk / Rock / Alternative / Pop / Indie / Post-Rock",
       "subgenre": "",
-      "url": "https://www.paradiso.nl/programma/kalandra/2924600",
+      "url": "https://www.podiuminfo.nl/concert/491953/Kalandra-Finnegan-Tui/Paradiso/",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Kalandra-1787906269.jpg",
-      "source": "venue-official",
-      "verification": "official-venue-page",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only",
       "officialUrl": "https://www.paradiso.nl/programma/kalandra/2924600",
       "officialMatch": {
         "venue": "paradiso",
         "confidence": 1,
         "via": "json-ld"
-      },
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: Paradiso",
-        "url": "https://www.paradiso.nl/programma/kalandra/2924600"
-      },
-      "genreEvidence": "metadata"
+      }
+    },
+    {
+      "id": "podiuminfo-491316",
+      "artist": "Nieloefaar",
+      "artists": [
+        "Nieloefaar"
+      ],
+      "date": "2027-03-27",
+      "venue": "TivoliVredenburg",
+      "city": "Utrecht",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/491316/Nieloefaar/TivoliVredenburg/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-464767",
+      "artist": "Olivia Rodrigo",
+      "artists": [
+        "Olivia Rodrigo"
+      ],
+      "date": "2027-03-27",
+      "venue": "Ziggo Dome",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/464767/Olivia-Rodrigo/Ziggo-Dome/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-495620",
+      "artist": "Personal Trainer",
+      "artists": [
+        "Personal Trainer"
+      ],
+      "date": "2027-03-27",
+      "venue": "TivoliVredenburg",
+      "city": "Utrecht",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/495620/Personal-Trainer/TivoliVredenburg/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-496381",
+      "artist": "Sama Sama Maluku",
+      "artists": [
+        "Sama Sama Maluku"
+      ],
+      "date": "2027-03-27",
+      "venue": "013",
+      "city": "Tilburg",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/496381/Sama-Sama-Maluku-in-Concert/013/",
+      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/sama-sama-maluku-festival.jpg?mtime=1790257655",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
     },
     {
       "id": "venue-013-2027-03-27-sama-sama-maluku-live-in-concert",
@@ -33504,7 +33693,41 @@
       }
     },
     {
-      "id": "venue-paradiso-2027-03-27-the-meffs",
+      "id": "podiuminfo-494384",
+      "artist": "Starman – The Dutch David Bowie Tribute - Heroes - 50 Years Tour",
+      "artists": [
+        "Starman – The Dutch David Bowie Tribute - Heroes - 50 Years Tour"
+      ],
+      "date": "2027-03-27",
+      "venue": "Grenswerk",
+      "city": "Venlo",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/494384/Starman-The-Dutch-David-Bowie-Tribute-Heroes-50-Years-Tour/Grenswerk/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-506177",
+      "artist": "Temple Of Wave XL",
+      "artists": [
+        "Temple Of Wave XL"
+      ],
+      "date": "2027-03-27",
+      "venue": "Muziekgieterij",
+      "city": "Maastricht",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/506177/Temple-Of-Wave-XL/Muziekgieterij/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-500616",
       "artist": "The Meffs",
       "artists": [
         "The Meffs"
@@ -33515,26 +33738,19 @@
       "country": "NL",
       "genre": "Punk",
       "subgenre": "",
-      "url": "https://www.paradiso.nl/programma/the-meffs/2946675",
+      "url": "https://www.podiuminfo.nl/concert/500616/The-Meffs/Paradiso/",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/1-1792856485.jpg",
-      "source": "venue-official",
-      "verification": "official-venue-page",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only",
       "officialUrl": "https://www.paradiso.nl/programma/the-meffs/2946675",
       "officialMatch": {
         "venue": "paradiso",
         "confidence": 0.9,
         "via": "json-ld"
-      },
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: Paradiso",
-        "url": "https://www.paradiso.nl/programma/the-meffs/2946675"
-      },
-      "genreEvidence": "metadata"
+      }
     },
     {
-      "id": "venue-patronaat-2027-03-27-tributeconcert-riplive-remembering-2026",
+      "id": "podiuminfo-457903",
       "artist": "Tributeconcert RipLive Remembering 2026",
       "artists": [
         "Tributeconcert RipLive Remembering 2026"
@@ -33545,22 +33761,50 @@
       "country": "NL",
       "genre": "",
       "subgenre": "",
-      "url": "https://patronaat.nl/event/tributeconcert-riplive-remembering-2026-27-03-27/",
+      "url": "https://www.podiuminfo.nl/concert/457903/Tributeconcert-RipLive-Remembering-2026/Patronaat/",
       "image": "https://patronaat.nl/app/uploads/2024/03/Publiciteitsfoto-RipLive-2024-fotografie-Franklin-van-der-Erf-klein.jpg",
-      "imageKind": "event-poster",
-      "imageSource": "venue-official-direct-link",
-      "imageCredit": {
-        "text": "Image: Patronaat",
-        "url": "https://patronaat.nl/event/tributeconcert-riplive-remembering-2026-27-03-27/"
-      },
-      "source": "venue-official",
-      "verification": "official-venue-page",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only",
       "officialUrl": "https://patronaat.nl/event/tributeconcert-riplive-remembering-2026-27-03-27/",
       "officialMatch": {
         "venue": "patronaat",
         "confidence": 0.9,
         "via": "url-date+opengraph"
       }
+    },
+    {
+      "id": "podiuminfo-500027",
+      "artist": "Villagers of Ioannina city",
+      "artists": [
+        "Villagers of Ioannina city"
+      ],
+      "date": "2027-03-27",
+      "venue": "Muziekgieterij",
+      "city": "Maastricht",
+      "country": "NL",
+      "genre": "Folk",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/500027/Villagers-of-Ioannina-city/Muziekgieterij/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
+    },
+    {
+      "id": "podiuminfo-494800",
+      "artist": "Wende - Er Is Nog Tijd",
+      "artists": [
+        "Wende - Er Is Nog Tijd"
+      ],
+      "date": "2027-03-27",
+      "venue": "TivoliVredenburg",
+      "city": "Utrecht",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.podiuminfo.nl/concert/494800/Wende-Er-Is-Nog-Tijd/TivoliVredenburg/",
+      "image": "",
+      "source": "podiuminfo-agenda",
+      "verification": "agenda-only"
     },
     {
       "id": "rocking-20270328-27562",
@@ -35492,7 +35736,7 @@
       }
     },
     {
-      "id": "more-98f8e3f69d11b04a",
+      "id": "anclub-2027-04-10-oh%20hiroshima",
       "artist": "OH HIROSHIMA",
       "artists": [
         "OH HIROSHIMA"
@@ -36550,7 +36794,12 @@
       },
       "source": "venue-official",
       "verification": "official-venue-page",
-      "officialUrl": "https://www.effenaar.nl/agenda/sunken-lands"
+      "officialUrl": "https://www.effenaar.nl/agenda/sunken-lands",
+      "officialMatch": {
+        "venue": "effenaar",
+        "confidence": 0.9,
+        "via": "json-ld"
+      }
     },
     {
       "id": "venue-paradiso-2027-04-17-thijs-boontjes",
@@ -36860,6 +37109,30 @@
         "confidence": 0.9,
         "via": "json-ld"
       }
+    },
+    {
+      "id": "venue-doornroosje-2027-04-20-orchestre-poly-rythmo-de-cotonou",
+      "artist": "Orchestre Poly-Rythmo de Cotonou",
+      "artists": [
+        "Orchestre Poly-Rythmo de Cotonou"
+      ],
+      "date": "2027-04-20",
+      "venue": "Doornroosje",
+      "city": "Nijmegen",
+      "country": "NL",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.doornroosje.nl/event/orchestre-poly-rythmo-de-cotonou-2/",
+      "image": "https://www.doornroosje.nl/app/uploads/2026/12/WEB-foto-7-1200x630.jpg",
+      "imageKind": "event-poster",
+      "imageSource": "venue-official-direct-link",
+      "imageCredit": {
+        "text": "Image: Doornroosje",
+        "url": "https://www.doornroosje.nl/event/orchestre-poly-rythmo-de-cotonou-2/"
+      },
+      "source": "venue-official",
+      "verification": "official-venue-page",
+      "officialUrl": "https://www.doornroosje.nl/event/orchestre-poly-rythmo-de-cotonou-2/"
     },
     {
       "id": "venue-paradiso-2027-04-20-yves-berendse",
@@ -39425,6 +39698,23 @@
       "verification": "source-catalog"
     },
     {
+      "id": "more-c913e30537b46aaf",
+      "artist": "DARA · Athens",
+      "artists": [
+        "DARA · Athens"
+      ],
+      "date": "2027-05-23",
+      "venue": "Universe | K-5",
+      "city": "Athens",
+      "country": "GR",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.more.com/gr-en/tickets/music/dara-athens/",
+      "image": "https://www.more.com/getattachment/FBCC23D2-6BB8-443C-94D9-996A46CEC89D/evg_daraathens_1452_4963.png",
+      "source": "more",
+      "verification": "source-catalog"
+    },
+    {
       "id": "gagarin-2027-05-24-nevemore",
       "artist": "NEVEMORE",
       "artists": [
@@ -39542,6 +39832,23 @@
       "image": "https://www.more.com/getattachment/B6D3B6C8-2E0F-48B2-8213-3F69D79DC090/evg_releaseathens2027/boyhars_1240_1897.png",
       "source": "more",
       "verification": "source-catalog"
+    },
+    {
+      "id": "more-cf075fac99be91a8",
+      "artist": "GREG HOWE & DENNIS CHAMBERS",
+      "artists": [
+        "GREG HOWE & DENNIS CHAMBERS"
+      ],
+      "date": "2027-06-05",
+      "venue": "Athina Live",
+      "city": "Moskhato",
+      "country": "GR",
+      "genre": "",
+      "subgenre": "",
+      "url": "https://www.more.com/gr-en/tickets/music/greg-howe-dennis-chambers/",
+      "image": "https://www.more.com/getattachment/08D364BB-0AC1-4FF1-AD0F-9EEE1BC49561/evg_greghowedennischambers_1711_3472.png",
+      "source": "more",
+      "verification": "source-catalog"
     }
   ],
   "coverage": {
@@ -39552,18 +39859,18 @@
     ],
     "daysAhead": 100,
     "festivalDaysAhead": 170,
-    "greeceEvents": 410,
+    "greeceEvents": 415,
     "greeceFeedError": "",
     "rockingEvents": 52,
     "rockingWarning": "",
     "verifiedPodiuminfoEvents": 0,
-    "agendaOnlyPodiuminfoEvents": 1117,
+    "agendaOnlyPodiuminfoEvents": 1136,
     "festivalEvents": 17,
-    "officialVenueEvents": 6,
+    "officialVenueEvents": 5,
     "partnerImportedEvents": 0,
     "partnerDuplicates": 0,
-    "sameVenueDuplicatesMerged": 37,
-    "artworkReused": 0,
+    "sameVenueDuplicatesMerged": 40,
+    "artworkReused": 9,
     "rockingPagePosters": 0,
     "reviewedPostersApplied": 0,
     "editorialSupplemented": 0,
@@ -39571,57 +39878,57 @@
       "requests": 0,
       "found": 0,
       "cacheHits": 0,
-      "skippedBlocked": 697,
+      "skippedBlocked": 713,
       "hostDeniedRequests": 0,
       "hostAccess": "HTTP 403",
       "hostRetryAfter": "2026-12-20",
-      "eligible": 697,
-      "remainingWithoutImage": 697
+      "eligible": 713,
+      "remainingWithoutImage": 713
     },
     "artistPhotoCache": {
-      "artists": 1110,
+      "artists": 1119,
       "reviewBlocked": 0,
       "reviewPinned": 4,
       "podiuminfoUpdated": 0,
       "deezer": {
-        "candidates": 970,
-        "requests": 30,
-        "found": 2,
-        "notFound": 22,
-        "ambiguous": 2,
-        "coverRejected": 2,
+        "candidates": 994,
+        "requests": 70,
+        "found": 7,
+        "notFound": 44,
+        "ambiguous": 4,
+        "coverRejected": 8,
         "errors": 0,
-        "skipped": 944,
+        "skipped": 939,
         "urgentRetriesUsed": 12,
-        "photos": 1110
+        "photos": 1117
       },
       "identity": {
-        "candidates": 968,
-        "processed": 15,
+        "candidates": 987,
+        "processed": 1,
         "identified": 0,
         "ambiguous": 0,
-        "notFound": 5,
+        "notFound": 0,
         "commons": 0,
         "deezerLinked": 0,
-        "errors": 10
+        "errors": 1
       },
       "wikimedia": {
-        "candidates": 408,
+        "candidates": 412,
         "attempted": 25,
-        "found": 0,
-        "noMatch": 24,
+        "found": 2,
+        "noMatch": 23,
         "ambiguous": 0,
-        "licenceRejected": 1,
+        "licenceRejected": 0,
         "errors": 0,
         "depictsQueries": 3,
         "depictsFound": 0,
-        "categoryQueries": 1,
+        "categoryQueries": 2,
         "categoryFound": 0,
         "categoryDescriptionFound": 0,
-        "subcategoryQueries": 1,
+        "subcategoryQueries": 2,
         "subcategoryPhotoFound": 0,
         "linkedDeezerChecks": 3,
-        "linkedDeezerFound": 0,
+        "linkedDeezerFound": 2,
         "linkedIdentityUsed": 0,
         "linkedIdentityRejected": 0,
         "linkedMbidVerified": 0,
@@ -39642,7 +39949,7 @@
         "diagnosticRetried": 0
       }
     },
-    "gagarinCalendarEvents": 22,
+    "gagarinCalendarEvents": 23,
     "gagarinPosterEnriched": 3,
     "gagarinWarning": "",
     "floydCalendarEvents": 9,
@@ -39651,34 +39958,34 @@
     "fuzzCalendarEvents": 4,
     "fuzzPosterEnriched": 2,
     "fuzzWarning": "",
-    "anClubIndexEvents": 33,
+    "anClubIndexEvents": 34,
     "anClubPosterEnriched": 0,
     "anClubWarning": "",
     "datesUnavailable": 0,
     "festivalIncomplete": false,
-    "genreTaggedEvents": 599,
-    "taggedArtists": 1064,
+    "genreTaggedEvents": 602,
+    "taggedArtists": 1067,
     "notes": "NL/BE: Podiuminfo agenda previews (verify original event page) and Festivalinfo. Greece: More.com and Rocking.gr public agenda plus official Gagarin 205 and Floyd iCalendar listings when accessible. Coverage is not exhaustive. All venues/dates must be verified at their source. Favorite genres are incomplete where artist metadata is missing."
   },
   "venueSources": {
-    "updatedAt": "2026-12-16T16:14:20.346Z",
-    "catalogueEvents": 1850,
+    "updatedAt": "2026-12-17T11:53:32.658Z",
+    "catalogueEvents": 1880,
     "officialMatches": 676,
-    "imagesPublished": 480,
-    "imageCandidatesPending": 196,
-    "imagesDirectLinked": 486,
-    "discoveredEvents": 6,
+    "imagesPublished": 474,
+    "imageCandidatesPending": 202,
+    "imagesDirectLinked": 479,
+    "discoveredEvents": 5,
     "venueEventsRemoved": {
-      "duplicate": 0,
+      "duplicate": 8,
       "policy": 0,
       "cancelled": 0,
       "rescheduled": 0,
       "gone": 0,
       "nonConcert": 0
     },
-    "venueEventsPublished": 309,
+    "venueEventsPublished": 306,
     "venueGenresFromCache": 0,
-    "venueGenresTagged": 76,
+    "venueGenresTagged": 70,
     "reviewedOfficialArtworkApplied": 0,
     "venueGenreLookups": 12
   }

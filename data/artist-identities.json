@@ -1194,22 +1194,6 @@
       "retryAfter": "2026-12-18",
       "reason": "HTTP 500"
     },
-    "fanny": {
-      "retryAfter": "2026-12-18",
-      "reason": "HTTP 500"
-    },
-    "mosa jazz": {
-      "retryAfter": "2027-01-15",
-      "reason": "not-found"
-    },
-    "the intimate sessions": {
-      "retryAfter": "2027-01-15",
-      "reason": "not-found"
-    },
-    "zuidas": {
-      "retryAfter": "2026-12-18",
-      "reason": "fetch failed"
-    },
     "def": {
       "retryAfter": "2026-12-18",
       "reason": "fetch failed"
@@ -1244,6 +1228,10 @@
     },
     "jack": {
       "retryAfter": "2026-12-18",
+      "reason": "HTTP 503"
+    },
+    "lunchconcert jazz": {
+      "retryAfter": "2026-12-19",
       "reason": "HTTP 503"
     }
   }
