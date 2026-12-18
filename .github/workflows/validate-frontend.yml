@@ -6,6 +6,17 @@ on:
       - 'js/**'
       - 'tests/**'
       - '.github/workflows/validate-frontend.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'js/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'data/**'
+      - 'index.html'
+      - 'css/**'
+      - 'package.json'
+      - '.github/workflows/validate-frontend.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,6 +26,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
