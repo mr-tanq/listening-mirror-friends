@@ -1,35 +1,35 @@
 {
-  "catalogUpdatedAt": "2026-12-17T11:49:58.804Z",
-  "auditedFor": "2026-12-17",
+  "catalogUpdatedAt": "2026-12-18T11:32:51.329Z",
+  "auditedFor": "2026-12-18",
   "totalPublished": 1880,
-  "greekPublished": 415,
+  "greekPublished": 409,
   "imageCoverage": {
-    "withImage": 1095,
-    "withoutImage": 785
+    "withImage": 1086,
+    "withoutImage": 794
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 415,
-      "withImage": 367,
-      "withoutImage": 48
+      "events": 409,
+      "withImage": 364,
+      "withoutImage": 45
     },
     "NL": {
-      "events": 1352,
-      "withImage": 717,
-      "withoutImage": 635
+      "events": 1359,
+      "withImage": 711,
+      "withoutImage": 648
     },
     "BE": {
-      "events": 113,
+      "events": 112,
       "withImage": 11,
-      "withoutImage": 102
+      "withoutImage": 101
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 34,
-      "withImage": 32,
-      "withoutImage": 2,
-      "greekEvents": 34
+      "events": 36,
+      "withImage": 35,
+      "withoutImage": 1,
+      "greekEvents": 36
     },
     "festivalinfo": {
       "events": 17,
@@ -50,46 +50,46 @@
       "greekEvents": 4
     },
     "gagarin-calendar": {
-      "events": 23,
-      "withImage": 23,
+      "events": 12,
+      "withImage": 12,
       "withoutImage": 0,
-      "greekEvents": 23
+      "greekEvents": 12
     },
     "more": {
-      "events": 291,
-      "withImage": 291,
+      "events": 295,
+      "withImage": 295,
       "withoutImage": 0,
-      "greekEvents": 291
+      "greekEvents": 295
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1136,
-      "withImage": 423,
-      "withoutImage": 713,
+      "events": 1147,
+      "withImage": 421,
+      "withoutImage": 726,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 52,
+      "events": 50,
       "withImage": 6,
-      "withoutImage": 46,
-      "greekEvents": 52
+      "withoutImage": 44,
+      "greekEvents": 50
     },
     "venue-official": {
-      "events": 309,
-      "withImage": 300,
-      "withoutImage": 9,
+      "events": 304,
+      "withImage": 296,
+      "withoutImage": 8,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 23,
-      "withImage": 23,
+      "published": 12,
+      "withImage": 12,
       "warning": null
     },
     "floyd-calendar": {
@@ -103,16 +103,16 @@
       "warning": null
     },
     "anclub-index": {
-      "published": 34,
-      "withImage": 32,
+      "published": 36,
+      "withImage": 35,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 38,
-      "withImage": 35,
+      "events": 41,
+      "withImage": 39,
       "sources": [
         "anclub-index",
         "rocking",
@@ -120,20 +120,21 @@
       ]
     },
     {
-      "name": "Gagarin 205",
-      "events": 26,
-      "withImage": 24,
+      "name": "ΙΛΙΟΝ Plus",
+      "events": 17,
+      "withImage": 17,
       "sources": [
-        "gagarin-calendar",
-        "rocking"
+        "more"
       ]
     },
     {
-      "name": "ΙΛΙΟΝ Plus",
-      "events": 18,
-      "withImage": 18,
+      "name": "Gagarin 205",
+      "events": 16,
+      "withImage": 14,
       "sources": [
-        "more"
+        "rocking",
+        "gagarin-calendar",
+        "official"
       ]
     },
     {
@@ -153,15 +154,15 @@
       ]
     },
     {
-      "name": "Klakaz",
-      "events": 13,
-      "withImage": 13,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "gazarte",
+      "events": 14,
+      "withImage": 14,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Gagarin 205 Live Music Space",
       "events": 13,
       "withImage": 13,
       "sources": [
@@ -169,9 +170,9 @@
       ]
     },
     {
-      "name": "B. & M. THEOCHARAKI FOUNDATION",
-      "events": 10,
-      "withImage": 10,
+      "name": "Klakaz",
+      "events": 12,
+      "withImage": 12,
       "sources": [
         "more"
       ]
@@ -191,6 +192,14 @@
       "sources": [
         "more",
         "floyd-calendar"
+      ]
+    },
+    {
+      "name": "B. & M. THEOCHARAKI FOUNDATION",
+      "events": 10,
+      "withImage": 10,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -269,22 +278,6 @@
       ]
     },
     {
-      "name": "Half Note Jazz Club",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Stage7",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Death Disco",
       "events": 6,
       "withImage": 6,
@@ -317,19 +310,27 @@
       ]
     },
     {
+      "name": "Stage7",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Half Note Jazz Club",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Principal Club Theater: Mylos Area",
       "events": 5,
       "withImage": 2,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -373,30 +374,6 @@
       ]
     },
     {
-      "name": "METRON STAGE",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Αλσος λαιβ",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Χωρος Τεχνης Ιδιομελο",
       "events": 3,
       "withImage": 3,
@@ -421,6 +398,14 @@
       ]
     },
     {
+      "name": "Κεντρο ελεγχου τηλεορασεων",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Μεγαρο Μουσικης Κομοτηνης",
       "events": 3,
       "withImage": 3,
@@ -435,17 +420,33 @@
       "sources": [
         "more"
       ]
+    },
+    {
+      "name": "Route 06",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Δημοτικο Θεατρο «Βαγγελης Παπαθανασιου»",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
     }
   ],
   "venueWarnings": {
-    "gagarin": "",
+    "gagarin": "Official venue calendar is not iCalendar",
     "floyd": "",
     "fuzz": "",
     "anclub": ""
   },
   "technopolisMusic": {
-    "status": "empty",
-    "message": "Official music category has no announced events",
+    "status": "unrecognized",
+    "message": "Official page structure not recognized",
     "url": "https://athens-technopolis.gr/index.php/en/component/djevents/events?cid=16"
   }
 }

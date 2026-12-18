@@ -1,48 +1,50 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T11:54:03.918Z",
-  "catalogUpdatedAt": "2026-12-17T11:49:58.804Z",
-  "auditedFor": "2026-12-17",
+  "generatedAt": "2026-12-18T11:36:45.563Z",
+  "catalogUpdatedAt": "2026-12-18T11:32:51.329Z",
+  "auditedFor": "2026-12-18",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1877,
-    "eventPoster": 1092,
-    "artistPhoto": 405,
-    "noImage": 380,
-    "posterWithPhotoBackup": 458
+    "total": 1880,
+    "eventPoster": 1088,
+    "artistPhoto": 404,
+    "noImage": 388,
+    "posterWithPhotoBackup": 452
   },
   "byCountry": {
     "GR": {
-      "total": 415,
-      "eventPoster": 367,
+      "total": 409,
+      "eventPoster": 364,
       "artistPhoto": 16,
-      "noImage": 32,
+      "noImage": 29,
       "posterWithPhotoBackup": 75
     },
     "NL": {
-      "total": 1349,
-      "eventPoster": 714,
+      "total": 1359,
+      "eventPoster": 713,
       "artistPhoto": 334,
-      "noImage": 301,
-      "posterWithPhotoBackup": 376
+      "noImage": 312,
+      "posterWithPhotoBackup": 370
     },
     "BE": {
-      "total": 113,
+      "total": 112,
       "eventPoster": 11,
-      "artistPhoto": 55,
+      "artistPhoto": 54,
       "noImage": 47,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "ambiguous-artist": 97,
-    "artist-not-found": 156,
-    "album-cover-rejected": 108,
+    "artist-not-found": 151,
+    "ambiguous-artist": 95,
+    "album-cover-rejected": 106,
+    "provider-error-backoff": 2,
     "artist-has-no-photo": 13,
-    "not-in-artist-cache": 5,
-    "no-headliner": 1
+    "not-in-artist-cache": 16,
+    "no-headliner": 1,
+    "lookup-expired": 4
   },
   "providerDiagnostics": {
     "photosBySource": {
@@ -57,56 +59,8 @@
       }
     }
   },
-  "missingNext14Days": 48,
+  "missingNext14Days": 44,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-500080",
-      "artist": "Def",
-      "date": "2026-12-17",
-      "country": "NL",
-      "venue": "Muziekgieterij",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-491647",
-      "artist": "Salvia",
-      "date": "2026-12-17",
-      "country": "BE",
-      "venue": "Botanique",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-467089",
-      "artist": "Top 2000 Live - Listen to the Music",
-      "date": "2026-12-17",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-505174",
-      "artist": "ULTRAJAZZ x TivoliVredenburg",
-      "date": "2026-12-17",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "rocking-20261217-27630",
-      "artist": "Μπάμπης Παπαδόπουλος: Electric Solo",
-      "date": "2026-12-17",
-      "country": "GR",
-      "venue": "Ίδρυμα Β & Μ Θεοχαράκη",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "rocking-20261217-27639",
-      "artist": "Ντόπιο Χάρντκορ Φεστ: Feral Kids",
-      "date": "2026-12-17",
-      "country": "GR",
-      "venue": "Bad Tooth",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-488848",
       "artist": "Bar Hollandia: Mart Hoogkamer, Django Wagner e.a.",
@@ -186,6 +140,14 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-508102",
+      "artist": "TrapLab Radio",
+      "date": "2026-12-18",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "provider-error-backoff"
     },
     {
       "id": "podiuminfo-451603",
@@ -378,6 +340,46 @@
       "country": "NL",
       "venue": "Baroeg",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-450988",
+      "artist": "The James Brown Experience",
+      "date": "2026-12-27",
+      "country": "NL",
+      "venue": "Paard",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "rocking-20261227-27591",
+      "artist": "Κίτρινα Ποδήλατα",
+      "date": "2026-12-27",
+      "country": "GR",
+      "venue": "Κύτταρο",
+      "reason": "artist-has-no-photo"
+    },
+    {
+      "id": "podiuminfo-449754",
+      "artist": "Classic Hits",
+      "date": "2026-12-28",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-449755",
+      "artist": "Classic Hits",
+      "date": "2026-12-29",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "rocking-20261229-27644",
+      "artist": "Mechanimal",
+      "date": "2026-12-29",
+      "country": "GR",
+      "venue": "Ίλιον Plus",
+      "reason": "album-cover-rejected"
     }
   ],
   "missingOtherSamples": [
