@@ -482,7 +482,13 @@ importFile.addEventListener('change',async()=>{
     const cleanArchive=next.archive.slice(0,3000).map(normalizeEvent).filter(x=>x&&validDate(x.date));
     const cleanSaved=Object.fromEntries(Object.values(next.saved).slice(0,2000).map(fixSavedItem).filter(Boolean).map(x=>[x.event.id,x]));
     if(!confirm(`Restore ${cleanArchive.length} archived concerts and ${Object.keys(cleanSaved).length} saved shows? This will replace current data.`))return;
-    state={version:1,profile:{name:String(next.profile.name||'').slice(0,80),country:COUNTRIES.some(c=>c.code===next.profile.country)?next.profile.country:'NL',city:String(next.profile.city||'').slice(0,100),genres:Array.isArray(next.profile.genres)?next.profile.genres.filter(x=>GENRES.includes(x)).slice(0,GENRES.length):[],artists:Array.isArray(next.profile.artists)?next.profile.artists.filter(x=>typeof x==='string').slice(0,100):[],subgenres:Array.isArray(next.profile.subgenres)?next.profile.subgenres.filter(x=>typeof x==='string').slice(0,40):[]},saved:cleanSaved,archive:cleanArchive,pendingDeciding:false};persist();render();alert('Your backup is restored.');
+    const restored={version:1,profile:{name:String(next.profile.name||'').slice(0,80),country:COUNTRIES.some(c=>c.code===next.profile.country)?next.profile.country:'NL',city:String(next.profile.city||'').slice(0,100),genres:Array.isArray(next.profile.genres)?next.profile.genres.filter(x=>GENRES.includes(x)).slice(0,GENRES.length):[],artists:Array.isArray(next.profile.artists)?next.profile.artists.filter(x=>typeof x==='string').slice(0,100):[],subgenres:Array.isArray(next.profile.subgenres)?next.profile.subgenres.filter(x=>typeof x==='string').slice(0,40):[]},saved:cleanSaved,archive:cleanArchive,pendingDeciding:false};
+    // Commit the backup to storage first. If it fails, leave the current
+    // in-memory profile, saved shows and archive untouched.
+    try{localStorage.setItem(STORAGE_KEY,JSON.stringify(restored));}
+    catch{alert('Could not restore backup: your device could not save it. Your current data has not been replaced.');return;}
+    state=restored;
+    render();alert('Your backup is restored.');
   }catch(e){alert(`Could not import backup: ${e.message}`);}
 });
 
