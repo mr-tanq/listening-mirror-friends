@@ -1,11 +1,11 @@
 {
-  "catalogUpdatedAt": "2026-12-19T10:55:34.469Z",
+  "catalogUpdatedAt": "2026-12-19T11:17:46.516Z",
   "auditedFor": "2026-12-19",
   "totalPublished": 1844,
   "greekPublished": 392,
   "imageCoverage": {
-    "withImage": 1065,
-    "withoutImage": 779
+    "withImage": 1064,
+    "withoutImage": 780
   },
   "imageCoverageByCountry": {
     "GR": {
@@ -15,8 +15,8 @@
     },
     "NL": {
       "events": 1341,
-      "withImage": 707,
-      "withoutImage": 634
+      "withImage": 706,
+      "withoutImage": 635
     },
     "BE": {
       "events": 111,
@@ -44,28 +44,28 @@
       "greekEvents": 8
     },
     "fuzzclub-calendar": {
-      "events": 3,
-      "withImage": 3,
+      "events": 2,
+      "withImage": 2,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "gagarin-calendar": {
-      "events": 21,
-      "withImage": 21,
+      "events": 22,
+      "withImage": 22,
       "withoutImage": 0,
-      "greekEvents": 21
+      "greekEvents": 22
     },
     "more": {
-      "events": 271,
-      "withImage": 271,
+      "events": 272,
+      "withImage": 272,
       "withoutImage": 0,
-      "greekEvents": 271
+      "greekEvents": 272
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
       "events": 1132,
@@ -81,15 +81,15 @@
     },
     "venue-official": {
       "events": 300,
-      "withImage": 292,
-      "withoutImage": 8,
+      "withImage": 291,
+      "withoutImage": 9,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 21,
-      "withImage": 21,
+      "published": 22,
+      "withImage": 22,
       "warning": null
     },
     "floyd-calendar": {
@@ -98,8 +98,8 @@
       "warning": null
     },
     "fuzzclub-calendar": {
-      "published": 3,
-      "withImage": 3,
+      "published": 2,
+      "withImage": 2,
       "warning": null
     },
     "anclub-index": {
@@ -125,8 +125,7 @@
       "withImage": 23,
       "sources": [
         "rocking",
-        "gagarin-calendar",
-        "official"
+        "gagarin-calendar"
       ]
     },
     {
@@ -440,7 +439,7 @@
   "venueWarnings": {
     "gagarin": "",
     "floyd": "",
-    "fuzz": "",
+    "fuzz": "The operation was aborted due to timeout",
     "anclub": ""
   },
   "technopolisMusic": {

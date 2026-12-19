@@ -7924,7 +7924,7 @@
         "text": "Photo: heather-c / Wikimedia · CC BY-SA 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Otis_Gibbs_2009_(cropped).jpg"
       },
-      "checkedAt": "2026-12-19T10:53:47.350Z"
+      "checkedAt": "2026-12-19T11:15:57.425Z"
     },
     "rymden": {
       "name": "Rymden",
@@ -7936,7 +7936,7 @@
         "text": "Photo: Tore Sætre / Wikimedia · CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Rymden_Oslo_Jazzfestival_2024_(181721).jpg"
       },
-      "checkedAt": "2026-12-19T10:53:47.350Z"
+      "checkedAt": "2026-12-19T11:15:57.425Z"
     },
     "whitechapel": {
       "name": "Whitechapel",
@@ -7956,7 +7956,7 @@
         "text": "Photo: Abbi London / Wikimedia · CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Whitechapel_(c)abbilondon.jpg"
       },
-      "checkedAt": "2026-12-19T10:53:47.350Z"
+      "checkedAt": "2026-12-19T11:15:57.425Z"
     },
     "the bootleg beatles": {
       "name": "The Bootleg Beatles",
@@ -7968,7 +7968,7 @@
         "text": "Photo: TROS / Wikimedia · CC BY-SA 3.0 NL",
         "url": "https://commons.wikimedia.org/wiki/File:The_Bootleg_Beatles.jpg"
       },
-      "checkedAt": "2026-12-19T10:53:47.350Z"
+      "checkedAt": "2026-12-19T11:15:57.425Z"
     },
     "ayra starr": {
       "name": "Ayra Starr",
@@ -15147,6 +15147,51 @@
       },
       "wikidata": "Q4041247",
       "checkedAt": "2026-12-19T10:53:31.648Z"
+    },
+    "grandson": {
+      "name": "GRANDSON",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/46be123131f61e8e359c8b05248290b5/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 324922,
+      "matchedBy": "wikidata-p2722",
+      "sourceUrl": "https://www.deezer.com/artist/324922",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/324922"
+      },
+      "wikidata": "Q56274788",
+      "checkedAt": "2026-12-19T11:15:15.379Z"
+    },
+    "jpegmafia": {
+      "name": "JPEGMAFIA",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/66251bd5d137fb7270d66c407a6f96e2/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 10785056,
+      "matchedBy": "wikidata-p2722",
+      "sourceUrl": "https://www.deezer.com/artist/10785056",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/10785056"
+      },
+      "wikidata": "Q50415953",
+      "checkedAt": "2026-12-19T11:15:25.787Z"
+    },
+    "bullet for my valentine": {
+      "name": "Bullet For My Valentine",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/d674260922fbe570f53e3e4790c3895c/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 327,
+      "matchedBy": "wikidata-p2722",
+      "sourceUrl": "https://www.deezer.com/artist/327",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/327"
+      },
+      "wikidata": "Q485385",
+      "checkedAt": "2026-12-19T11:15:38.714Z"
     }
   },
   "attempted": {
@@ -16045,8 +16090,9 @@
       "reason": "album-cover-as-portrait"
     },
     "effenaar oud": {
-      "retryAfter": "2027-01-08",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "parasol nye": {
       "retryAfter": "2027-01-08",
@@ -17201,8 +17247,9 @@
       "reason": "album-cover-as-portrait"
     },
     "nye 2027": {
-      "retryAfter": "2027-01-12",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "χατζηφραγκετα": {
       "retryAfter": "2027-01-12",
@@ -17382,8 +17429,9 @@
       "urgentRetried": true
     },
     "nekrotsoulithra at klakaz": {
-      "retryAfter": "2027-01-16",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "roadburn 2027": {
       "retryAfter": "2027-01-16",
@@ -17527,7 +17575,8 @@
     },
     "μπρατιμια": {
       "retryAfter": "2027-01-18",
-      "reason": "not-found"
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "chamos": {
       "retryAfter": "2027-01-18",
@@ -17861,8 +17910,9 @@
       "reason": "album-cover-as-portrait"
     },
     "lucimonx n cheezed": {
-      "retryAfter": "2026-12-24",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "super sonic jam": {
       "retryAfter": "2026-12-24",
@@ -18088,8 +18138,9 @@
       "urgentRetried": true
     },
     "tribute to dimebag": {
-      "retryAfter": "2026-12-26",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "uv36 nye marathon": {
       "retryAfter": "2026-12-26",
@@ -18374,8 +18425,9 @@
       "reason": "album-cover-as-portrait"
     },
     "χρονια που φευγουν τραγουδια που μενουν": {
-      "retryAfter": "2026-12-30",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "ath dnb unity": {
       "retryAfter": "2026-12-30",
@@ -18442,13 +18494,10 @@
       "reason": "not-found",
       "urgentRetried": true
     },
-    "ozzy forever": {
-      "retryAfter": "2026-12-31",
-      "reason": "album-cover-as-portrait"
-    },
     "alex drakos songbook": {
-      "retryAfter": "2026-12-31",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "quad piano trio": {
       "retryAfter": "2026-12-31",
@@ -18698,8 +18747,9 @@
       "urgentRetried": true
     },
     "maidenance": {
-      "retryAfter": "2027-01-04",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "happy rockin new year": {
       "retryAfter": "2027-01-04",
@@ -19000,20 +19050,13 @@
       "urgentRetried": true
     },
     "organ ized mozart": {
-      "retryAfter": "2027-01-05",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "ρεβεγιον πρωτοχρονιας στο melissa music theater": {
       "retryAfter": "2027-01-05",
       "reason": "not-found"
-    },
-    "iceage": {
-      "retryAfter": "2027-02-04",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        1150958,
-        370262182
-      ]
     },
     "nyxtokamato": {
       "retryAfter": "2027-01-05",
@@ -19789,8 +19832,9 @@
       "urgentRetried": true
     },
     "new year s eve 2027 στο κτημα μυρωνιδη": {
-      "retryAfter": "2027-01-13",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "μουσικες του κοσμου": {
       "retryAfter": "2027-01-13",
@@ -19855,8 +19899,9 @@
       "reason": "not-found"
     },
     "παντελης αμπαζης": {
-      "retryAfter": "2027-01-15",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "paka paka live": {
       "retryAfter": "2027-01-15",
@@ -20329,6 +20374,10 @@
     "dragged into sunlight": {
       "retryAfter": "2027-01-18",
       "reason": "album-cover-as-portrait"
+    },
+    "ozzy forever vol 2": {
+      "retryAfter": "2027-01-18",
+      "reason": "not-found"
     }
   },
   "wikimediaAttempted": {
@@ -21808,11 +21857,6 @@
       "reason": "no-confirmed-musician"
     },
     "loulou x kiki music": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-01-19",
-      "reason": "no-confirmed-musician"
-    },
-    "ozzy forever": {
       "strategyVersion": 8,
       "retryAfter": "2027-01-19",
       "reason": "no-confirmed-musician"
@@ -23418,6 +23462,116 @@
       "reason": "no-confirmed-musician"
     },
     "rnb singalong": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "ozzy forever vol 2": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "automaton": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "morning soda": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "stem op een vrouw": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "de jukebox 20": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "grimner waylander vansind": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "omasta": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "lisza": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "meena cryle": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "photo-license-or-size-rejected"
+    },
+    "veering b2b kiwitz": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "cornered": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-licensed-commons-photo"
+    },
+    "disney worlds collide": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "gimme gimme gimme": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "hadra immersive": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "the legendary pink dots": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "photo-license-or-size-rejected"
+    },
+    "80s verantwoord": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "gaudi uk": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "pina": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "χατζηφραγκετα": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "magazines": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "olivia": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "utrechtse meezingerij": {
       "strategyVersion": 8,
       "retryAfter": "2027-02-02",
       "reason": "no-confirmed-musician"
