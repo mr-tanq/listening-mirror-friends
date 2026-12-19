@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T11:21:42.140Z",
-  "catalogUpdatedAt": "2026-12-19T11:17:46.516Z",
+  "generatedAt": "2026-12-19T11:29:50.916Z",
+  "catalogUpdatedAt": "2026-12-19T11:25:56.438Z",
   "auditedFor": "2026-12-19",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
     "total": 1844,
-    "eventPoster": 1063,
+    "eventPoster": 1064,
     "artistPhoto": 402,
-    "noImage": 379,
+    "noImage": 378,
     "posterWithPhotoBackup": 447
   },
   "byCountry": {
@@ -23,9 +23,9 @@
     },
     "NL": {
       "total": 1341,
-      "eventPoster": 705,
+      "eventPoster": 706,
       "artistPhoto": 332,
-      "noImage": 304,
+      "noImage": 303,
       "posterWithPhotoBackup": 369
     },
     "BE": {
@@ -37,7 +37,7 @@
     }
   },
   "missingReasons": {
-    "artist-not-found": 155,
+    "artist-not-found": 154,
     "artist-has-no-photo": 13,
     "ambiguous-artist": 96,
     "album-cover-rejected": 108,

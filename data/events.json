@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:17:46.516Z",
+  "updatedAt": "2026-12-19T11:25:56.438Z",
   "source": "podiuminfo+festivalinfo",
   "events": [
     {
@@ -13118,7 +13118,7 @@
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/BloomHuda.jpg",
       "source": "podiuminfo-agenda",
       "verification": "agenda-only",
-      "officialUrl": "https://www.paradiso.nl/programma/bloom-huda---pulsor-phase-one---a-deep-listening-session/2954657",
+      "officialUrl": "https://www.paradiso.nl/programma/bloom-huda---pulsor-phase-one---a-deep-listening-session/2947315",
       "officialMatch": {
         "venue": "paradiso",
         "confidence": 0.9,
@@ -13128,7 +13128,7 @@
       "imageSource": "venue-official-direct-link",
       "imageCredit": {
         "text": "Image: Paradiso",
-        "url": "https://www.paradiso.nl/programma/bloom-huda---pulsor-phase-one---a-deep-listening-session/2954657"
+        "url": "https://www.paradiso.nl/programma/bloom-huda---pulsor-phase-one---a-deep-listening-session/2947315"
       }
     },
     {
@@ -13369,16 +13369,20 @@
       "genre": "",
       "subgenre": "",
       "url": "https://www.paradiso.nl/programma/tuning-sessions/2947315",
-      "image": "",
-      "imageKind": "",
-      "imageSource": "",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/BloomHuda.jpg",
+      "imageKind": "event-poster",
+      "imageSource": "venue-official-direct-link",
       "source": "venue-official",
       "verification": "official-venue-page",
-      "officialUrl": "https://www.paradiso.nl/programma/tuning-sessions/2947315",
+      "officialUrl": "https://www.paradiso.nl/programma/bloom-huda---pulsor-phase-one---a-deep-listening-session/2947315",
       "officialMatch": {
         "venue": "paradiso",
         "confidence": 0.9,
         "via": "json-ld"
+      },
+      "imageCredit": {
+        "text": "Image: Paradiso",
+        "url": "https://www.paradiso.nl/programma/bloom-huda---pulsor-phase-one---a-deep-listening-session/2947315"
       }
     },
     {
@@ -39150,7 +39154,7 @@
     "officialVenueEvents": 5,
     "partnerImportedEvents": 0,
     "partnerDuplicates": 0,
-    "sameVenueDuplicatesMerged": 38,
+    "sameVenueDuplicatesMerged": 39,
     "artworkReused": 0,
     "rockingPagePosters": 0,
     "reviewedPostersApplied": 0,
@@ -39173,13 +39177,13 @@
       "podiuminfoUpdated": 0,
       "deezer": {
         "candidates": 978,
-        "requests": 13,
+        "requests": 12,
         "found": 0,
-        "notFound": 13,
+        "notFound": 12,
         "ambiguous": 0,
         "coverRejected": 0,
         "errors": 0,
-        "skipped": 965,
+        "skipped": 966,
         "urgentRetriesUsed": 12,
         "photos": 1129
       },
@@ -39194,21 +39198,21 @@
         "errors": 1
       },
       "wikimedia": {
-        "candidates": 361,
+        "candidates": 360,
         "attempted": 25,
         "found": 3,
         "noMatch": 20,
         "ambiguous": 0,
         "licenceRejected": 2,
         "errors": 0,
-        "depictsQueries": 6,
+        "depictsQueries": 7,
         "depictsFound": 0,
         "categoryQueries": 5,
         "categoryFound": 0,
         "categoryDescriptionFound": 0,
         "subcategoryQueries": 6,
         "subcategoryPhotoFound": 0,
-        "linkedDeezerChecks": 6,
+        "linkedDeezerChecks": 7,
         "linkedDeezerFound": 3,
         "linkedIdentityUsed": 0,
         "linkedIdentityRejected": 0,
@@ -39244,12 +39248,12 @@
     "anClubWarning": "",
     "datesUnavailable": 0,
     "festivalIncomplete": false,
-    "genreTaggedEvents": 586,
-    "taggedArtists": 1094,
+    "genreTaggedEvents": 584,
+    "taggedArtists": 1084,
     "notes": "NL/BE: Podiuminfo agenda previews (verify original event page) and Festivalinfo. Greece: More.com and Rocking.gr public agenda plus official Gagarin 205 and Floyd iCalendar listings when accessible. Coverage is not exhaustive. All venues/dates must be verified at their source. Favorite genres are incomplete where artist metadata is missing."
   },
   "venueSources": {
-    "updatedAt": "2026-12-19T11:21:07.245Z",
+    "updatedAt": "2026-12-19T11:29:17.183Z",
     "catalogueEvents": 1844,
     "officialMatches": 671,
     "imagesPublished": 461,

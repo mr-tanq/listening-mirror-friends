@@ -8562,7 +8562,7 @@
     },
     "paradiso": {
       "access": {
-        "lastStatus": 200
+        "lastStatus": 307
       },
       "pages": {
         "https://www.paradiso.nl/programma/johnny-the-dinosaurs/2949035": {
@@ -12959,10 +12959,10 @@
           }
         },
         "https://www.paradiso.nl/programma/tuning-sessions/2947315": {
-          "checkedAt": "2026-11-10",
+          "checkedAt": "2026-12-19",
           "event": {
-            "url": "https://www.paradiso.nl/programma/tuning-sessions/2947315",
-            "title": "Tuning Sessions",
+            "url": "https://www.paradiso.nl/programma/bloom-huda---pulsor-phase-one---a-deep-listening-session/2947315",
+            "title": "Bloom & Huda – Pulsor: Phase One – A Deep Listening Session",
             "performers": [
               "PULSOR by Bloom & Huda"
             ],
@@ -14432,7 +14432,7 @@
           }
         },
         "https://www.paradiso.nl/programma/the-wailers---exodus-2027-world-tour/2960604": {
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-19",
           "event": {
             "url": "https://www.paradiso.nl/programma/the-wailers---exodus-2027-world-tour/2960604",
             "title": "The Wailers — Exodus 2027 World Tour",
@@ -14445,7 +14445,9 @@
             "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/The-Wailers-2027-approved-credit-Anderson-English-1796635470.jpg",
             "cancelled": false,
             "via": "json-ld"
-          }
+          },
+          "goneChecks": 1,
+          "goneCheckedOn": "2026-12-19"
         },
         "https://www.paradiso.nl/programma/paul-heaton/2959871": {
           "checkedAt": "2026-12-14",

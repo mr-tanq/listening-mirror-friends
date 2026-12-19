@@ -7924,7 +7924,7 @@
         "text": "Photo: heather-c / Wikimedia · CC BY-SA 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Otis_Gibbs_2009_(cropped).jpg"
       },
-      "checkedAt": "2026-12-19T11:15:57.425Z"
+      "checkedAt": "2026-12-19T11:25:01.443Z"
     },
     "rymden": {
       "name": "Rymden",
@@ -7936,7 +7936,7 @@
         "text": "Photo: Tore Sætre / Wikimedia · CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Rymden_Oslo_Jazzfestival_2024_(181721).jpg"
       },
-      "checkedAt": "2026-12-19T11:15:57.425Z"
+      "checkedAt": "2026-12-19T11:25:01.443Z"
     },
     "whitechapel": {
       "name": "Whitechapel",
@@ -7956,7 +7956,7 @@
         "text": "Photo: Abbi London / Wikimedia · CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Whitechapel_(c)abbilondon.jpg"
       },
-      "checkedAt": "2026-12-19T11:15:57.425Z"
+      "checkedAt": "2026-12-19T11:25:01.443Z"
     },
     "the bootleg beatles": {
       "name": "The Bootleg Beatles",
@@ -7968,7 +7968,7 @@
         "text": "Photo: TROS / Wikimedia · CC BY-SA 3.0 NL",
         "url": "https://commons.wikimedia.org/wiki/File:The_Bootleg_Beatles.jpg"
       },
-      "checkedAt": "2026-12-19T11:15:57.425Z"
+      "checkedAt": "2026-12-19T11:25:01.443Z"
     },
     "ayra starr": {
       "name": "Ayra Starr",
@@ -15161,7 +15161,7 @@
         "url": "https://www.deezer.com/artist/324922"
       },
       "wikidata": "Q56274788",
-      "checkedAt": "2026-12-19T11:15:15.379Z"
+      "checkedAt": "2026-12-19T11:24:16.496Z"
     },
     "jpegmafia": {
       "name": "JPEGMAFIA",
@@ -15176,7 +15176,7 @@
         "url": "https://www.deezer.com/artist/10785056"
       },
       "wikidata": "Q50415953",
-      "checkedAt": "2026-12-19T11:15:25.787Z"
+      "checkedAt": "2026-12-19T11:24:27.017Z"
     },
     "bullet for my valentine": {
       "name": "Bullet For My Valentine",
@@ -15191,7 +15191,7 @@
         "url": "https://www.deezer.com/artist/327"
       },
       "wikidata": "Q485385",
-      "checkedAt": "2026-12-19T11:15:38.714Z"
+      "checkedAt": "2026-12-19T11:24:39.928Z"
     }
   },
   "attempted": {
@@ -23466,11 +23466,6 @@
       "retryAfter": "2027-02-02",
       "reason": "no-confirmed-musician"
     },
-    "ozzy forever vol 2": {
-      "strategyVersion": 8,
-      "retryAfter": "2027-02-02",
-      "reason": "no-confirmed-musician"
-    },
     "automaton": {
       "strategyVersion": 8,
       "retryAfter": "2027-02-02",
@@ -23575,6 +23570,11 @@
       "strategyVersion": 8,
       "retryAfter": "2027-02-02",
       "reason": "no-confirmed-musician"
+    },
+    "gad": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-licensed-commons-photo"
     }
   },
   "audioDbAttempted": {
