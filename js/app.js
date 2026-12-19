@@ -23,14 +23,17 @@ function withArtwork(event){
   const {imageFallback:_oldFallback,imageFallbackKind:_oldKind,
    imageFallbackCredit:_oldCredit,imageAlternates:_oldAlternates,...base}=event;
   const autoPhoto=base.imageKind==='artist-photo'&&Boolean(verifiedArtistPhoto(base.image));
-  const source=autoPhoto?{...base,image:'',imageKind:'',imageCredit:undefined}:base;
+  const source=autoPhoto?{...base,image:'',imageKind:'',imageSource:'',imageCredit:undefined}:base;
   const chosen=resolveConcertImage(source,artistImages);
   const backups=resolveConcertImageBackups({...source,image:chosen.url},artistImages);
   const first=backups[0];
-  const display=chosen.url&&!source.image?{
-   ...source,image:chosen.url,imageKind:chosen.kind,
-   ...(chosen.credit?{imageCredit:chosen.credit}:{})
-  }:source;
+  // The resolver can reject a non-empty legacy URL (e.g. an empty
+  // provider thumbnail). Apply its decision, not just missing-image fixes,
+  // and never retain the rejected picture's attribution.
+  const display=source.image&&chosen.url===source.image?source:{
+   ...source,image:chosen.url,imageKind:chosen.url?chosen.kind:'',
+   imageSource:'',imageCredit:chosen.credit
+  };
   return {...display,
    ...(first?{imageFallback:first.url,imageFallbackKind:first.kind,
     ...(first.credit?{imageFallbackCredit:first.credit}:{})}:{}),
@@ -116,8 +119,16 @@ function refreshSavedArtwork(events){
     const saved=entry.event;
     const live=byId.get(saved.id)||events.find(e=>e.country===saved.country&&e.date===saved.date&&
       norm(e.artist)===norm(saved.artist)&&cityKey(e.city)===cityKey(saved.city));
-    if(live?.image&&live.image!==saved.image){
-      entry.event={...saved,image:live.image};
+    if(!live?.image)continue;
+    // Image metadata belongs to the URL, not to the saved concert. Refresh
+    // it together (including corrected credits for an unchanged URL).
+    const artwork={image:live.image,imageKind:live.imageKind||'',
+      imageSource:live.imageSource||'',imageCredit:live.imageCredit};
+    if(artwork.image!==saved.image||artwork.imageKind!==(saved.imageKind||'')||
+      artwork.imageSource!==(saved.imageSource||'')||
+      artwork.imageCredit?.text!==saved.imageCredit?.text||
+      artwork.imageCredit?.url!==saved.imageCredit?.url){
+      entry.event={...saved,...artwork};
       changed=true;
     }
   }
