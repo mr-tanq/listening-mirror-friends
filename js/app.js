@@ -12,7 +12,7 @@ const app = document.querySelector('#app');
 const dialogRoot = document.querySelector('#dialog-root');
 const importFile = document.querySelector('#import-file');
 let state = loadState();
-let catalog = { events: [], updatedAt: null, coverage: null, source: 'podiuminfo+festivalinfo', error: '' };
+let catalog = { events: [], loaded: false, updatedAt: null, coverage: null, source: 'podiuminfo+festivalinfo', error: '' };
 let artistTags = {artists:{}};
 let artistImages = {version:1,artists:{}};
 function withArtwork(event){
@@ -230,13 +230,21 @@ function renderTonightList(){
     const queue=deckOrder.map(id=>byId.get(id)).filter(Boolean)
       .filter(x=>!searchText.trim()||norm([x.event.artist,x.event.city,x.event.venue,x.suggestionReason].join(' ')).includes(norm(searchText)));
     if(!queue.length){
+      if(!items.length&&catalog.error){
+        root.append(empty('Concert catalogue unavailable.','Recommendations cannot be refreshed right now. Manual concerts and saved shows still work.'));
+        return;
+      }
+      if(!items.length&&!catalog.loaded){
+        root.append(empty('Loading concert catalogue…','Your recommendations will use the shared catalogue once it loads.'));
+        return;
+      }
       const preferred=cityKey(state.profile?.city||'');
       const message=!items.length&&preferred?`No ${cityScope==='local'?'local':'outside-city'} Deciding recommendations yet. Switch the city filter or browse All shows.`:items.length?'No Deciding card matches your search. Clear the search to see your other concerts.'
         :state.pendingDeciding?'Preparing your first matches from your music taste…'
-        :'You have reviewed all your current recommendations. All shows can reveal more events, and passing on a show keeps it in Set aside.';
-      root.append(empty(items.length?'No matching card.':'All caught up.',message,
+        :'No more recommendations from the current catalogue. All shows can reveal more events, and passing on a show keeps it in Set aside.';
+      root.append(empty(items.length?'No matching card.':'No current recommendations.',message,
         ()=>{if(items.length){searchText='';render();}
-          else{replenishDeciding();render();}},items.length?'Clear search':'Look for more matches'));
+          else{replenishDeciding();render();}},items.length?'Clear search':'Check current catalogue'));
       return;
     }
     const item=queue[0];
@@ -255,7 +263,10 @@ function renderTonightList(){
   ].join(' ')).includes(norm(searchText)));
   if(!list.length){
     if(collection==='all'){
-      root.append(empty('No listings in this area yet.','The shared catalog may be incomplete. Try the other city filter or check the venue’s official agenda.'));
+      if(catalog.error)root.append(empty('Concert catalogue unavailable.','Try reloading, or check the venue’s official agenda.'));
+      else if(!catalog.loaded)root.append(empty('Loading concert catalogue…','Indexed shows will appear here once the catalogue loads.'));
+      else if(searchText.trim())root.append(empty('No matching listings.','Search covers the current shared catalogue only. Clear your search or try the other city filter.'));
+      else root.append(empty('No indexed listings in this area yet.','The catalogue is not exhaustive. Try the other city filter or check the venue’s official agenda.'));
     }else{
       root.append(empty(collection==='going'?'Nothing planned yet.':'Nothing set aside yet.',
         'Use Deciding to find and choose live shows, or add a concert manually.',
@@ -278,16 +289,36 @@ function renderTonight(){
   const actions=el('div','actions');actions.append(button('+ Add concert','button primary',openConcertDialog),button('Edit my taste','button',()=>openProfileDialog(false)),button('Redo music setup','button ghost',startGuidedSetup));
   const info=el('div','notice');
   const desc=el('span');
-  if(catalog.error){info.classList.add('error');desc.textContent=`Concert feed unavailable: ${catalog.error}`;}
-  else if(catalog.updatedAt){
+  if(catalog.error){info.classList.add('error');desc.textContent='Concert catalogue unavailable · Try reloading · Manual concerts still work.';}
+  else if(!catalog.loaded)desc.textContent='Loading shared concert catalogue… · Manual concerts work now.';
+  else{
     const country=state.profile?.country||'';
-    const totalInCountry=catalog.events.filter(e=>e.country===country&&e.date>=dateToday()).length;
+    const today=dateToday();
+    const upcoming=catalog.events.filter(e=>e.date>=today);
+    const totalInCountry=upcoming.filter(e=>e.country===country).length;
     const name=COUNTRIES.find(c=>c.code===country)?.name||country;
-    desc.textContent=`Live catalogue · ${name}: ${totalInCountry.toLocaleString()} listed events · ${catalog.events.length.toLocaleString()} total · updated ${new Date(catalog.updatedAt).toLocaleDateString('en-GB')}`;
-    if(country==='GR'&&catalog.coverage?.greeceFeedError&&!totalInCountry)
-      desc.textContent+=' · Greek source temporarily unavailable';
+    const parts=['Shared catalogue',`${name}: ${totalInCountry.toLocaleString('en-GB')} upcoming indexed events`,`${upcoming.length.toLocaleString('en-GB')} total upcoming`];
+    const published=typeof catalog.updatedAt==='string'?Date.parse(catalog.updatedAt):NaN;
+    const age=Date.now()-published;
+    if(Number.isFinite(published)&&age>=0){
+      parts.push('Main feed published '+new Date(published).toLocaleString('en-GB',{dateStyle:'short',timeStyle:'short'}));
+      // The feed is scheduled daily; allow a missed run before flagging age.
+      if(age>48*60*60*1000)parts.push('Catalogue may be stale');
+    }else parts.push('Publication time unknown');
+    const coverage=catalog.coverage;
+    if(!coverage||typeof coverage!=='object')parts.push('Source status not reported');
+    else if(country==='GR'){
+      if(['greeceFeedError','rockingWarning','gagarinWarning','floydWarning','fuzzWarning','anClubWarning'].some(key=>coverage[key]))
+        parts.push('Greek source coverage incomplete');
+    }else if(country==='NL'||country==='BE'){
+      if(Number.isInteger(coverage.datesUnavailable)&&coverage.datesUnavailable>0)
+        parts.push(`${coverage.datesUnavailable} agenda dates unavailable`);
+      if(coverage.festivalIncomplete===true)parts.push('Festival coverage unconfirmed');
+    }
+    if(!['NL','BE','GR'].includes(country))parts.push('Regular coverage focuses on NL, BE and GR');
+    parts.push('Not exhaustive · Not a live artist search');
+    desc.textContent=parts.join(' · ');
   }
-  else desc.textContent='Public event catalog not updated yet · Manual concerts work now';
   info.append(desc);app.append(info);
   const filter=el('div','filters');const tabs=el('div','segments');const cs=counts();
   for(const [key,title] of [['deciding','Deciding'],['all','All shows'],['going','Going'],['passed','Set aside']]){
@@ -549,7 +580,7 @@ async function fetchCatalog(){
         allEvents=applyVerifiedOfficialArtwork(allEvents,fixes).events;
       }
     }catch(error){console.warn('Reviewed official event artwork unavailable',error);}
-    catalog={events:allEvents.map(withArtwork),updatedAt:data.updatedAt||null,source:data.source||'unknown',coverage:data.coverage||null,error:''};
+    catalog={events:allEvents.map(withArtwork),loaded:true,updatedAt:data.updatedAt||null,source:data.source||'unknown',coverage:data.coverage||null,error:''};
     refreshSavedArtwork(catalog.events);
     fillInitialDeciding();
   }catch(e){catalog.error=e.message||'Could not load';}render();
