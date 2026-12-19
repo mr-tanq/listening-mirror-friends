@@ -1091,6 +1091,25 @@
       "spotifyId": "2hwy5DELim1AxB1sHPqn4y",
       "deezerId": 12268180,
       "checkedAt": "2026-12-03T05:16:35.703Z"
+    },
+    "a fever": {
+      "name": "A*Fever",
+      "mbid": "cd793cff-1163-470a-82e8-7483ef2591ab",
+      "mbName": "A*Fever",
+      "country": "",
+      "disambiguation": "The Ultimate ABBA Tribute band",
+      "matchedBy": "unique-name",
+      "homepage": "https://www.a-fever.nl/",
+      "checkedAt": "2026-12-19T10:53:00.527Z"
+    },
+    "beach boys best": {
+      "name": "Beach Boys' Best",
+      "mbid": "0e170069-7d66-4957-9c5c-dd076f17fe87",
+      "mbName": "Beach Boys' Best",
+      "country": "NL",
+      "matchedBy": "unique-name",
+      "homepage": "https://www.beachboysbest.nl/",
+      "checkedAt": "2026-12-19T10:53:02.372Z"
     }
   },
   "attempted": {
@@ -1193,6 +1212,22 @@
     "rhythm brunch": {
       "retryAfter": "2027-01-18",
       "reason": "not-found"
+    },
+    "a fever": {
+      "retryAfter": "2027-02-02",
+      "reason": "identified-without-free-photo"
+    },
+    "beach boys best": {
+      "retryAfter": "2027-02-02",
+      "reason": "identified-without-free-photo"
+    },
+    "christmas sing a long band": {
+      "retryAfter": "2027-01-18",
+      "reason": "not-found"
+    },
+    "finale grote prijs van dordt": {
+      "retryAfter": "2026-12-21",
+      "reason": "HTTP 503"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:21:31.279Z",
+  "generatedAt": "2026-12-19T10:58:56.550Z",
   "note": "Official artwork matched to catalogue concerts. Images can be direct-linked from validated official public event pages without rehosting when imageUse is direct-link. Explicitly permitted assets remain separately supported; pending and denied do not publish.",
   "candidates": [
     {
@@ -1606,15 +1606,6 @@
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/extince-30-jaar-spraakwater-30-01-27/",
       "image": "https://patronaat.nl/app/uploads/2026/08/Extince-persfoto-scaled-e1788523886454.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "venue-patronaat-2027-01-30-miki-matt-hill-all-night",
-      "venue": "patronaat",
-      "eventUrl": "https://patronaat.nl/event/miki-matt-hill-all-night-30-01-27/",
-      "image": "https://patronaat.nl/app/uploads/2026/12/A042083B-D33B-4BFF-BF0D-9BCFDBB30C90-1024x384.png",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -3837,6 +3828,15 @@
       "displayMode": "direct-link"
     },
     {
+      "eventId": "venue-doornroosje-2027-03-13-froday",
+      "venue": "doornroosje",
+      "eventUrl": "https://www.doornroosje.nl/event/froday-28/",
+      "image": "https://www.doornroosje.nl/app/uploads/2026/12/Prancheta-2-576x1024.png",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
       "eventId": "podiuminfo-499376",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/marianne-beaulieu/2930613",
@@ -4687,6 +4687,15 @@
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/ocie-elliott/2947626",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/ocie-elliot-750x350.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-effenaar-2027-04-01-pales",
+      "venue": "effenaar",
+      "eventUrl": "https://www.effenaar.nl/agenda/pales",
+      "image": "https://d12y285rxlbnxt.cloudfront.net/2026-12/Pales%20%E2%80%93%201920x1080%20Website.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -6001,6 +6010,24 @@
       "venue": "effenaar",
       "eventUrl": "https://www.effenaar.nl/agenda/wildman-drum-beeker",
       "image": "https://d12y285rxlbnxt.cloudfront.net/styles/1400w/s3/2026-12/Wildman%20%2B%20DRUM%26BEEKER%20%E2%80%93%20Square%20afbeelding%20only.jpg?itok=nhqcGXZx",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-doornroosje-2027-05-18-dragged-into-sunlight-mizmor-this-gift-is-a-curse",
+      "venue": "doornroosje",
+      "eventUrl": "https://www.doornroosje.nl/event/dragged-into-sunlight/",
+      "image": "https://www.doornroosje.nl/app/uploads/2026/10/Dragged-Into-Sunlight-1200x630.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-patronaat-2027-05-18-groundation",
+      "venue": "patronaat",
+      "eventUrl": "https://patronaat.nl/event/groundation-a-tribute-to-bob-marley-18-05-27/",
+      "image": "https://patronaat.nl/app/uploads/2026/10/Groundation-Shoot-2024-4-%C2%A9Eyeree-scaled.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"

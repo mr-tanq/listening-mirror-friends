@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T02:22:04.431Z",
-  "catalogUpdatedAt": "2026-12-19T02:18:09.508Z",
+  "generatedAt": "2026-12-19T10:59:29.212Z",
+  "catalogUpdatedAt": "2026-12-19T10:55:34.469Z",
   "auditedFor": "2026-12-19",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
     "total": 1844,
-    "eventPoster": 1065,
+    "eventPoster": 1064,
     "artistPhoto": 400,
-    "noImage": 379,
+    "noImage": 380,
     "posterWithPhotoBackup": 446
   },
   "byCountry": {
@@ -23,9 +23,9 @@
     },
     "NL": {
       "total": 1341,
-      "eventPoster": 707,
+      "eventPoster": 706,
       "artistPhoto": 330,
-      "noImage": 304,
+      "noImage": 305,
       "posterWithPhotoBackup": 369
     },
     "BE": {
@@ -37,7 +37,7 @@
     }
   },
   "missingReasons": {
-    "artist-not-found": 154,
+    "artist-not-found": 155,
     "artist-has-no-photo": 13,
     "ambiguous-artist": 97,
     "album-cover-rejected": 108,
@@ -47,13 +47,13 @@
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1124,
+      "deezer": 1125,
       "manual-pin": 4
     },
     "theAudioDB": {
-      "attempted": 13,
+      "attempted": 15,
       "failuresByReason": {
-        "artist-not-in-provider": 11,
+        "artist-not-in-provider": 13,
         "missing-or-ambiguous-artist": 2
       }
     }

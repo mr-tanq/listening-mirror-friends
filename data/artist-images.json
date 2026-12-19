@@ -7924,7 +7924,7 @@
         "text": "Photo: heather-c / Wikimedia · CC BY-SA 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Otis_Gibbs_2009_(cropped).jpg"
       },
-      "checkedAt": "2026-12-19T02:15:37.263Z"
+      "checkedAt": "2026-12-19T10:53:47.350Z"
     },
     "rymden": {
       "name": "Rymden",
@@ -7936,7 +7936,7 @@
         "text": "Photo: Tore Sætre / Wikimedia · CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Rymden_Oslo_Jazzfestival_2024_(181721).jpg"
       },
-      "checkedAt": "2026-12-19T02:15:37.263Z"
+      "checkedAt": "2026-12-19T10:53:47.350Z"
     },
     "whitechapel": {
       "name": "Whitechapel",
@@ -7956,7 +7956,7 @@
         "text": "Photo: Abbi London / Wikimedia · CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Whitechapel_(c)abbilondon.jpg"
       },
-      "checkedAt": "2026-12-19T02:15:37.263Z"
+      "checkedAt": "2026-12-19T10:53:47.350Z"
     },
     "the bootleg beatles": {
       "name": "The Bootleg Beatles",
@@ -7968,7 +7968,7 @@
         "text": "Photo: TROS / Wikimedia · CC BY-SA 3.0 NL",
         "url": "https://commons.wikimedia.org/wiki/File:The_Bootleg_Beatles.jpg"
       },
-      "checkedAt": "2026-12-19T02:15:37.263Z"
+      "checkedAt": "2026-12-19T10:53:47.350Z"
     },
     "ayra starr": {
       "name": "Ayra Starr",
@@ -15132,6 +15132,21 @@
       },
       "wikidata": "Q535853",
       "checkedAt": "2026-12-19T02:15:12.357Z"
+    },
+    "iceage": {
+      "name": "Iceage",
+      "source": "deezer",
+      "kind": "artist-photo",
+      "image": "https://cdn-images.dzcdn.net/images/artist/832dcad91834e8f206c1d31c307f521d/1000x1000-000000-80-0-0.jpg",
+      "deezerId": 1150958,
+      "matchedBy": "wikidata-p2722",
+      "sourceUrl": "https://www.deezer.com/artist/1150958",
+      "credit": {
+        "text": "Photo via Deezer",
+        "url": "https://www.deezer.com/artist/1150958"
+      },
+      "wikidata": "Q4041247",
+      "checkedAt": "2026-12-19T10:53:31.648Z"
     }
   },
   "attempted": {
@@ -16012,12 +16027,14 @@
       "urgentRetried": true
     },
     "het amsterdams ballongezelschap": {
-      "retryAfter": "2027-01-08",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "γιωργος περρης": {
-      "retryAfter": "2027-01-08",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "black bottle riot": {
       "retryAfter": "2027-01-08",
@@ -17274,15 +17291,6 @@
       "retryAfter": "2027-01-15",
       "reason": "not-found"
     },
-    "the bronx": {
-      "retryAfter": "2027-01-14",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        9192,
-        144269122,
-        373929661
-      ]
-    },
     "dyde": {
       "retryAfter": "2027-01-15",
       "reason": "album-cover-as-portrait"
@@ -17430,7 +17438,8 @@
     },
     "dalkance live θεσσαλονικη μικρη σκηνη": {
       "retryAfter": "2027-01-18",
-      "reason": "not-found"
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "pina xl": {
       "retryAfter": "2027-01-18",
@@ -17444,24 +17453,12 @@
       "retryAfter": "2027-01-18",
       "reason": "not-found"
     },
-    "nthng live": {
-      "retryAfter": "2027-01-18",
-      "reason": "not-found"
-    },
     "jonah yano": {
       "retryAfter": "2027-01-17",
       "reason": "ambiguous-same-name",
       "deezerCandidates": [
         264059381,
         12453142
-      ]
-    },
-    "nthng": {
-      "retryAfter": "2027-01-17",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        10389398,
-        419326642
       ]
     },
     "inner i": {
@@ -19284,8 +19281,9 @@
       "reason": "album-cover-as-portrait"
     },
     "χειλανθη": {
-      "retryAfter": "2027-01-08",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "voodoo groove των κωστα μπαλταζανη και μπαμπη τυροπουλου": {
       "retryAfter": "2027-01-08",
@@ -19786,8 +19784,9 @@
       "reason": "album-cover-as-portrait"
     },
     "χριστος θεσσαλονικευς μια κιθαρα μια φωνη": {
-      "retryAfter": "2027-01-13",
-      "reason": "not-found"
+      "retryAfter": "2027-01-18",
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "new year s eve 2027 στο κτημα μυρωνιδη": {
       "retryAfter": "2027-01-13",
@@ -20194,43 +20193,42 @@
     },
     "emma shapplin christmas concert": {
       "retryAfter": "2027-01-18",
-      "reason": "not-found"
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "horacio": {
       "retryAfter": "2027-01-18",
-      "reason": "not-found"
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "μουσικη στη γειτονια": {
       "retryAfter": "2027-01-18",
-      "reason": "not-found"
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "dieversparty christmas edition 25 12": {
       "retryAfter": "2027-01-18",
-      "reason": "not-found"
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "σολ διαιτα": {
       "retryAfter": "2027-01-18",
-      "reason": "not-found"
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "dievers party": {
       "retryAfter": "2027-01-18",
-      "reason": "not-found"
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "dollyfesto": {
       "retryAfter": "2027-01-18",
-      "reason": "not-found"
+      "reason": "not-found",
+      "urgentRetried": true
     },
     "nye at skyfall w": {
       "retryAfter": "2027-01-18",
       "reason": "not-found"
-    },
-    "adult": {
-      "retryAfter": "2027-02-17",
-      "reason": "ambiguous-same-name",
-      "deezerCandidates": [
-        7371,
-        8619816
-      ]
     },
     "δημητρης τσακας τριο": {
       "retryAfter": "2027-01-18",
@@ -20303,6 +20301,34 @@
     "σταυρος ξαρχακος": {
       "retryAfter": "2027-01-18",
       "reason": "not-found"
+    },
+    "froday": {
+      "retryAfter": "2027-01-18",
+      "reason": "not-found"
+    },
+    "pales": {
+      "retryAfter": "2027-02-17",
+      "reason": "ambiguous-same-name",
+      "deezerCandidates": [
+        139306792,
+        11508967
+      ]
+    },
+    "dragged into sunlight mizmor this gift is a curse": {
+      "retryAfter": "2027-01-18",
+      "reason": "not-found"
+    },
+    "groundation": {
+      "retryAfter": "2027-02-17",
+      "reason": "ambiguous-same-name",
+      "deezerCandidates": [
+        2322,
+        110773202
+      ]
+    },
+    "dragged into sunlight": {
+      "retryAfter": "2027-01-18",
+      "reason": "album-cover-as-portrait"
     }
   },
   "wikimediaAttempted": {
@@ -23275,6 +23301,126 @@
       "strategyVersion": 8,
       "retryAfter": "2027-02-02",
       "reason": "no-confirmed-musician"
+    },
+    "rory gallgher": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "sirius": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-03-19",
+      "reason": "ambiguous-musical-identity"
+    },
+    "altego": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "αν θα μπορουσε τον κοσμο θα αλλαζε": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "niels": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "100 year metropolis": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "d angelo celebration": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "jacques janvier": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "treasure": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "photo-license-or-size-rejected"
+    },
+    "greek turkish panigiri": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "haxenzijrkell": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "no entry": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-licensed-commons-photo"
+    },
+    "wacken open air metal battle voorronde zuid holland": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "heads will roll": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "reinkaos dissection tribute": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "εισβολεας friends": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "cervus": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "groza": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "humpty dumpty records 20 ans": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "fpqxl valentine special": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "mooi wark": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "photo-license-or-size-rejected"
+    },
+    "reinkaos": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "ραμμενος ασσος": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
+    },
+    "rnb singalong": {
+      "strategyVersion": 8,
+      "retryAfter": "2027-02-02",
+      "reason": "no-confirmed-musician"
     }
   },
   "audioDbAttempted": {
@@ -23330,6 +23476,14 @@
     },
     "mono": {
       "retryAfter": "2027-02-08",
+      "reason": "artist-not-in-provider"
+    },
+    "a fever": {
+      "retryAfter": "2027-03-19",
+      "reason": "artist-not-in-provider"
+    },
+    "beach boys best": {
+      "retryAfter": "2027-03-19",
       "reason": "artist-not-in-provider"
     }
   }

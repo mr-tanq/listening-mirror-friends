@@ -1,11 +1,11 @@
 {
-  "catalogUpdatedAt": "2026-12-19T02:18:09.508Z",
+  "catalogUpdatedAt": "2026-12-19T10:55:34.469Z",
   "auditedFor": "2026-12-19",
   "totalPublished": 1844,
   "greekPublished": 392,
   "imageCoverage": {
-    "withImage": 1062,
-    "withoutImage": 782
+    "withImage": 1065,
+    "withoutImage": 779
   },
   "imageCoverageByCountry": {
     "GR": {
@@ -15,8 +15,8 @@
     },
     "NL": {
       "events": 1341,
-      "withImage": 704,
-      "withoutImage": 637
+      "withImage": 707,
+      "withoutImage": 634
     },
     "BE": {
       "events": 111,
@@ -50,10 +50,10 @@
       "greekEvents": 3
     },
     "gagarin-calendar": {
-      "events": 22,
-      "withImage": 22,
+      "events": 21,
+      "withImage": 21,
       "withoutImage": 0,
-      "greekEvents": 22
+      "greekEvents": 21
     },
     "more": {
       "events": 271,
@@ -62,15 +62,15 @@
       "greekEvents": 271
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
       "events": 1132,
-      "withImage": 418,
-      "withoutImage": 714,
+      "withImage": 421,
+      "withoutImage": 711,
       "greekEvents": 0
     },
     "rocking": {
@@ -88,8 +88,8 @@
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 22,
-      "withImage": 22,
+      "published": 21,
+      "withImage": 21,
       "warning": null
     },
     "floyd-calendar": {
@@ -125,7 +125,8 @@
       "withImage": 23,
       "sources": [
         "rocking",
-        "gagarin-calendar"
+        "gagarin-calendar",
+        "official"
       ]
     },
     {
