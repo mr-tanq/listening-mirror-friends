@@ -1,54 +1,53 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T11:36:45.563Z",
-  "catalogUpdatedAt": "2026-12-18T11:32:51.329Z",
-  "auditedFor": "2026-12-18",
+  "generatedAt": "2026-12-19T02:22:04.431Z",
+  "catalogUpdatedAt": "2026-12-19T02:18:09.508Z",
+  "auditedFor": "2026-12-19",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1880,
-    "eventPoster": 1088,
-    "artistPhoto": 404,
-    "noImage": 388,
-    "posterWithPhotoBackup": 452
+    "total": 1844,
+    "eventPoster": 1065,
+    "artistPhoto": 400,
+    "noImage": 379,
+    "posterWithPhotoBackup": 446
   },
   "byCountry": {
     "GR": {
-      "total": 409,
-      "eventPoster": 364,
+      "total": 392,
+      "eventPoster": 347,
       "artistPhoto": 16,
       "noImage": 29,
-      "posterWithPhotoBackup": 75
+      "posterWithPhotoBackup": 70
     },
     "NL": {
-      "total": 1359,
-      "eventPoster": 713,
-      "artistPhoto": 334,
-      "noImage": 312,
-      "posterWithPhotoBackup": 370
+      "total": 1341,
+      "eventPoster": 707,
+      "artistPhoto": 330,
+      "noImage": 304,
+      "posterWithPhotoBackup": 369
     },
     "BE": {
-      "total": 112,
+      "total": 111,
       "eventPoster": 11,
       "artistPhoto": 54,
-      "noImage": 47,
+      "noImage": 46,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "artist-not-found": 151,
-    "ambiguous-artist": 95,
-    "album-cover-rejected": 106,
-    "provider-error-backoff": 2,
+    "artist-not-found": 154,
     "artist-has-no-photo": 13,
-    "not-in-artist-cache": 16,
-    "no-headliner": 1,
-    "lookup-expired": 4
+    "ambiguous-artist": 97,
+    "album-cover-rejected": 108,
+    "not-in-artist-cache": 5,
+    "provider-error-backoff": 1,
+    "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1115,
+      "deezer": 1124,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -59,96 +58,8 @@
       }
     }
   },
-  "missingNext14Days": 44,
+  "missingNext14Days": 37,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-488848",
-      "artist": "Bar Hollandia: Mart Hoogkamer, Django Wagner e.a.",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "Effenaar",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-494473",
-      "artist": "Club Le Bon",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-476754",
-      "artist": "Hidden Xmas Deluxe 2026",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-498364",
-      "artist": "HUTCAFE_ORG#24: All Male Videoshop",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "Hall Of Fame",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-489641",
-      "artist": "Jack",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "Annabel",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-506631",
-      "artist": "Lunchconcert Jazz",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-496981",
-      "artist": "MARCH",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "dB's",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-465109",
-      "artist": "Nationaal Jeugd Jazz Orkest – Opus Kaleidoskopus",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "podiuminfo-504214",
-      "artist": "No Screaming At Pigeons",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "Vera",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-505284",
-      "artist": "Rabo Open Winter Stage",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-508102",
-      "artist": "TrapLab Radio",
-      "date": "2026-12-18",
-      "country": "NL",
-      "venue": "Grenswerk",
-      "reason": "provider-error-backoff"
-    },
     {
       "id": "podiuminfo-451603",
       "artist": "A*Fever - The Ultimate ABBA Tribute",
@@ -380,9 +291,31 @@
       "country": "GR",
       "venue": "Ίλιον Plus",
       "reason": "album-cover-rejected"
-    }
-  ],
-  "missingOtherSamples": [
+    },
+    {
+      "id": "podiuminfo-449756",
+      "artist": "Classic Hits",
+      "date": "2026-12-30",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-505468",
+      "artist": "Onveilig Gevoel",
+      "date": "2026-12-30",
+      "country": "NL",
+      "venue": "Willemeen",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-508054",
+      "artist": "Spekkedikken Live",
+      "date": "2026-12-31",
+      "country": "NL",
+      "venue": "Vera",
+      "reason": "provider-error-backoff"
+    },
     {
       "id": "podiuminfo-502210",
       "artist": "Nationaal Jeugd Fanfare Orkest",
@@ -422,7 +355,9 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-502461",
       "artist": "2027 Reset",
@@ -656,6 +591,14 @@
       "reason": "artist-has-no-photo"
     },
     {
+      "id": "podiuminfo-508200",
+      "artist": "JARO",
+      "date": "2027-01-15",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "ambiguous-artist"
+    },
+    {
       "id": "podiuminfo-502959",
       "artist": "KELLAR",
       "date": "2027-01-15",
@@ -702,6 +645,38 @@
       "country": "NL",
       "venue": "Willemeen",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-504115",
+      "artist": "Rhythm & Brunch - Annabel x Sabajo",
+      "date": "2027-01-16",
+      "country": "NL",
+      "venue": "Annabel",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-455736",
+      "artist": "Smells Like Nirvana",
+      "date": "2027-01-16",
+      "country": "NL",
+      "venue": "Melkweg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-501538",
+      "artist": "Wanderwelle - A Page of Madness",
+      "date": "2027-01-16",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-453763",
+      "artist": "Alexandr Misko",
+      "date": "2027-01-17",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
     }
   ]
 }

@@ -1115,8 +1115,8 @@
       "reason": "identified-without-free-photo"
     },
     "the dutch queen": {
-      "retryAfter": "2026-12-06",
-      "reason": "not-found"
+      "retryAfter": "2026-12-21",
+      "reason": "HTTP 503"
     },
     "acindc": {
       "retryAfter": "2026-12-21",
@@ -1190,25 +1190,9 @@
       "retryAfter": "2026-12-18",
       "reason": "HTTP 500"
     },
-    "club le bon": {
-      "retryAfter": "2026-12-18",
-      "reason": "fetch failed"
-    },
-    "hidden xmas deluxe 2026": {
-      "retryAfter": "2027-01-15",
+    "rhythm brunch": {
+      "retryAfter": "2027-01-18",
       "reason": "not-found"
-    },
-    "hutcafe org 24": {
-      "retryAfter": "2027-01-15",
-      "reason": "not-found"
-    },
-    "jack": {
-      "retryAfter": "2026-12-18",
-      "reason": "HTTP 503"
-    },
-    "lunchconcert jazz": {
-      "retryAfter": "2026-12-19",
-      "reason": "HTTP 503"
     }
   }
 }

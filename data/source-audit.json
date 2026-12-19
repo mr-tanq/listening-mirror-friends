@@ -1,27 +1,27 @@
 {
-  "catalogUpdatedAt": "2026-12-18T11:32:51.329Z",
-  "auditedFor": "2026-12-18",
-  "totalPublished": 1880,
-  "greekPublished": 409,
+  "catalogUpdatedAt": "2026-12-19T02:18:09.508Z",
+  "auditedFor": "2026-12-19",
+  "totalPublished": 1844,
+  "greekPublished": 392,
   "imageCoverage": {
-    "withImage": 1086,
-    "withoutImage": 794
+    "withImage": 1062,
+    "withoutImage": 782
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 409,
-      "withImage": 364,
+      "events": 392,
+      "withImage": 347,
       "withoutImage": 45
     },
     "NL": {
-      "events": 1359,
-      "withImage": 711,
-      "withoutImage": 648
+      "events": 1341,
+      "withImage": 704,
+      "withoutImage": 637
     },
     "BE": {
-      "events": 112,
+      "events": 111,
       "withImage": 11,
-      "withoutImage": 101
+      "withoutImage": 100
     }
   },
   "sources": {
@@ -38,39 +38,39 @@
       "greekEvents": 0
     },
     "floyd-calendar": {
-      "events": 9,
-      "withImage": 9,
+      "events": 8,
+      "withImage": 8,
       "withoutImage": 0,
-      "greekEvents": 9
+      "greekEvents": 8
     },
     "fuzzclub-calendar": {
-      "events": 4,
-      "withImage": 4,
-      "withoutImage": 0,
-      "greekEvents": 4
-    },
-    "gagarin-calendar": {
-      "events": 12,
-      "withImage": 12,
-      "withoutImage": 0,
-      "greekEvents": 12
-    },
-    "more": {
-      "events": 295,
-      "withImage": 295,
-      "withoutImage": 0,
-      "greekEvents": 295
-    },
-    "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 3,
+      "withImage": 3,
       "withoutImage": 0,
       "greekEvents": 3
     },
+    "gagarin-calendar": {
+      "events": 22,
+      "withImage": 22,
+      "withoutImage": 0,
+      "greekEvents": 22
+    },
+    "more": {
+      "events": 271,
+      "withImage": 271,
+      "withoutImage": 0,
+      "greekEvents": 271
+    },
+    "official": {
+      "events": 5,
+      "withImage": 5,
+      "withoutImage": 0,
+      "greekEvents": 2
+    },
     "podiuminfo-agenda": {
-      "events": 1147,
-      "withImage": 421,
-      "withoutImage": 726,
+      "events": 1132,
+      "withImage": 418,
+      "withoutImage": 714,
       "greekEvents": 0
     },
     "rocking": {
@@ -80,26 +80,26 @@
       "greekEvents": 50
     },
     "venue-official": {
-      "events": 304,
-      "withImage": 296,
+      "events": 300,
+      "withImage": 292,
       "withoutImage": 8,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 12,
-      "withImage": 12,
+      "published": 22,
+      "withImage": 22,
       "warning": null
     },
     "floyd-calendar": {
-      "published": 9,
-      "withImage": 9,
+      "published": 8,
+      "withImage": 8,
       "warning": null
     },
     "fuzzclub-calendar": {
-      "published": 4,
-      "withImage": 4,
+      "published": 3,
+      "withImage": 3,
       "warning": null
     },
     "anclub-index": {
@@ -120,21 +120,20 @@
       ]
     },
     {
-      "name": "ΙΛΙΟΝ Plus",
-      "events": 17,
-      "withImage": 17,
+      "name": "Gagarin 205",
+      "events": 25,
+      "withImage": 23,
       "sources": [
-        "more"
+        "rocking",
+        "gagarin-calendar"
       ]
     },
     {
-      "name": "Gagarin 205",
+      "name": "ΙΛΙΟΝ Plus",
       "events": 16,
-      "withImage": 14,
+      "withImage": 16,
       "sources": [
-        "rocking",
-        "gagarin-calendar",
-        "official"
+        "more"
       ]
     },
     {
@@ -147,14 +146,6 @@
     },
     {
       "name": "Kyttaro Live",
-      "events": 15,
-      "withImage": 15,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "gazarte",
       "events": 14,
       "withImage": 14,
       "sources": [
@@ -162,7 +153,7 @@
       ]
     },
     {
-      "name": "Gagarin 205 Live Music Space",
+      "name": "gazarte",
       "events": 13,
       "withImage": 13,
       "sources": [
@@ -178,7 +169,7 @@
       ]
     },
     {
-      "name": "ARCH",
+      "name": "B. & M. THEOCHARAKI FOUNDATION",
       "events": 10,
       "withImage": 10,
       "sources": [
@@ -186,18 +177,17 @@
       ]
     },
     {
-      "name": "Floyd Live Music Venue",
-      "events": 10,
-      "withImage": 10,
+      "name": "AUX CLUB",
+      "events": 9,
+      "withImage": 9,
       "sources": [
-        "more",
-        "floyd-calendar"
+        "more"
       ]
     },
     {
-      "name": "B. & M. THEOCHARAKI FOUNDATION",
-      "events": 10,
-      "withImage": 10,
+      "name": "ARCH",
+      "events": 9,
+      "withImage": 9,
       "sources": [
         "more"
       ]
@@ -213,25 +203,17 @@
       ]
     },
     {
+      "name": "Floyd Live Music Venue",
+      "events": 8,
+      "withImage": 8,
+      "sources": [
+        "floyd-calendar"
+      ]
+    },
+    {
       "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
-      "events": 9,
-      "withImage": 9,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "AUX CLUB",
-      "events": 9,
-      "withImage": 9,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Μουσειο Προσφυγων",
-      "events": 7,
-      "withImage": 7,
+      "events": 8,
+      "withImage": 8,
       "sources": [
         "more"
       ]
@@ -278,14 +260,6 @@
       ]
     },
     {
-      "name": "Death Disco",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
       "events": 6,
       "withImage": 6,
@@ -302,7 +276,7 @@
       ]
     },
     {
-      "name": "Universe | S-2000",
+      "name": "Μουσειο Προσφυγων",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -310,7 +284,15 @@
       ]
     },
     {
-      "name": "Stage7",
+      "name": "gazarte - origin stage",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Death Disco",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -350,6 +332,14 @@
       ]
     },
     {
+      "name": "Stage7",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Κύτταρο",
       "events": 4,
       "withImage": 1,
@@ -358,7 +348,7 @@
       ]
     },
     {
-      "name": "gazarte - origin stage",
+      "name": "Universe | S-2000",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -374,23 +364,7 @@
       ]
     },
     {
-      "name": "Χωρος Τεχνης Ιδιομελο",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "ROHAS ATHENS LIVE STAGE",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "MIKRI SKINI - Mikri Skini",
+      "name": "Athina Live",
       "events": 3,
       "withImage": 3,
       "sources": [
@@ -399,6 +373,14 @@
     },
     {
       "name": "Κεντρο ελεγχου τηλεορασεων",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Αλσος λαιβ",
       "events": 3,
       "withImage": 3,
       "sources": [
@@ -436,17 +418,33 @@
       "sources": [
         "more"
       ]
+    },
+    {
+      "name": "Gagarin 205 Live Music Space",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Γυαλινο Μουσικο Θεατρο",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
     }
   ],
   "venueWarnings": {
-    "gagarin": "Official venue calendar is not iCalendar",
+    "gagarin": "",
     "floyd": "",
     "fuzz": "",
     "anclub": ""
   },
   "technopolisMusic": {
-    "status": "unrecognized",
-    "message": "Official page structure not recognized",
+    "status": "empty",
+    "message": "Official music category has no announced events",
     "url": "https://athens-technopolis.gr/index.php/en/component/djevents/events?cid=16"
   }
 }
