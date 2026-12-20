@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T11:29:50.916Z",
-  "catalogUpdatedAt": "2026-12-19T11:25:56.438Z",
-  "auditedFor": "2026-12-19",
+  "generatedAt": "2026-12-20T11:05:52.579Z",
+  "catalogUpdatedAt": "2026-12-20T11:01:57.568Z",
+  "auditedFor": "2026-12-20",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1844,
-    "eventPoster": 1064,
-    "artistPhoto": 402,
-    "noImage": 378,
-    "posterWithPhotoBackup": 447
+    "total": 1813,
+    "eventPoster": 1039,
+    "artistPhoto": 405,
+    "noImage": 369,
+    "posterWithPhotoBackup": 445
   },
   "byCountry": {
     "GR": {
-      "total": 392,
-      "eventPoster": 347,
+      "total": 373,
+      "eventPoster": 328,
       "artistPhoto": 16,
       "noImage": 29,
-      "posterWithPhotoBackup": 71
+      "posterWithPhotoBackup": 72
     },
     "NL": {
-      "total": 1341,
-      "eventPoster": 706,
-      "artistPhoto": 332,
-      "noImage": 303,
-      "posterWithPhotoBackup": 369
+      "total": 1329,
+      "eventPoster": 700,
+      "artistPhoto": 335,
+      "noImage": 294,
+      "posterWithPhotoBackup": 366
     },
     "BE": {
       "total": 111,
@@ -37,93 +37,28 @@
     }
   },
   "missingReasons": {
-    "artist-not-found": 154,
-    "artist-has-no-photo": 13,
-    "ambiguous-artist": 96,
-    "album-cover-rejected": 108,
+    "album-cover-rejected": 109,
+    "ambiguous-artist": 93,
+    "artist-not-found": 150,
     "not-in-artist-cache": 5,
-    "provider-error-backoff": 1,
+    "artist-has-no-photo": 11,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1128,
+      "deezer": 1143,
       "manual-pin": 4
     },
     "theAudioDB": {
-      "attempted": 15,
+      "attempted": 13,
       "failuresByReason": {
-        "artist-not-in-provider": 13,
+        "artist-not-in-provider": 11,
         "missing-or-ambiguous-artist": 2
       }
     }
   },
-  "missingNext14Days": 37,
+  "missingNext14Days": 32,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-451603",
-      "artist": "A*Fever - The Ultimate ABBA Tribute",
-      "date": "2026-12-19",
-      "country": "NL",
-      "venue": "Grenswerk",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-455406",
-      "artist": "Beach Boys' Best",
-      "date": "2026-12-19",
-      "country": "NL",
-      "venue": "Ziggo Dome",
-      "reason": "artist-has-no-photo"
-    },
-    {
-      "id": "podiuminfo-449463",
-      "artist": "Christmas Sing-a-long band",
-      "date": "2026-12-19",
-      "country": "NL",
-      "venue": "Effenaar",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-484047",
-      "artist": "Finale Grote Prijs van Dordt",
-      "date": "2026-12-19",
-      "country": "NL",
-      "venue": "Bibelot",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-499674",
-      "artist": "Grote Prijs van Dordt 2026 - Finale",
-      "date": "2026-12-19",
-      "country": "NL",
-      "venue": "Bibelot",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-499514",
-      "artist": "Marmoucha Orchestra’s Ode to the Icons",
-      "date": "2026-12-19",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-505285",
-      "artist": "Rabo Open Winter Stage",
-      "date": "2026-12-19",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-500928",
-      "artist": "Ritual – The Dutch Ghost Experience",
-      "date": "2026-12-19",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "ambiguous-artist"
-    },
     {
       "id": "podiuminfo-453066",
       "artist": "Five Dollar Shake",
@@ -314,7 +249,7 @@
       "date": "2026-12-31",
       "country": "NL",
       "venue": "Vera",
-      "reason": "provider-error-backoff"
+      "reason": "artist-not-found"
     },
     {
       "id": "podiuminfo-502210",
@@ -355,9 +290,7 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
       "id": "podiuminfo-502461",
       "artist": "2027 Reset",
@@ -381,7 +314,9 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-507384",
       "artist": "Reggae Arnhem New Years Opening",
@@ -677,6 +612,30 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-505383",
+      "artist": "Amazigh Nieuwjaar",
+      "date": "2027-01-17",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "rocking-20270117-27562",
+      "artist": "Glitter Grotesque: Let's Swing in New Orleans",
+      "date": "2027-01-17",
+      "country": "GR",
+      "venue": "Το Τρένο Στο Ρουφ",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-494935",
+      "artist": "Jelle Roozenburg's Bonsai Orchestra - Dis//connect",
+      "date": "2027-01-17",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
     }
   ]
 }

@@ -1,22 +1,22 @@
 {
-  "catalogUpdatedAt": "2026-12-19T11:25:56.438Z",
-  "auditedFor": "2026-12-19",
-  "totalPublished": 1844,
-  "greekPublished": 392,
+  "catalogUpdatedAt": "2026-12-20T11:01:57.568Z",
+  "auditedFor": "2026-12-20",
+  "totalPublished": 1813,
+  "greekPublished": 373,
   "imageCoverage": {
-    "withImage": 1064,
-    "withoutImage": 780
+    "withImage": 1037,
+    "withoutImage": 776
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 392,
-      "withImage": 347,
+      "events": 373,
+      "withImage": 328,
       "withoutImage": 45
     },
     "NL": {
-      "events": 1341,
-      "withImage": 706,
-      "withoutImage": 635
+      "events": 1329,
+      "withImage": 698,
+      "withoutImage": 631
     },
     "BE": {
       "events": 111,
@@ -44,52 +44,52 @@
       "greekEvents": 8
     },
     "fuzzclub-calendar": {
-      "events": 2,
-      "withImage": 2,
+      "events": 3,
+      "withImage": 3,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "gagarin-calendar": {
-      "events": 22,
-      "withImage": 22,
+      "events": 20,
+      "withImage": 20,
       "withoutImage": 0,
-      "greekEvents": 22
+      "greekEvents": 20
     },
     "more": {
-      "events": 272,
-      "withImage": 272,
+      "events": 255,
+      "withImage": 255,
       "withoutImage": 0,
-      "greekEvents": 272
+      "greekEvents": 255
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1132,
-      "withImage": 421,
-      "withoutImage": 711,
+      "events": 1124,
+      "withImage": 416,
+      "withoutImage": 708,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 50,
-      "withImage": 6,
+      "events": 48,
+      "withImage": 4,
       "withoutImage": 44,
-      "greekEvents": 50
+      "greekEvents": 48
     },
     "venue-official": {
-      "events": 300,
-      "withImage": 291,
-      "withoutImage": 9,
+      "events": 296,
+      "withImage": 288,
+      "withoutImage": 8,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 22,
-      "withImage": 22,
+      "published": 20,
+      "withImage": 20,
       "warning": null
     },
     "floyd-calendar": {
@@ -98,8 +98,8 @@
       "warning": null
     },
     "fuzzclub-calendar": {
-      "published": 2,
-      "withImage": 2,
+      "published": 3,
+      "withImage": 3,
       "warning": null
     },
     "anclub-index": {
@@ -114,18 +114,19 @@
       "events": 41,
       "withImage": 39,
       "sources": [
-        "anclub-index",
         "rocking",
+        "anclub-index",
         "more"
       ]
     },
     {
       "name": "Gagarin 205",
-      "events": 25,
-      "withImage": 23,
+      "events": 23,
+      "withImage": 21,
       "sources": [
+        "gagarin-calendar",
         "rocking",
-        "gagarin-calendar"
+        "official"
       ]
     },
     {
@@ -153,19 +154,29 @@
       ]
     },
     {
-      "name": "gazarte",
-      "events": 13,
-      "withImage": 13,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Klakaz",
       "events": 12,
       "withImage": 12,
       "sources": [
         "more"
+      ]
+    },
+    {
+      "name": "gazarte",
+      "events": 12,
+      "withImage": 12,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Fuzz Club",
+      "events": 10,
+      "withImage": 9,
+      "sources": [
+        "fuzzclub-calendar",
+        "more",
+        "rocking"
       ]
     },
     {
@@ -178,28 +189,18 @@
     },
     {
       "name": "AUX CLUB",
-      "events": 9,
-      "withImage": 9,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "ARCH",
-      "events": 9,
-      "withImage": 9,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Fuzz Club",
-      "events": 9,
+      "events": 8,
       "withImage": 8,
       "sources": [
-        "fuzzclub-calendar",
-        "more",
-        "rocking"
+        "more"
+      ]
+    },
+    {
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "events": 8,
+      "withImage": 8,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -211,11 +212,20 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "name": "ARCH",
       "events": 8,
       "withImage": 8,
       "sources": [
         "more"
+      ]
+    },
+    {
+      "name": "Piraeus Club Academy",
+      "events": 8,
+      "withImage": 7,
+      "sources": [
+        "more",
+        "rocking"
       ]
     },
     {
@@ -243,18 +253,17 @@
       ]
     },
     {
-      "name": "Piraeus Club Academy",
-      "events": 7,
-      "withImage": 6,
-      "sources": [
-        "more",
-        "rocking"
-      ]
-    },
-    {
       "name": "CHRISTMAS THEATER",
       "events": 7,
       "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Half Note Jazz Club",
+      "events": 6,
+      "withImage": 6,
       "sources": [
         "more"
       ]
@@ -276,38 +285,6 @@
       ]
     },
     {
-      "name": "Μουσειο Προσφυγων",
-      "events": 5,
-      "withImage": 5,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "gazarte - origin stage",
-      "events": 5,
-      "withImage": 5,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Death Disco",
-      "events": 5,
-      "withImage": 5,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Half Note Jazz Club",
-      "events": 5,
-      "withImage": 5,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Principal Club Theater: Mylos Area",
       "events": 5,
       "withImage": 2,
@@ -316,15 +293,7 @@
       ]
     },
     {
-      "name": "Oddity Club",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
+      "name": "Κεντρο ελεγχου τηλεορασεων",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -348,7 +317,23 @@
       ]
     },
     {
+      "name": "Death Disco",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Universe | S-2000",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "gazarte - origin stage",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -364,7 +349,7 @@
       ]
     },
     {
-      "name": "Athina Live",
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
       "events": 3,
       "withImage": 3,
       "sources": [
@@ -372,7 +357,7 @@
       ]
     },
     {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
+      "name": "Oddity Club",
       "events": 3,
       "withImage": 3,
       "sources": [
@@ -428,7 +413,23 @@
       ]
     },
     {
-      "name": "Γυαλινο Μουσικο Θεατρο",
+      "name": "Χωρος Τεχνης Ιδιομελο",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Κεντρικη Σκηνη",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Blast Athens / TRUTH nightclub",
       "events": 2,
       "withImage": 2,
       "sources": [
@@ -439,7 +440,7 @@
   "venueWarnings": {
     "gagarin": "",
     "floyd": "",
-    "fuzz": "The operation was aborted due to timeout",
+    "fuzz": "",
     "anclub": ""
   },
   "technopolisMusic": {
