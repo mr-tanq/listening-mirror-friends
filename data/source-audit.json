@@ -1,22 +1,22 @@
 {
-  "catalogUpdatedAt": "2026-12-20T11:01:57.568Z",
-  "auditedFor": "2026-12-20",
-  "totalPublished": 1813,
-  "greekPublished": 373,
+  "catalogUpdatedAt": "2026-12-21T13:17:15.209Z",
+  "auditedFor": "2026-12-21",
+  "totalPublished": 1803,
+  "greekPublished": 368,
   "imageCoverage": {
-    "withImage": 1037,
-    "withoutImage": 776
+    "withImage": 1036,
+    "withoutImage": 767
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 373,
-      "withImage": 328,
-      "withoutImage": 45
+      "events": 368,
+      "withImage": 325,
+      "withoutImage": 43
     },
     "NL": {
-      "events": 1329,
-      "withImage": 698,
-      "withoutImage": 631
+      "events": 1324,
+      "withImage": 700,
+      "withoutImage": 624
     },
     "BE": {
       "events": 111,
@@ -26,10 +26,10 @@
   },
   "sources": {
     "anclub-index": {
-      "events": 36,
-      "withImage": 35,
+      "events": 38,
+      "withImage": 37,
       "withoutImage": 1,
-      "greekEvents": 36
+      "greekEvents": 38
     },
     "festivalinfo": {
       "events": 17,
@@ -38,10 +38,10 @@
       "greekEvents": 0
     },
     "floyd-calendar": {
-      "events": 8,
-      "withImage": 8,
+      "events": 9,
+      "withImage": 9,
       "withoutImage": 0,
-      "greekEvents": 8
+      "greekEvents": 9
     },
     "fuzzclub-calendar": {
       "events": 3,
@@ -56,32 +56,32 @@
       "greekEvents": 20
     },
     "more": {
-      "events": 255,
-      "withImage": 255,
+      "events": 250,
+      "withImage": 250,
       "withoutImage": 0,
-      "greekEvents": 255
+      "greekEvents": 250
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1124,
-      "withImage": 416,
-      "withoutImage": 708,
+      "events": 1120,
+      "withImage": 419,
+      "withoutImage": 701,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 48,
+      "events": 46,
       "withImage": 4,
-      "withoutImage": 44,
-      "greekEvents": 48
+      "withoutImage": 42,
+      "greekEvents": 46
     },
     "venue-official": {
-      "events": 296,
-      "withImage": 288,
+      "events": 295,
+      "withImage": 287,
       "withoutImage": 8,
       "greekEvents": 0
     }
@@ -93,8 +93,8 @@
       "warning": null
     },
     "floyd-calendar": {
-      "published": 8,
-      "withImage": 8,
+      "published": 9,
+      "withImage": 9,
       "warning": null
     },
     "fuzzclub-calendar": {
@@ -103,30 +103,28 @@
       "warning": null
     },
     "anclub-index": {
-      "published": 36,
-      "withImage": 35,
+      "published": 38,
+      "withImage": 37,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 41,
-      "withImage": 39,
+      "events": 42,
+      "withImage": 41,
       "sources": [
-        "rocking",
         "anclub-index",
         "more"
       ]
     },
     {
       "name": "Gagarin 205",
-      "events": 23,
-      "withImage": 21,
+      "events": 22,
+      "withImage": 20,
       "sources": [
         "gagarin-calendar",
-        "rocking",
-        "official"
+        "rocking"
       ]
     },
     {
@@ -147,16 +145,8 @@
     },
     {
       "name": "Kyttaro Live",
-      "events": 14,
-      "withImage": 14,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Klakaz",
-      "events": 12,
-      "withImage": 12,
+      "events": 13,
+      "withImage": 13,
       "sources": [
         "more"
       ]
@@ -165,6 +155,14 @@
       "name": "gazarte",
       "events": 12,
       "withImage": 12,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Klakaz",
+      "events": 11,
+      "withImage": 11,
       "sources": [
         "more"
       ]
@@ -188,7 +186,15 @@
       ]
     },
     {
-      "name": "AUX CLUB",
+      "name": "Floyd Live Music Venue",
+      "events": 9,
+      "withImage": 9,
+      "sources": [
+        "floyd-calendar"
+      ]
+    },
+    {
+      "name": "gazarte roof stage",
       "events": 8,
       "withImage": 8,
       "sources": [
@@ -201,14 +207,6 @@
       "withImage": 8,
       "sources": [
         "more"
-      ]
-    },
-    {
-      "name": "Floyd Live Music Venue",
-      "events": 8,
-      "withImage": 8,
-      "sources": [
-        "floyd-calendar"
       ]
     },
     {
@@ -229,15 +227,7 @@
       ]
     },
     {
-      "name": "Temple Athens",
-      "events": 7,
-      "withImage": 0,
-      "sources": [
-        "rocking"
-      ]
-    },
-    {
-      "name": "gazarte roof stage",
+      "name": "Circus Entertainment Hub",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -245,7 +235,7 @@
       ]
     },
     {
-      "name": "Circus Entertainment Hub",
+      "name": "AUX CLUB",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -261,25 +251,49 @@
       ]
     },
     {
-      "name": "Half Note Jazz Club",
+      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
       "events": 6,
       "withImage": 6,
       "sources": [
         "more"
+      ]
+    },
+    {
+      "name": "Temple Athens",
+      "events": 6,
+      "withImage": 0,
+      "sources": [
+        "rocking"
       ]
     },
     {
       "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "sources": [
         "more"
       ]
     },
     {
-      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
-      "events": 6,
-      "withImage": 6,
+      "name": "Death Disco",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Universe | S-2000",
+      "events": 5,
+      "withImage": 5,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Half Note Jazz Club",
+      "events": 5,
+      "withImage": 5,
       "sources": [
         "more"
       ]
@@ -293,43 +307,11 @@
       ]
     },
     {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Stage7",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Κύτταρο",
       "events": 4,
       "withImage": 1,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "Death Disco",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Universe | S-2000",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -346,6 +328,30 @@
       "withImage": 1,
       "sources": [
         "rocking"
+      ]
+    },
+    {
+      "name": "Gagarin 205 Live Music Space",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Stage7",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Κεντρο ελεγχου τηλεορασεων",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -405,15 +411,7 @@
       ]
     },
     {
-      "name": "Gagarin 205 Live Music Space",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Χωρος Τεχνης Ιδιομελο",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Κεντρικη Σκηνη",
       "events": 2,
       "withImage": 2,
       "sources": [
@@ -421,7 +419,7 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Κεντρικη Σκηνη",
+      "name": "UNDERFLOW RECORD STORE",
       "events": 2,
       "withImage": 2,
       "sources": [
@@ -444,8 +442,7 @@
     "anclub": ""
   },
   "technopolisMusic": {
-    "status": "empty",
-    "message": "Official music category has no announced events",
-    "url": "https://athens-technopolis.gr/index.php/en/component/djevents/events?cid=16"
+    "status": "unavailable",
+    "message": "Technopolis music category HTTP 403"
   }
 }

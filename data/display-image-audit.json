@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T11:05:52.579Z",
-  "catalogUpdatedAt": "2026-12-20T11:01:57.568Z",
-  "auditedFor": "2026-12-20",
+  "generatedAt": "2026-12-21T13:21:09.085Z",
+  "catalogUpdatedAt": "2026-12-21T13:17:15.209Z",
+  "auditedFor": "2026-12-21",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1813,
-    "eventPoster": 1039,
-    "artistPhoto": 405,
-    "noImage": 369,
-    "posterWithPhotoBackup": 445
+    "total": 1800,
+    "eventPoster": 1032,
+    "artistPhoto": 401,
+    "noImage": 367,
+    "posterWithPhotoBackup": 446
   },
   "byCountry": {
     "GR": {
-      "total": 373,
-      "eventPoster": 328,
+      "total": 368,
+      "eventPoster": 325,
       "artistPhoto": 16,
-      "noImage": 29,
-      "posterWithPhotoBackup": 72
+      "noImage": 27,
+      "posterWithPhotoBackup": 73
     },
     "NL": {
-      "total": 1329,
-      "eventPoster": 700,
-      "artistPhoto": 335,
+      "total": 1321,
+      "eventPoster": 696,
+      "artistPhoto": 331,
       "noImage": 294,
       "posterWithPhotoBackup": 366
     },
@@ -37,16 +37,16 @@
     }
   },
   "missingReasons": {
-    "album-cover-rejected": 109,
-    "ambiguous-artist": 93,
     "artist-not-found": 150,
     "not-in-artist-cache": 5,
     "artist-has-no-photo": 11,
+    "album-cover-rejected": 107,
+    "ambiguous-artist": 93,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1143,
+      "deezer": 1144,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -57,48 +57,8 @@
       }
     }
   },
-  "missingNext14Days": 32,
+  "missingNext14Days": 27,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-453066",
-      "artist": "Five Dollar Shake",
-      "date": "2026-12-20",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "rocking-20261220-27590",
-      "artist": "inner:i",
-      "date": "2026-12-20",
-      "country": "GR",
-      "venue": "Temple Athens",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-505286",
-      "artist": "Rabo Open Winter Stage",
-      "date": "2026-12-20",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-465012",
-      "artist": "Yuri Honing Acoustic Quartet – This Is Not David Bowie",
-      "date": "2026-12-20",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "album-cover-rejected"
-    },
-    {
-      "id": "rocking-20261220-27635",
-      "artist": "Το Χριστουγεννιάτικο Παζάρι Δίσκων Του AN CLUB",
-      "date": "2026-12-20",
-      "country": "GR",
-      "venue": "AN Club",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-505281",
       "artist": "Rabo Open Winter Stage",

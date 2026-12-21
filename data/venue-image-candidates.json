@@ -1,52 +1,7 @@
 {
-  "generatedAt": "2026-12-20T11:05:20.129Z",
+  "generatedAt": "2026-12-21T13:20:37.759Z",
   "note": "Official artwork matched to catalogue concerts. Images can be direct-linked from validated official public event pages without rehosting when imageUse is direct-link. Explicitly permitted assets remain separately supported; pending and denied do not publish.",
   "candidates": [
-    {
-      "eventId": "podiuminfo-480633",
-      "venue": "effenaar",
-      "eventUrl": "https://www.effenaar.nl/agenda/abba-gold-christmas-special-show-2026",
-      "image": "https://d12y285rxlbnxt.cloudfront.net/2026-06/_%E2%80%93%201920x1080%20Website%20abbagold.png",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-501611",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/christmas-a-gogo/2950970",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/image002.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "venue-doornroosje-2026-12-20-clean-pete-s-kerstmatinee",
-      "venue": "doornroosje",
-      "eventUrl": "https://www.doornroosje.nl/event/clean-petes-kerstmatinee-2/",
-      "image": "https://www.doornroosje.nl/app/uploads/2025/12/foto-clean-pete-web-1200x630.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-456259",
-      "venue": "patronaat",
-      "eventUrl": "https://patronaat.nl/event/focus-20-12-26/",
-      "image": "https://patronaat.nl/app/uploads/2026/03/rsw_1240h_620cg_true.webp",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-484048",
-      "venue": "patronaat",
-      "eventUrl": "https://patronaat.nl/event/friday-20-12-26/",
-      "image": "https://patronaat.nl/app/uploads/2026/07/DSC5356.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
     {
       "eventId": "podiuminfo-449577",
       "venue": "paradiso",
@@ -390,6 +345,15 @@
       "displayMode": "direct-link"
     },
     {
+      "eventId": "venue-paradiso-2026-12-31-wavecave",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/wavecave/2960363",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/facebook-wavecave.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
       "eventId": "venue-paradiso-2026-12-31-we-love-80s",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/we-love-80s-oud-nieuw/2932040",
@@ -413,15 +377,6 @@
       "eventUrl": "https://www.paradiso.nl/programma/paradisos-studentendisco/2952660",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Studentendisco-banner-LR.jpg",
       "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "venue-paradiso-2027-01-02-the-bird-experience",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/indiestad-nieuwjaarsborrel/2954246",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/RaviSmits_07142.jpg",
-      "confidence": 1,
       "published": true,
       "displayMode": "direct-link"
     },
@@ -2776,6 +2731,14 @@
       "displayMode": "direct-link"
     },
     {
+      "eventId": "podiuminfo-497002",
+      "venue": "bibelot",
+      "eventUrl": "https://bibelot.net/programma/mad-caddies-us/",
+      "image": "https://bibelot.net/wp-content/uploads/2026/09/MADCADDIES_Promo_2027_04-924d-1620x1080.jpg",
+      "confidence": 0.9,
+      "published": false
+    },
+    {
       "eventId": "podiuminfo-508089",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/master-wen/2963002",
@@ -4522,21 +4485,21 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-03-31-anton-de-bruin",
+      "eventId": "podiuminfo-506579",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/anton-de-bruin/2954043",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Adobe-Express-file-1796742105.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paard-2027-03-31-davina-michelle",
+      "eventId": "podiuminfo-504587",
       "venue": "paard",
       "eventUrl": "https://www.paard.nl/event/davina-michelle-5/",
       "image": "https://www.paard.nl/wp-content/uploads/2026/11/PRDps_Mailheader-1.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
@@ -4549,39 +4512,39 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-patronaat-2027-03-31-nordjevel",
+      "eventId": "podiuminfo-489799",
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/nordjevel-svarttjern-malphas-unviar-31-03-27/",
       "image": "https://patronaat.nl/app/uploads/2026/08/nordjevel.jpeg",
       "confidence": 1,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-03-31-paris-jackson",
+      "eventId": "podiuminfo-503374",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/paris-jackson/2953232",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Paris_Look10_v1-FINAL-1794843850.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-doornroosje-2027-03-31-shaemless",
+      "eventId": "podiuminfo-498617",
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/shaemless-3/",
       "image": "https://www.doornroosje.nl/app/uploads/2026/10/PRESS-1-V_square-1200x630.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-patronaat-2027-03-31-yves-berendse",
+      "eventId": "podiuminfo-501321",
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/yves-berendse-31-03-27/",
       "image": "https://patronaat.nl/app/uploads/2026/10/Yves-Berendse-persfoto.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
@@ -5939,6 +5902,33 @@
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/groundation-a-tribute-to-bob-marley-18-05-27/",
       "image": "https://patronaat.nl/app/uploads/2026/10/Groundation-Shoot-2024-4-%C2%A9Eyeree-scaled.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-patronaat-2027-05-19-complexity-presents-dragged-into-sunlight",
+      "venue": "patronaat",
+      "eventUrl": "https://patronaat.nl/event/dragged-into-sunlight-19-05-27/",
+      "image": "https://patronaat.nl/app/uploads/2026/10/DIS_Main-e1793704825439.jpg",
+      "confidence": 1,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-doornroosje-2027-05-19-de-jukebox-23",
+      "venue": "doornroosje",
+      "eventUrl": "https://www.doornroosje.nl/event/de-jukebox-23/",
+      "image": "https://www.doornroosje.nl/app/uploads/2025/12/De-Jukebox-omslag-2-scaled.png",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-05-19-nederlands-blazers-ensemble",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/nederlands-blazers-ensemble-raga-rasa-van-guru-tot-shishya/2900616",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Arjan-Linker_ParcifalWerkman_CvA65-verkleind.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
