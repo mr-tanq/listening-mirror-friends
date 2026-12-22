@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:21:09.085Z",
-  "catalogUpdatedAt": "2026-12-21T13:17:15.209Z",
-  "auditedFor": "2026-12-21",
+  "generatedAt": "2026-12-22T12:58:53.272Z",
+  "catalogUpdatedAt": "2026-12-22T12:54:55.121Z",
+  "auditedFor": "2026-12-22",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1800,
-    "eventPoster": 1032,
-    "artistPhoto": 401,
-    "noImage": 367,
-    "posterWithPhotoBackup": 446
+    "total": 1821,
+    "eventPoster": 1048,
+    "artistPhoto": 404,
+    "noImage": 369,
+    "posterWithPhotoBackup": 453
   },
   "byCountry": {
+    "NL": {
+      "total": 1336,
+      "eventPoster": 708,
+      "artistPhoto": 333,
+      "noImage": 295,
+      "posterWithPhotoBackup": 372
+    },
     "GR": {
-      "total": 368,
-      "eventPoster": 325,
+      "total": 372,
+      "eventPoster": 329,
       "artistPhoto": 16,
       "noImage": 27,
-      "posterWithPhotoBackup": 73
-    },
-    "NL": {
-      "total": 1321,
-      "eventPoster": 696,
-      "artistPhoto": 331,
-      "noImage": 294,
-      "posterWithPhotoBackup": 366
+      "posterWithPhotoBackup": 74
     },
     "BE": {
-      "total": 111,
+      "total": 113,
       "eventPoster": 11,
-      "artistPhoto": 54,
-      "noImage": 46,
+      "artistPhoto": 55,
+      "noImage": 47,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "artist-not-found": 150,
+    "artist-not-found": 149,
     "not-in-artist-cache": 5,
     "artist-has-no-photo": 11,
-    "album-cover-rejected": 107,
-    "ambiguous-artist": 93,
+    "album-cover-rejected": 108,
+    "ambiguous-artist": 95,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1144,
+      "deezer": 1149,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -57,16 +57,8 @@
       }
     }
   },
-  "missingNext14Days": 27,
+  "missingNext14Days": 26,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-505281",
-      "artist": "Rabo Open Winter Stage",
-      "date": "2026-12-21",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-505282",
       "artist": "Rabo Open Winter Stage",

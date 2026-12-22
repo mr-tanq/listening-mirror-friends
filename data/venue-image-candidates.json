@@ -1,25 +1,7 @@
 {
-  "generatedAt": "2026-12-21T13:20:37.759Z",
+  "generatedAt": "2026-12-22T12:58:16.014Z",
   "note": "Official artwork matched to catalogue concerts. Images can be direct-linked from validated official public event pages without rehosting when imageUse is direct-link. Explicitly permitted assets remain separately supported; pending and denied do not publish.",
   "candidates": [
-    {
-      "eventId": "podiuminfo-449577",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/clean-petes-kerstshow/2790680",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Clean-Pete-web-nieuw-1.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-499375",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/mo-the-habibs/2943710",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Mo-Tu-1792421605.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
     {
       "eventId": "venue-013-2026-12-22-013-backstage-tour",
       "venue": "013",
@@ -394,6 +376,15 @@
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/holly-humberstone/2948173",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/CW_Lead-Image-2-credit_-Silken-Weinberg-1773753458.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "podiuminfo-505411",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/opening-50-jaar-punk-in-paradiso/2959307",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Sex_Pistols_in_Paradiso-1796647612.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -848,6 +839,15 @@
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/harlekino-troupe-courage-remy-van-kesteren-live/2947396",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Harlekino-campagnebeeld-Paradiso.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-doornroosje-2027-01-19-music-saves-ukraine",
+      "venue": "doornroosje",
+      "eventUrl": "https://www.doornroosje.nl/event/music-saves-ukraine/",
+      "image": "https://www.doornroosje.nl/app/uploads/2026/12/Website-banner.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
@@ -2343,6 +2343,15 @@
       "image": "https://patronaat.nl/app/uploads/2026/09/TK.jpg",
       "confidence": 0.9,
       "published": false,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-02-18-veering-b2b-kiwitz",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/confess/2961169",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/afbeelding-CONFESS-12-maart-ws_2026-12-07-154722_orib.jpg",
+      "confidence": 1,
+      "published": true,
       "displayMode": "direct-link"
     },
     {
@@ -4548,30 +4557,30 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-doornroosje-2027-04-01-flaire",
+      "eventId": "podiuminfo-495375",
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/flaire-3/",
       "image": "https://www.doornroosje.nl/app/uploads/2026/09/WEB-foto-7-1200x630.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-04-01-ocie-elliott",
+      "eventId": "podiuminfo-500030",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/ocie-elliott/2947626",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/ocie-elliot-750x350.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-effenaar-2027-04-01-pales",
+      "eventId": "podiuminfo-508350",
       "venue": "effenaar",
       "eventUrl": "https://www.effenaar.nl/agenda/pales",
       "image": "https://d12y285rxlbnxt.cloudfront.net/2026-12/Pales%20%E2%80%93%201920x1080%20Website.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
@@ -5929,6 +5938,24 @@
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/nederlands-blazers-ensemble-raga-rasa-van-guru-tot-shishya/2900616",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Arjan-Linker_ParcifalWerkman_CvA65-verkleind.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-05-20-bleech-9-3",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/bleech-93/2938613",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/bleech93.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-patronaat-2027-05-20-nine-below-zero",
+      "venue": "patronaat",
+      "eventUrl": "https://patronaat.nl/event/nine-below-zero-50-year-anniversary-20-05-27/",
+      "image": "https://patronaat.nl/app/uploads/2026/09/Nine-Below-Zero-1.png",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
