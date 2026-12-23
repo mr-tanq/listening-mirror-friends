@@ -1134,8 +1134,8 @@
       "reason": "identified-without-free-photo"
     },
     "the dutch queen": {
-      "retryAfter": "2026-12-23",
-      "reason": "HTTP 503"
+      "retryAfter": "2027-01-22",
+      "reason": "not-found"
     },
     "acindc": {
       "retryAfter": "2026-12-21",
@@ -1219,6 +1219,10 @@
     },
     "wij steunen 3fm serious request": {
       "retryAfter": "2026-12-24",
+      "reason": "HTTP 503"
+    },
+    "fabel all night": {
+      "retryAfter": "2026-12-25",
       "reason": "HTTP 503"
     }
   }

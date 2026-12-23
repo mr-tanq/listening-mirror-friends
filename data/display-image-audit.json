@@ -1,80 +1,63 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T12:58:53.272Z",
-  "catalogUpdatedAt": "2026-12-22T12:54:55.121Z",
-  "auditedFor": "2026-12-22",
+  "generatedAt": "2026-12-23T12:38:38.429Z",
+  "catalogUpdatedAt": "2026-12-23T12:34:24.370Z",
+  "auditedFor": "2026-12-23",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1821,
-    "eventPoster": 1048,
-    "artistPhoto": 404,
-    "noImage": 369,
-    "posterWithPhotoBackup": 453
+    "total": 1849,
+    "eventPoster": 1062,
+    "artistPhoto": 413,
+    "noImage": 374,
+    "posterWithPhotoBackup": 454
   },
   "byCountry": {
     "NL": {
-      "total": 1336,
-      "eventPoster": 708,
-      "artistPhoto": 333,
-      "noImage": 295,
-      "posterWithPhotoBackup": 372
+      "total": 1362,
+      "eventPoster": 721,
+      "artistPhoto": 342,
+      "noImage": 299,
+      "posterWithPhotoBackup": 375
     },
     "GR": {
-      "total": 372,
-      "eventPoster": 329,
+      "total": 373,
+      "eventPoster": 330,
       "artistPhoto": 16,
       "noImage": 27,
-      "posterWithPhotoBackup": 74
+      "posterWithPhotoBackup": 72
     },
     "BE": {
-      "total": 113,
+      "total": 114,
       "eventPoster": 11,
       "artistPhoto": 55,
-      "noImage": 47,
+      "noImage": 48,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "artist-not-found": 149,
-    "not-in-artist-cache": 5,
+    "artist-not-found": 151,
     "artist-has-no-photo": 11,
     "album-cover-rejected": 108,
-    "ambiguous-artist": 95,
+    "ambiguous-artist": 99,
+    "not-in-artist-cache": 4,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1149,
+      "deezer": 1167,
       "manual-pin": 4
     },
     "theAudioDB": {
       "attempted": 13,
       "failuresByReason": {
-        "artist-not-in-provider": 11,
-        "missing-or-ambiguous-artist": 2
+        "artist-not-in-provider": 13
       }
     }
   },
-  "missingNext14Days": 26,
+  "missingNext14Days": 25,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-505282",
-      "artist": "Rabo Open Winter Stage",
-      "date": "2026-12-22",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "venue-paradiso-2026-12-22-tba",
-      "artist": "TBA",
-      "date": "2026-12-22",
-      "country": "NL",
-      "venue": "Paradiso",
-      "reason": "not-in-artist-cache"
-    },
     {
       "id": "podiuminfo-449763",
       "artist": "Dennis van Aarssen Kerstshow",
@@ -266,9 +249,7 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
       "id": "podiuminfo-507384",
       "artist": "Reggae Arnhem New Years Opening",
@@ -276,7 +257,9 @@
       "country": "NL",
       "venue": "Willemeen",
       "reason": "artist-not-found"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-506968",
       "artist": "Fuckstep #1",
@@ -588,6 +571,14 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-504688",
+      "artist": "The Wrong Reasons",
+      "date": "2027-01-17",
+      "country": "NL",
+      "venue": "dB's",
+      "reason": "album-cover-rejected"
     }
   ]
 }

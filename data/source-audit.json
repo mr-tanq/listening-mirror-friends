@@ -1,40 +1,40 @@
 {
-  "catalogUpdatedAt": "2026-12-22T12:54:55.121Z",
-  "auditedFor": "2026-12-22",
-  "totalPublished": 1815,
-  "greekPublished": 372,
+  "catalogUpdatedAt": "2026-12-23T12:34:24.370Z",
+  "auditedFor": "2026-12-23",
+  "totalPublished": 1838,
+  "greekPublished": 373,
   "imageCoverage": {
-    "withImage": 1040,
-    "withoutImage": 775
+    "withImage": 1049,
+    "withoutImage": 789
   },
   "imageCoverageByCountry": {
     "NL": {
-      "events": 1330,
-      "withImage": 700,
-      "withoutImage": 630
+      "events": 1351,
+      "withImage": 708,
+      "withoutImage": 643
     },
     "GR": {
-      "events": 372,
-      "withImage": 329,
+      "events": 373,
+      "withImage": 330,
       "withoutImage": 43
     },
     "BE": {
-      "events": 113,
+      "events": 114,
       "withImage": 11,
-      "withoutImage": 102
+      "withoutImage": 103
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 38,
-      "withImage": 37,
+      "events": 39,
+      "withImage": 38,
       "withoutImage": 1,
-      "greekEvents": 38
+      "greekEvents": 39
     },
     "festivalinfo": {
-      "events": 18,
-      "withImage": 2,
-      "withoutImage": 16,
+      "events": 20,
+      "withImage": 3,
+      "withoutImage": 17,
       "greekEvents": 0
     },
     "floyd-calendar": {
@@ -50,10 +50,10 @@
       "greekEvents": 3
     },
     "gagarin-calendar": {
-      "events": 20,
-      "withImage": 20,
+      "events": 21,
+      "withImage": 21,
       "withoutImage": 0,
-      "greekEvents": 20
+      "greekEvents": 21
     },
     "more": {
       "events": 253,
@@ -62,15 +62,15 @@
       "greekEvents": 253
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 5,
+      "withImage": 5,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1130,
-      "withImage": 423,
-      "withoutImage": 707,
+      "events": 1146,
+      "withImage": 424,
+      "withoutImage": 722,
       "greekEvents": 0
     },
     "rocking": {
@@ -80,16 +80,16 @@
       "greekEvents": 46
     },
     "venue-official": {
-      "events": 292,
-      "withImage": 283,
-      "withoutImage": 9,
+      "events": 296,
+      "withImage": 289,
+      "withoutImage": 7,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 20,
-      "withImage": 20,
+      "published": 21,
+      "withImage": 21,
       "warning": null
     },
     "floyd-calendar": {
@@ -103,16 +103,16 @@
       "warning": null
     },
     "anclub-index": {
-      "published": 38,
-      "withImage": 37,
+      "published": 39,
+      "withImage": 38,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 42,
-      "withImage": 41,
+      "events": 43,
+      "withImage": 42,
       "sources": [
         "anclub-index",
         "more"
@@ -124,8 +124,7 @@
       "withImage": 21,
       "sources": [
         "gagarin-calendar",
-        "rocking",
-        "official"
+        "rocking"
       ]
     },
     {
@@ -145,37 +144,37 @@
       ]
     },
     {
-      "name": "Kyttaro Live",
-      "events": 14,
-      "withImage": 14,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "gazarte",
-      "events": 12,
-      "withImage": 12,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Klakaz",
-      "events": 12,
-      "withImage": 12,
+      "events": 13,
+      "withImage": 13,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Kyttaro Live",
+      "events": 13,
+      "withImage": 13,
       "sources": [
         "more"
       ]
     },
     {
       "name": "Fuzz Club",
-      "events": 10,
-      "withImage": 9,
+      "events": 11,
+      "withImage": 10,
       "sources": [
         "fuzzclub-calendar",
         "more",
         "rocking"
+      ]
+    },
+    {
+      "name": "gazarte",
+      "events": 11,
+      "withImage": 11,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -228,14 +227,6 @@
       ]
     },
     {
-      "name": "gazarte roof stage",
-      "events": 7,
-      "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Circus Entertainment Hub",
       "events": 7,
       "withImage": 7,
@@ -245,6 +236,14 @@
     },
     {
       "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "events": 7,
+      "withImage": 7,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "gazarte roof stage",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -308,6 +307,14 @@
       ]
     },
     {
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Κύτταρο",
       "events": 4,
       "withImage": 1,
@@ -329,22 +336,6 @@
       "withImage": 1,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -412,7 +403,15 @@
       ]
     },
     {
-      "name": "UNDERFLOW RECORD STORE",
+      "name": "Κεντρο ελεγχου τηλεορασεων",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Θεατρο Εκθεσιακου Κεντρου Περιστεριου",
       "events": 2,
       "withImage": 2,
       "sources": [
