@@ -1,27 +1,27 @@
 {
-  "catalogUpdatedAt": "2026-12-23T12:34:24.370Z",
-  "auditedFor": "2026-12-23",
-  "totalPublished": 1838,
+  "catalogUpdatedAt": "2026-12-24T12:42:29.787Z",
+  "auditedFor": "2026-12-24",
+  "totalPublished": 1872,
   "greekPublished": 373,
   "imageCoverage": {
-    "withImage": 1049,
-    "withoutImage": 789
+    "withImage": 1070,
+    "withoutImage": 802
   },
   "imageCoverageByCountry": {
     "NL": {
-      "events": 1351,
-      "withImage": 708,
-      "withoutImage": 643
+      "events": 1383,
+      "withImage": 728,
+      "withoutImage": 655
     },
     "GR": {
       "events": 373,
-      "withImage": 330,
-      "withoutImage": 43
+      "withImage": 331,
+      "withoutImage": 42
     },
     "BE": {
-      "events": 114,
+      "events": 116,
       "withImage": 11,
-      "withoutImage": 103
+      "withoutImage": 105
     }
   },
   "sources": {
@@ -50,46 +50,46 @@
       "greekEvents": 3
     },
     "gagarin-calendar": {
-      "events": 21,
-      "withImage": 21,
+      "events": 20,
+      "withImage": 20,
       "withoutImage": 0,
-      "greekEvents": 21
+      "greekEvents": 20
     },
     "more": {
-      "events": 253,
-      "withImage": 253,
+      "events": 254,
+      "withImage": 254,
       "withoutImage": 0,
-      "greekEvents": 253
+      "greekEvents": 254
     },
     "official": {
-      "events": 5,
-      "withImage": 5,
+      "events": 7,
+      "withImage": 7,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1146,
-      "withImage": 424,
-      "withoutImage": 722,
+      "events": 1170,
+      "withImage": 434,
+      "withoutImage": 736,
       "greekEvents": 0
     },
     "rocking": {
-      "events": 46,
+      "events": 45,
       "withImage": 4,
-      "withoutImage": 42,
-      "greekEvents": 46
+      "withoutImage": 41,
+      "greekEvents": 45
     },
     "venue-official": {
-      "events": 296,
-      "withImage": 289,
+      "events": 305,
+      "withImage": 298,
       "withoutImage": 7,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 21,
-      "withImage": 21,
+      "published": 20,
+      "withImage": 20,
       "warning": null
     },
     "floyd-calendar": {
@@ -124,7 +124,16 @@
       "withImage": 21,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
+      ]
+    },
+    {
+      "name": "ΙΛΙΟΝ Plus",
+      "events": 16,
+      "withImage": 16,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -136,22 +145,6 @@
       ]
     },
     {
-      "name": "ΙΛΙΟΝ Plus",
-      "events": 15,
-      "withImage": 15,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Klakaz",
-      "events": 13,
-      "withImage": 13,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Kyttaro Live",
       "events": 13,
       "withImage": 13,
@@ -160,9 +153,17 @@
       ]
     },
     {
+      "name": "Klakaz",
+      "events": 12,
+      "withImage": 12,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Fuzz Club",
-      "events": 11,
-      "withImage": 10,
+      "events": 12,
+      "withImage": 11,
       "sources": [
         "fuzzclub-calendar",
         "more",
@@ -171,8 +172,8 @@
     },
     {
       "name": "gazarte",
-      "events": 11,
-      "withImage": 11,
+      "events": 12,
+      "withImage": 12,
       "sources": [
         "more"
       ]
@@ -227,22 +228,6 @@
       ]
     },
     {
-      "name": "Circus Entertainment Hub",
-      "events": 7,
-      "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
-      "events": 7,
-      "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "gazarte roof stage",
       "events": 7,
       "withImage": 7,
@@ -259,7 +244,23 @@
       ]
     },
     {
-      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Circus Entertainment Hub",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -272,14 +273,6 @@
       "withImage": 0,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
-      "events": 5,
-      "withImage": 5,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -299,25 +292,17 @@
       ]
     },
     {
-      "name": "Principal Club Theater: Mylos Area",
+      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
       "events": 5,
-      "withImage": 2,
-      "sources": [
-        "rocking"
-      ]
-    },
-    {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
-      "events": 4,
-      "withImage": 4,
+      "withImage": 5,
       "sources": [
         "more"
       ]
     },
     {
-      "name": "Κύτταρο",
-      "events": 4,
-      "withImage": 1,
+      "name": "Principal Club Theater: Mylos Area",
+      "events": 5,
+      "withImage": 2,
       "sources": [
         "rocking"
       ]
@@ -339,22 +324,6 @@
       ]
     },
     {
-      "name": "Oddity Club",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Αλσος λαιβ",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "EKEI",
       "events": 3,
       "withImage": 3,
@@ -372,6 +341,22 @@
     },
     {
       "name": "Athens Conservatoire (in Greek)",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Κύτταρο",
+      "events": 3,
+      "withImage": 1,
+      "sources": [
+        "rocking"
+      ]
+    },
+    {
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
       "events": 3,
       "withImage": 3,
       "sources": [
@@ -403,7 +388,7 @@
       ]
     },
     {
-      "name": "Κεντρο ελεγχου τηλεορασεων",
+      "name": "Oddity Club",
       "events": 2,
       "withImage": 2,
       "sources": [
@@ -411,7 +396,7 @@
       ]
     },
     {
-      "name": "Θεατρο Εκθεσιακου Κεντρου Περιστεριου",
+      "name": "Olympia Palace",
       "events": 2,
       "withImage": 2,
       "sources": [
@@ -419,7 +404,7 @@
       ]
     },
     {
-      "name": "Blast Athens / TRUTH nightclub",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
       "events": 2,
       "withImage": 2,
       "sources": [
@@ -427,7 +412,23 @@
       ]
     },
     {
-      "name": "Stage7",
+      "name": "Melissa Music Theater",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Medusa Athens",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Athens Concert Hall - Αιθ. Διδασκαλιας Συλλογου Οι Φιλοι της Μουσικης",
       "events": 2,
       "withImage": 2,
       "sources": [

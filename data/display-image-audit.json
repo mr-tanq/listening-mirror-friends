@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T12:38:38.429Z",
-  "catalogUpdatedAt": "2026-12-23T12:34:24.370Z",
-  "auditedFor": "2026-12-23",
+  "generatedAt": "2026-12-24T12:46:33.008Z",
+  "catalogUpdatedAt": "2026-12-24T12:42:29.787Z",
+  "auditedFor": "2026-12-24",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1849,
-    "eventPoster": 1062,
-    "artistPhoto": 413,
-    "noImage": 374,
-    "posterWithPhotoBackup": 454
+    "total": 1881,
+    "eventPoster": 1080,
+    "artistPhoto": 417,
+    "noImage": 384,
+    "posterWithPhotoBackup": 464
   },
   "byCountry": {
     "NL": {
-      "total": 1362,
-      "eventPoster": 721,
-      "artistPhoto": 342,
-      "noImage": 299,
-      "posterWithPhotoBackup": 375
+      "total": 1392,
+      "eventPoster": 738,
+      "artistPhoto": 346,
+      "noImage": 308,
+      "posterWithPhotoBackup": 385
     },
     "GR": {
       "total": 373,
-      "eventPoster": 330,
-      "artistPhoto": 16,
+      "eventPoster": 331,
+      "artistPhoto": 15,
       "noImage": 27,
       "posterWithPhotoBackup": 72
     },
     "BE": {
-      "total": 114,
+      "total": 116,
       "eventPoster": 11,
-      "artistPhoto": 55,
-      "noImage": 48,
+      "artistPhoto": 56,
+      "noImage": 49,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "artist-not-found": 151,
+    "artist-not-found": 157,
     "artist-has-no-photo": 11,
-    "album-cover-rejected": 108,
-    "ambiguous-artist": 99,
-    "not-in-artist-cache": 4,
+    "album-cover-rejected": 109,
+    "ambiguous-artist": 101,
+    "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1167,
+      "deezer": 1174,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -56,32 +56,8 @@
       }
     }
   },
-  "missingNext14Days": 25,
+  "missingNext14Days": 26,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-449763",
-      "artist": "Dennis van Aarssen Kerstshow",
-      "date": "2026-12-23",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-505283",
-      "artist": "Rabo Open Winter Stage",
-      "date": "2026-12-23",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-500401",
-      "artist": "W1 Cafe: Wij steunen 3FM Serious Request",
-      "date": "2026-12-23",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-504455",
       "artist": "FABEL All Night",
@@ -257,9 +233,7 @@
       "country": "NL",
       "venue": "Willemeen",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
       "id": "podiuminfo-506968",
       "artist": "Fuckstep #1",
@@ -277,13 +251,23 @@
       "reason": "album-cover-rejected"
     },
     {
+      "id": "podiuminfo-508682",
+      "artist": "ULTRAJAZZ x TivoliVredenburg",
+      "date": "2027-01-07",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
       "id": "podiuminfo-502460",
       "artist": "Wim Naus en Lottie Boermans",
       "date": "2027-01-07",
       "country": "NL",
       "venue": "Grenswerk",
       "reason": "artist-not-found"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-498544",
       "artist": "Doodswens",
@@ -331,6 +315,14 @@
       "country": "NL",
       "venue": "Vera",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-508617",
+      "artist": "Melodies without borders: Mo & Kush Band feat. Ebaah Monther",
+      "date": "2027-01-09",
+      "country": "NL",
+      "venue": "Paradiso",
+      "reason": "artist-not-found"
     },
     {
       "id": "podiuminfo-505939",
@@ -405,6 +397,14 @@
       "reason": "artist-not-found"
     },
     {
+      "id": "podiuminfo-508623",
+      "artist": "Clash voorronde #1",
+      "date": "2027-01-14",
+      "country": "NL",
+      "venue": "dB's",
+      "reason": "artist-not-found"
+    },
+    {
       "id": "podiuminfo-505558",
       "artist": "EPEX 2027 - Thursday",
       "date": "2027-01-14",
@@ -426,6 +426,14 @@
       "date": "2027-01-14",
       "country": "GR",
       "venue": "Κύτταρο",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-508684",
+      "artist": "ULTRAJAZZ x TivoliVredenburg",
+      "date": "2027-01-14",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
     },
     {
