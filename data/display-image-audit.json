@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T12:46:33.008Z",
-  "catalogUpdatedAt": "2026-12-24T12:42:29.787Z",
-  "auditedFor": "2026-12-24",
+  "generatedAt": "2026-12-25T12:31:42.054Z",
+  "catalogUpdatedAt": "2026-12-25T12:27:45.669Z",
+  "auditedFor": "2026-12-25",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1881,
-    "eventPoster": 1080,
-    "artistPhoto": 417,
-    "noImage": 384,
+    "total": 1893,
+    "eventPoster": 1068,
+    "artistPhoto": 422,
+    "noImage": 403,
     "posterWithPhotoBackup": 464
   },
   "byCountry": {
-    "NL": {
-      "total": 1392,
-      "eventPoster": 738,
-      "artistPhoto": 346,
-      "noImage": 308,
-      "posterWithPhotoBackup": 385
-    },
     "GR": {
-      "total": 373,
-      "eventPoster": 331,
+      "total": 364,
+      "eventPoster": 322,
       "artistPhoto": 15,
       "noImage": 27,
-      "posterWithPhotoBackup": 72
+      "posterWithPhotoBackup": 70
+    },
+    "NL": {
+      "total": 1411,
+      "eventPoster": 735,
+      "artistPhoto": 351,
+      "noImage": 325,
+      "posterWithPhotoBackup": 387
     },
     "BE": {
-      "total": 116,
+      "total": 118,
       "eventPoster": 11,
       "artistPhoto": 56,
-      "noImage": 49,
+      "noImage": 51,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "artist-not-found": 157,
+    "artist-not-found": 167,
     "artist-has-no-photo": 11,
-    "album-cover-rejected": 109,
-    "ambiguous-artist": 101,
+    "album-cover-rejected": 112,
+    "ambiguous-artist": 107,
     "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1174,
+      "deezer": 1183,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -56,7 +56,7 @@
       }
     }
   },
-  "missingNext14Days": 26,
+  "missingNext14Days": 31,
   "missingNext14DaysSamples": [
     {
       "id": "podiuminfo-504455",
@@ -265,9 +265,7 @@
       "country": "NL",
       "venue": "Grenswerk",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
       "id": "podiuminfo-498544",
       "artist": "Doodswens",
@@ -307,7 +305,9 @@
       "country": "NL",
       "venue": "Vera",
       "reason": "artist-has-no-photo"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-494633",
       "artist": "Hackberry",
@@ -587,6 +587,46 @@
       "country": "NL",
       "venue": "dB's",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-498434",
+      "artist": "Band Night",
+      "date": "2027-01-18",
+      "country": "NL",
+      "venue": "Muziekgieterij",
+      "reason": "not-in-artist-cache"
+    },
+    {
+      "id": "podiuminfo-468722",
+      "artist": "Bee Gees by MainCourse - Fame, Family & Tragedy!",
+      "date": "2027-01-20",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-496471",
+      "artist": "Body Horror",
+      "date": "2027-01-20",
+      "country": "BE",
+      "venue": "Botanique",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-504691",
+      "artist": "David Rooker",
+      "date": "2027-01-20",
+      "country": "NL",
+      "venue": "dB's",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-508632",
+      "artist": "Clash voorronde #2",
+      "date": "2027-01-21",
+      "country": "NL",
+      "venue": "dB's",
+      "reason": "artist-not-found"
     }
   ]
 }
