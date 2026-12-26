@@ -1,22 +1,22 @@
 {
-  "catalogUpdatedAt": "2026-12-25T12:27:45.669Z",
-  "auditedFor": "2026-12-25",
-  "totalPublished": 1896,
-  "greekPublished": 364,
+  "catalogUpdatedAt": "2026-12-26T11:52:27.468Z",
+  "auditedFor": "2026-12-26",
+  "totalPublished": 1894,
+  "greekPublished": 359,
   "imageCoverage": {
-    "withImage": 1071,
-    "withoutImage": 825
+    "withImage": 1064,
+    "withoutImage": 830
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 364,
-      "withImage": 322,
+      "events": 359,
+      "withImage": 317,
       "withoutImage": 42
     },
     "NL": {
-      "events": 1414,
-      "withImage": 738,
-      "withoutImage": 676
+      "events": 1417,
+      "withImage": 736,
+      "withoutImage": 681
     },
     "BE": {
       "events": 118,
@@ -44,33 +44,33 @@
       "greekEvents": 8
     },
     "fuzzclub-calendar": {
-      "events": 3,
-      "withImage": 3,
-      "withoutImage": 0,
-      "greekEvents": 3
-    },
-    "gagarin-calendar": {
-      "events": 21,
-      "withImage": 21,
-      "withoutImage": 0,
-      "greekEvents": 21
-    },
-    "more": {
-      "events": 247,
-      "withImage": 247,
-      "withoutImage": 0,
-      "greekEvents": 247
-    },
-    "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 2,
+      "withImage": 2,
       "withoutImage": 0,
       "greekEvents": 2
     },
+    "gagarin-calendar": {
+      "events": 20,
+      "withImage": 20,
+      "withoutImage": 0,
+      "greekEvents": 20
+    },
+    "more": {
+      "events": 243,
+      "withImage": 243,
+      "withoutImage": 0,
+      "greekEvents": 243
+    },
+    "official": {
+      "events": 7,
+      "withImage": 7,
+      "withoutImage": 0,
+      "greekEvents": 3
+    },
     "podiuminfo-agenda": {
-      "events": 1195,
-      "withImage": 436,
-      "withoutImage": 759,
+      "events": 1202,
+      "withImage": 439,
+      "withoutImage": 763,
       "greekEvents": 0
     },
     "rocking": {
@@ -80,16 +80,16 @@
       "greekEvents": 45
     },
     "venue-official": {
-      "events": 313,
-      "withImage": 306,
-      "withoutImage": 7,
+      "events": 309,
+      "withImage": 301,
+      "withoutImage": 8,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 21,
-      "withImage": 21,
+      "published": 20,
+      "withImage": 20,
       "warning": null
     },
     "floyd-calendar": {
@@ -98,8 +98,8 @@
       "warning": null
     },
     "fuzzclub-calendar": {
-      "published": 3,
-      "withImage": 3,
+      "published": 2,
+      "withImage": 2,
       "warning": null
     },
     "anclub-index": {
@@ -124,7 +124,8 @@
       "withImage": 21,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
       ]
     },
     {
@@ -140,16 +141,6 @@
       "events": 16,
       "withImage": 0,
       "sources": [
-        "rocking"
-      ]
-    },
-    {
-      "name": "Fuzz Club",
-      "events": 12,
-      "withImage": 11,
-      "sources": [
-        "fuzzclub-calendar",
-        "more",
         "rocking"
       ]
     },
@@ -170,9 +161,19 @@
       ]
     },
     {
-      "name": "Klakaz",
+      "name": "Fuzz Club",
       "events": 11,
-      "withImage": 11,
+      "withImage": 10,
+      "sources": [
+        "fuzzclub-calendar",
+        "more",
+        "rocking"
+      ]
+    },
+    {
+      "name": "Klakaz",
+      "events": 10,
+      "withImage": 10,
       "sources": [
         "more"
       ]
@@ -236,14 +237,6 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "gazarte roof stage",
       "events": 6,
       "withImage": 6,
@@ -276,7 +269,7 @@
       ]
     },
     {
-      "name": "Death Disco",
+      "name": "Universe | S-2000",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -284,7 +277,7 @@
       ]
     },
     {
-      "name": "Universe | S-2000",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -305,6 +298,14 @@
       "withImage": 2,
       "sources": [
         "rocking"
+      ]
+    },
+    {
+      "name": "Death Disco",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -345,6 +346,14 @@
       "withImage": 1,
       "sources": [
         "rocking"
+      ]
+    },
+    {
+      "name": "MIKRI SKINI - Mikri Skini",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
       ]
     },
     {
@@ -391,14 +400,6 @@
       "name": "Gagarin 205 Live Music Space",
       "events": 3,
       "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "EKEI",
-      "events": 2,
-      "withImage": 2,
       "sources": [
         "more"
       ]

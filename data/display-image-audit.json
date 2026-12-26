@@ -1,31 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T12:31:42.054Z",
-  "catalogUpdatedAt": "2026-12-25T12:27:45.669Z",
-  "auditedFor": "2026-12-25",
+  "generatedAt": "2026-12-26T11:56:18.748Z",
+  "catalogUpdatedAt": "2026-12-26T11:52:27.468Z",
+  "auditedFor": "2026-12-26",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1893,
-    "eventPoster": 1068,
-    "artistPhoto": 422,
-    "noImage": 403,
-    "posterWithPhotoBackup": 464
+    "total": 1894,
+    "eventPoster": 1066,
+    "artistPhoto": 423,
+    "noImage": 405,
+    "posterWithPhotoBackup": 465
   },
   "byCountry": {
     "GR": {
-      "total": 364,
-      "eventPoster": 322,
+      "total": 359,
+      "eventPoster": 317,
       "artistPhoto": 15,
       "noImage": 27,
-      "posterWithPhotoBackup": 70
+      "posterWithPhotoBackup": 71
     },
     "NL": {
-      "total": 1411,
-      "eventPoster": 735,
-      "artistPhoto": 351,
-      "noImage": 325,
+      "total": 1417,
+      "eventPoster": 738,
+      "artistPhoto": 352,
+      "noImage": 327,
       "posterWithPhotoBackup": 387
     },
     "BE": {
@@ -40,13 +40,13 @@
     "artist-not-found": 167,
     "artist-has-no-photo": 11,
     "album-cover-rejected": 112,
-    "ambiguous-artist": 107,
+    "ambiguous-artist": 109,
     "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1183,
+      "deezer": 1185,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -56,7 +56,7 @@
       }
     }
   },
-  "missingNext14Days": 31,
+  "missingNext14Days": 36,
   "missingNext14DaysSamples": [
     {
       "id": "podiuminfo-504455",
@@ -305,9 +305,7 @@
       "country": "NL",
       "venue": "Vera",
       "reason": "artist-has-no-photo"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
       "id": "podiuminfo-494633",
       "artist": "Hackberry",
@@ -347,7 +345,9 @@
       "country": "NL",
       "venue": "Bibelot",
       "reason": "artist-not-found"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "rocking-20270110-27562",
       "artist": "Glitter Grotesque: Let's Swing in New Orleans",
@@ -627,6 +627,46 @@
       "country": "NL",
       "venue": "dB's",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-506395",
+      "artist": "Eaves Wilder / NÆL / Elis Floreen",
+      "date": "2027-01-21",
+      "country": "NL",
+      "venue": "Muziekgieterij",
+      "reason": "no-headliner"
+    },
+    {
+      "id": "podiuminfo-507714",
+      "artist": "Lotronic",
+      "date": "2027-01-21",
+      "country": "NL",
+      "venue": "Muziekgieterij",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-499516",
+      "artist": "Rock Central showcase",
+      "date": "2027-01-21",
+      "country": "NL",
+      "venue": "Baroeg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-508634",
+      "artist": "URBAN360 - showcases",
+      "date": "2027-01-21",
+      "country": "BE",
+      "venue": "Botanique",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-459939",
+      "artist": "VanWyck - Thin Places Theatertour",
+      "date": "2027-01-21",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
     }
   ]
 }
