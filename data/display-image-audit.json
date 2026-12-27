@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T11:56:18.748Z",
-  "catalogUpdatedAt": "2026-12-26T11:52:27.468Z",
-  "auditedFor": "2026-12-26",
+  "generatedAt": "2026-12-27T12:03:43.121Z",
+  "catalogUpdatedAt": "2026-12-27T11:59:41.614Z",
+  "auditedFor": "2026-12-27",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1894,
-    "eventPoster": 1066,
-    "artistPhoto": 423,
+    "total": 1893,
+    "eventPoster": 1064,
+    "artistPhoto": 424,
     "noImage": 405,
     "posterWithPhotoBackup": 465
   },
   "byCountry": {
     "GR": {
-      "total": 359,
-      "eventPoster": 317,
+      "total": 357,
+      "eventPoster": 316,
       "artistPhoto": 15,
-      "noImage": 27,
-      "posterWithPhotoBackup": 71
+      "noImage": 26,
+      "posterWithPhotoBackup": 72
     },
     "NL": {
       "total": 1417,
-      "eventPoster": 738,
+      "eventPoster": 737,
       "artistPhoto": 352,
-      "noImage": 327,
-      "posterWithPhotoBackup": 387
+      "noImage": 328,
+      "posterWithPhotoBackup": 386
     },
     "BE": {
-      "total": 118,
+      "total": 119,
       "eventPoster": 11,
-      "artistPhoto": 56,
+      "artistPhoto": 57,
       "noImage": 51,
       "posterWithPhotoBackup": 7
     }
   },
   "missingReasons": {
-    "artist-not-found": 167,
-    "artist-has-no-photo": 11,
+    "artist-not-found": 165,
+    "artist-has-no-photo": 12,
     "album-cover-rejected": 112,
-    "ambiguous-artist": 109,
+    "ambiguous-artist": 110,
     "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1185,
+      "deezer": 1188,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -56,24 +56,8 @@
       }
     }
   },
-  "missingNext14Days": 36,
+  "missingNext14Days": 37,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-504455",
-      "artist": "FABEL All Night",
-      "date": "2026-12-26",
-      "country": "NL",
-      "venue": "Paard",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "anclub-2026-12-26-%CE%B1%CE%B3%CF%81%CE%B9%CE%BF%20%CE%BC%CE%B5%CE%BB%CE%B9%20%CE%B1%CF%86%CE%B9%CE%B5%CF%81%CF%89%CE%",
-      "artist": "ΑΓΡΙΟ ΜΕΛΙ ''ΑΦΙΕΡΩΜΑ ΣΤΑ ΔΙΑΦΑΝΑ ΚΡΙΝΑ''",
-      "date": "2026-12-26",
-      "country": "GR",
-      "venue": "AN Club",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-449753",
       "artist": "Classic Hits",
@@ -345,9 +329,7 @@
       "country": "NL",
       "venue": "Bibelot",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
       "id": "rocking-20270110-27562",
       "artist": "Glitter Grotesque: Let's Swing in New Orleans",
@@ -371,7 +353,9 @@
       "country": "NL",
       "venue": "dB's",
       "reason": "artist-has-no-photo"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-506391",
       "artist": "Songwriter Night",
@@ -667,6 +651,30 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-474660",
+      "artist": "Johnny Jane",
+      "date": "2027-01-22",
+      "country": "BE",
+      "venue": "Botanique",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-508016",
+      "artist": "Kreukelzone: Sophy6",
+      "date": "2027-01-22",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-501883",
+      "artist": "LC&H",
+      "date": "2027-01-22",
+      "country": "BE",
+      "venue": "Botanique",
+      "reason": "artist-not-found"
     }
   ]
 }

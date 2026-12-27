@@ -1,35 +1,35 @@
 {
-  "catalogUpdatedAt": "2026-12-26T11:52:27.468Z",
-  "auditedFor": "2026-12-26",
-  "totalPublished": 1894,
-  "greekPublished": 359,
+  "catalogUpdatedAt": "2026-12-27T11:59:41.614Z",
+  "auditedFor": "2026-12-27",
+  "totalPublished": 1891,
+  "greekPublished": 357,
   "imageCoverage": {
-    "withImage": 1064,
-    "withoutImage": 830
+    "withImage": 1062,
+    "withoutImage": 829
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 359,
-      "withImage": 317,
-      "withoutImage": 42
+      "events": 357,
+      "withImage": 316,
+      "withoutImage": 41
     },
     "NL": {
-      "events": 1417,
-      "withImage": 736,
-      "withoutImage": 681
+      "events": 1415,
+      "withImage": 735,
+      "withoutImage": 680
     },
     "BE": {
-      "events": 118,
+      "events": 119,
       "withImage": 11,
-      "withoutImage": 107
+      "withoutImage": 108
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 38,
+      "events": 37,
       "withImage": 37,
-      "withoutImage": 1,
-      "greekEvents": 38
+      "withoutImage": 0,
+      "greekEvents": 37
     },
     "festivalinfo": {
       "events": 20,
@@ -44,16 +44,16 @@
       "greekEvents": 8
     },
     "fuzzclub-calendar": {
-      "events": 2,
-      "withImage": 2,
+      "events": 1,
+      "withImage": 1,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 1
     },
     "gagarin-calendar": {
-      "events": 20,
-      "withImage": 20,
+      "events": 21,
+      "withImage": 21,
       "withoutImage": 0,
-      "greekEvents": 20
+      "greekEvents": 21
     },
     "more": {
       "events": 243,
@@ -62,14 +62,14 @@
       "greekEvents": 243
     },
     "official": {
-      "events": 7,
-      "withImage": 7,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1202,
-      "withImage": 439,
+      "events": 1203,
+      "withImage": 440,
       "withoutImage": 763,
       "greekEvents": 0
     },
@@ -80,16 +80,16 @@
       "greekEvents": 45
     },
     "venue-official": {
-      "events": 309,
-      "withImage": 301,
+      "events": 307,
+      "withImage": 299,
       "withoutImage": 8,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 20,
-      "withImage": 20,
+      "published": 21,
+      "withImage": 21,
       "warning": null
     },
     "floyd-calendar": {
@@ -98,12 +98,12 @@
       "warning": null
     },
     "fuzzclub-calendar": {
-      "published": 2,
-      "withImage": 2,
+      "published": 1,
+      "withImage": 1,
       "warning": null
     },
     "anclub-index": {
-      "published": 38,
+      "published": 37,
       "withImage": 37,
       "warning": null
     }
@@ -111,7 +111,7 @@
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 42,
+      "events": 41,
       "withImage": 41,
       "sources": [
         "anclub-index",
@@ -124,14 +124,13 @@
       "withImage": 21,
       "sources": [
         "gagarin-calendar",
-        "rocking",
-        "official"
+        "rocking"
       ]
     },
     {
       "name": "ΙΛΙΟΝ Plus",
-      "events": 16,
-      "withImage": 16,
+      "events": 17,
+      "withImage": 17,
       "sources": [
         "more"
       ]
@@ -146,8 +145,8 @@
     },
     {
       "name": "Kyttaro Live",
-      "events": 12,
-      "withImage": 12,
+      "events": 14,
+      "withImage": 14,
       "sources": [
         "more"
       ]
@@ -161,9 +160,25 @@
       ]
     },
     {
-      "name": "Fuzz Club",
+      "name": "Klakaz",
       "events": 11,
-      "withImage": 10,
+      "withImage": 11,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "B. & M. THEOCHARAKI FOUNDATION",
+      "events": 11,
+      "withImage": 11,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Fuzz Club",
+      "events": 10,
+      "withImage": 9,
       "sources": [
         "fuzzclub-calendar",
         "more",
@@ -171,17 +186,9 @@
       ]
     },
     {
-      "name": "Klakaz",
-      "events": 10,
-      "withImage": 10,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "B. & M. THEOCHARAKI FOUNDATION",
-      "events": 10,
-      "withImage": 10,
+      "name": "Half Note Jazz Club",
+      "events": 9,
+      "withImage": 9,
       "sources": [
         "more"
       ]
@@ -196,34 +203,9 @@
       ]
     },
     {
-      "name": "Piraeus Club Academy",
-      "events": 8,
-      "withImage": 7,
-      "sources": [
-        "more",
-        "rocking"
-      ]
-    },
-    {
-      "name": "Half Note Jazz Club",
-      "events": 8,
-      "withImage": 8,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "ARCH",
       "events": 8,
       "withImage": 8,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "AUX CLUB",
-      "events": 7,
-      "withImage": 7,
       "sources": [
         "more"
       ]
@@ -237,23 +219,23 @@
       ]
     },
     {
-      "name": "gazarte roof stage",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Circus Entertainment Hub",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "AUX CLUB",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -269,7 +251,16 @@
       ]
     },
     {
-      "name": "Universe | S-2000",
+      "name": "Piraeus Club Academy",
+      "events": 6,
+      "withImage": 5,
+      "sources": [
+        "more",
+        "rocking"
+      ]
+    },
+    {
+      "name": "gazarte roof stage",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -277,7 +268,7 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -301,7 +292,7 @@
       ]
     },
     {
-      "name": "Death Disco",
+      "name": "Universe | S-2000",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -317,6 +308,14 @@
       ]
     },
     {
+      "name": "Death Disco",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Eightball",
       "events": 4,
       "withImage": 1,
@@ -325,9 +324,9 @@
       ]
     },
     {
-      "name": "Μεγαρο Μουσικης Κομοτηνης",
-      "events": 3,
-      "withImage": 3,
+      "name": "Gagarin 205 Live Music Space",
+      "events": 4,
+      "withImage": 4,
       "sources": [
         "more"
       ]
@@ -397,39 +396,39 @@
       ]
     },
     {
-      "name": "Gagarin 205 Live Music Space",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Athens Concert Hall - Αιθ. Διδασκαλιας Συλλογου Οι Φιλοι της Μουσικης",
-      "events": 2,
-      "withImage": 2,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "SUNEL ARENA",
-      "events": 2,
-      "withImage": 2,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "METRON STAGE",
-      "events": 2,
-      "withImage": 2,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Roozbe - Art & Performance Space",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Συνεδριακο & Πολιτιστικο Κεντρο Πατρων",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "«THEATRON», (Th. Antigoni), Ellinikos Kosmos",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "ΣΤΟΑ Culture",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "UNDERFLOW RECORD STORE",
       "events": 2,
       "withImage": 2,
       "sources": [
