@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T14:39:44.024Z",
-  "catalogUpdatedAt": "2026-12-28T14:35:51.448Z",
-  "auditedFor": "2026-12-28",
+  "generatedAt": "2026-12-29T13:50:16.238Z",
+  "catalogUpdatedAt": "2026-12-29T13:46:24.205Z",
+  "auditedFor": "2026-12-29",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1885,
-    "eventPoster": 1059,
-    "artistPhoto": 425,
-    "noImage": 401,
-    "posterWithPhotoBackup": 463
+    "total": 1904,
+    "eventPoster": 1072,
+    "artistPhoto": 429,
+    "noImage": 403,
+    "posterWithPhotoBackup": 465
   },
   "byCountry": {
     "NL": {
-      "total": 1409,
-      "eventPoster": 731,
-      "artistPhoto": 353,
-      "noImage": 325,
-      "posterWithPhotoBackup": 386
+      "total": 1415,
+      "eventPoster": 733,
+      "artistPhoto": 355,
+      "noImage": 327,
+      "posterWithPhotoBackup": 387
     },
     "GR": {
-      "total": 357,
-      "eventPoster": 317,
+      "total": 367,
+      "eventPoster": 327,
       "artistPhoto": 15,
       "noImage": 25,
       "posterWithPhotoBackup": 70
     },
     "BE": {
-      "total": 119,
-      "eventPoster": 11,
-      "artistPhoto": 57,
+      "total": 122,
+      "eventPoster": 12,
+      "artistPhoto": 59,
       "noImage": 51,
-      "posterWithPhotoBackup": 7
+      "posterWithPhotoBackup": 8
     }
   },
   "missingReasons": {
-    "artist-not-found": 161,
+    "artist-not-found": 162,
     "album-cover-rejected": 113,
     "artist-has-no-photo": 11,
-    "ambiguous-artist": 110,
+    "ambiguous-artist": 111,
     "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1190,
+      "deezer": 1200,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -58,14 +58,6 @@
   },
   "missingNext14Days": 33,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-449754",
-      "artist": "Classic Hits",
-      "date": "2026-12-28",
-      "country": "NL",
-      "venue": "Grenswerk",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-449755",
       "artist": "Classic Hits",
@@ -321,9 +313,7 @@
       "country": "NL",
       "venue": "Muziekgieterij",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
       "id": "venue-paradiso-2027-01-12-mark-reeder",
       "artist": "Mark Reeder",
@@ -331,7 +321,9 @@
       "country": "NL",
       "venue": "Paradiso",
       "reason": "album-cover-rejected"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-503584",
       "artist": "Slow Mass",
@@ -643,6 +635,14 @@
       "country": "BE",
       "venue": "Botanique",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-508858",
+      "artist": "Manos Trio",
+      "date": "2027-01-22",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
     }
   ]
 }

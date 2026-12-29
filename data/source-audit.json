@@ -1,39 +1,39 @@
 {
-  "catalogUpdatedAt": "2026-12-28T14:35:51.448Z",
-  "auditedFor": "2026-12-28",
-  "totalPublished": 1889,
-  "greekPublished": 357,
+  "catalogUpdatedAt": "2026-12-29T13:46:24.205Z",
+  "auditedFor": "2026-12-29",
+  "totalPublished": 1906,
+  "greekPublished": 367,
   "imageCoverage": {
-    "withImage": 1063,
-    "withoutImage": 826
+    "withImage": 1074,
+    "withoutImage": 832
   },
   "imageCoverageByCountry": {
     "NL": {
-      "events": 1413,
+      "events": 1417,
       "withImage": 735,
-      "withoutImage": 678
+      "withoutImage": 682
     },
     "GR": {
-      "events": 357,
-      "withImage": 317,
+      "events": 367,
+      "withImage": 327,
       "withoutImage": 40
     },
     "BE": {
-      "events": 119,
-      "withImage": 11,
-      "withoutImage": 108
+      "events": 122,
+      "withImage": 12,
+      "withoutImage": 110
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 37,
-      "withImage": 37,
+      "events": 38,
+      "withImage": 38,
       "withoutImage": 0,
-      "greekEvents": 37
+      "greekEvents": 38
     },
     "festivalinfo": {
-      "events": 20,
-      "withImage": 3,
+      "events": 21,
+      "withImage": 4,
       "withoutImage": 17,
       "greekEvents": 0
     },
@@ -44,16 +44,16 @@
       "greekEvents": 8
     },
     "gagarin-calendar": {
-      "events": 19,
-      "withImage": 19,
+      "events": 12,
+      "withImage": 12,
       "withoutImage": 0,
-      "greekEvents": 19
+      "greekEvents": 12
     },
     "more": {
-      "events": 246,
-      "withImage": 246,
+      "events": 262,
+      "withImage": 262,
       "withoutImage": 0,
-      "greekEvents": 246
+      "greekEvents": 262
     },
     "official": {
       "events": 7,
@@ -62,9 +62,9 @@
       "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1202,
-      "withImage": 441,
-      "withoutImage": 761,
+      "events": 1214,
+      "withImage": 447,
+      "withoutImage": 767,
       "greekEvents": 0
     },
     "rocking": {
@@ -74,16 +74,16 @@
       "greekEvents": 44
     },
     "venue-official": {
-      "events": 306,
-      "withImage": 298,
+      "events": 300,
+      "withImage": 292,
       "withoutImage": 8,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 19,
-      "withImage": 19,
+      "published": 12,
+      "withImage": 12,
       "warning": null
     },
     "floyd-calendar": {
@@ -97,29 +97,19 @@
       "warning": "No published events; inspect runner logs / seasonality."
     },
     "anclub-index": {
-      "published": 37,
-      "withImage": 37,
+      "published": 38,
+      "withImage": 38,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 41,
-      "withImage": 41,
+      "events": 43,
+      "withImage": 43,
       "sources": [
         "anclub-index",
         "more"
-      ]
-    },
-    {
-      "name": "Gagarin 205",
-      "events": 22,
-      "withImage": 20,
-      "sources": [
-        "gagarin-calendar",
-        "rocking",
-        "official"
       ]
     },
     {
@@ -136,6 +126,16 @@
       "withImage": 0,
       "sources": [
         "rocking"
+      ]
+    },
+    {
+      "name": "Gagarin 205",
+      "events": 15,
+      "withImage": 13,
+      "sources": [
+        "gagarin-calendar",
+        "rocking",
+        "official"
       ]
     },
     {
@@ -156,6 +156,14 @@
     },
     {
       "name": "Klakaz",
+      "events": 12,
+      "withImage": 12,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Gagarin 205 Live Music Space",
       "events": 11,
       "withImage": 11,
       "sources": [
@@ -180,6 +188,14 @@
       ]
     },
     {
+      "name": "Half Note Jazz Club",
+      "events": 9,
+      "withImage": 9,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Floyd Live Music Venue",
       "events": 9,
       "withImage": 9,
@@ -189,7 +205,7 @@
       ]
     },
     {
-      "name": "Half Note Jazz Club",
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
       "events": 8,
       "withImage": 8,
       "sources": [
@@ -205,7 +221,7 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
+      "name": "CHRISTMAS THEATER",
       "events": 7,
       "withImage": 7,
       "sources": [
@@ -213,9 +229,9 @@
       ]
     },
     {
-      "name": "CHRISTMAS THEATER",
-      "events": 7,
-      "withImage": 7,
+      "name": "Circus Entertainment Hub",
+      "events": 6,
+      "withImage": 6,
       "sources": [
         "more"
       ]
@@ -254,15 +270,7 @@
       ]
     },
     {
-      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
-      "events": 5,
-      "withImage": 5,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Circus Entertainment Hub",
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -283,14 +291,6 @@
       "withImage": 2,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "MIKRI SKINI - Mikri Skini",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -318,6 +318,14 @@
       ]
     },
     {
+      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Eightball",
       "events": 4,
       "withImage": 1,
@@ -326,31 +334,15 @@
       ]
     },
     {
-      "name": "Gagarin 205 Live Music Space",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Αλσος λαιβ",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Route 06",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "MIKRI SKINI - Mikri Skini",
       "events": 3,
       "withImage": 3,
       "sources": [
@@ -383,6 +375,14 @@
     },
     {
       "name": "ΣΤΟΑ Culture",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Αλσος λαιβ",
       "events": 2,
       "withImage": 2,
       "sources": [
@@ -431,7 +431,7 @@
     }
   ],
   "venueWarnings": {
-    "gagarin": "",
+    "gagarin": "Official venue calendar is not iCalendar",
     "floyd": "",
     "fuzz": "Invalid Fuzz iCalendar feed",
     "anclub": ""
