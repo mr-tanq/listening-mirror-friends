@@ -1,79 +1,64 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T13:50:16.238Z",
-  "catalogUpdatedAt": "2026-12-29T13:46:24.205Z",
-  "auditedFor": "2026-12-29",
+  "generatedAt": "2026-12-30T13:05:44.222Z",
+  "catalogUpdatedAt": "2026-12-30T13:01:50.921Z",
+  "auditedFor": "2026-12-30",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1904,
-    "eventPoster": 1072,
-    "artistPhoto": 429,
-    "noImage": 403,
-    "posterWithPhotoBackup": 465
+    "total": 1923,
+    "eventPoster": 1077,
+    "artistPhoto": 438,
+    "noImage": 408,
+    "posterWithPhotoBackup": 469
   },
   "byCountry": {
-    "NL": {
-      "total": 1415,
-      "eventPoster": 733,
-      "artistPhoto": 355,
-      "noImage": 327,
-      "posterWithPhotoBackup": 387
-    },
     "GR": {
       "total": 367,
       "eventPoster": 327,
-      "artistPhoto": 15,
-      "noImage": 25,
-      "posterWithPhotoBackup": 70
+      "artistPhoto": 16,
+      "noImage": 24,
+      "posterWithPhotoBackup": 69
+    },
+    "NL": {
+      "total": 1432,
+      "eventPoster": 738,
+      "artistPhoto": 362,
+      "noImage": 332,
+      "posterWithPhotoBackup": 392
     },
     "BE": {
-      "total": 122,
+      "total": 124,
       "eventPoster": 12,
-      "artistPhoto": 59,
-      "noImage": 51,
+      "artistPhoto": 60,
+      "noImage": 52,
       "posterWithPhotoBackup": 8
     }
   },
   "missingReasons": {
-    "artist-not-found": 162,
-    "album-cover-rejected": 113,
+    "artist-not-found": 163,
+    "album-cover-rejected": 116,
     "artist-has-no-photo": 11,
-    "ambiguous-artist": 111,
+    "ambiguous-artist": 112,
     "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1200,
+      "deezer": 1207,
       "manual-pin": 4
     },
     "theAudioDB": {
-      "attempted": 13,
+      "attempted": 14,
       "failuresByReason": {
-        "artist-not-in-provider": 13
+        "artist-not-in-provider": 13,
+        "photo-license-not-confirmed": 1
       }
     }
   },
-  "missingNext14Days": 33,
+  "missingNext14Days": 34,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-449755",
-      "artist": "Classic Hits",
-      "date": "2026-12-29",
-      "country": "NL",
-      "venue": "Grenswerk",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "rocking-20261229-27644",
-      "artist": "Mechanimal",
-      "date": "2026-12-29",
-      "country": "GR",
-      "venue": "Ίλιον Plus",
-      "reason": "album-cover-rejected"
-    },
     {
       "id": "podiuminfo-449756",
       "artist": "Classic Hits",
@@ -243,6 +228,14 @@
       "reason": "artist-has-no-photo"
     },
     {
+      "id": "podiuminfo-509108",
+      "artist": "D'r Neffe",
+      "date": "2027-01-09",
+      "country": "NL",
+      "venue": "Vera",
+      "reason": "artist-not-found"
+    },
+    {
       "id": "podiuminfo-494633",
       "artist": "Hackberry",
       "date": "2027-01-09",
@@ -321,9 +314,7 @@
       "country": "NL",
       "venue": "Paradiso",
       "reason": "album-cover-rejected"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
       "id": "podiuminfo-503584",
       "artist": "Slow Mass",
@@ -339,7 +330,9 @@
       "country": "NL",
       "venue": "Willemeen",
       "reason": "artist-not-found"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-508623",
       "artist": "Clash voorronde #1",
@@ -642,6 +635,22 @@
       "date": "2027-01-22",
       "country": "NL",
       "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-508140",
+      "artist": "MASSA",
+      "date": "2027-01-22",
+      "country": "NL",
+      "venue": "Paard",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-446878",
+      "artist": "The Fortunate Sons",
+      "date": "2027-01-22",
+      "country": "NL",
+      "venue": "Bibelot",
       "reason": "album-cover-rejected"
     }
   ]

@@ -1,43 +1,7 @@
 {
-  "generatedAt": "2026-12-29T13:49:45.703Z",
+  "generatedAt": "2026-12-30T13:05:13.514Z",
   "note": "Official artwork matched to catalogue concerts. Images can be direct-linked from validated official public event pages without rehosting when imageUse is direct-link. Explicitly permitted assets remain separately supported; pending and denied do not publish.",
   "candidates": [
-    {
-      "eventId": "venue-013-2026-12-29-40up-big-bang",
-      "venue": "013",
-      "eventUrl": "https://www.013.nl/programma/161850/40up-big-bang",
-      "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/40-UP-FACEBOOK-HEADER-LETS-DANCE.jpg?mtime=1792419968",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-479032",
-      "venue": "doornroosje",
-      "eventUrl": "https://www.doornroosje.nl/event/black-bottle-riot-11/",
-      "image": "https://www.doornroosje.nl/app/uploads/2026/06/WEB-foto-2-1-1200x630.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-479875",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/maria-iskariot-kaat-van-stralen-en-grote-geelstaart/2905984",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/mariaiskariot1-1781596607.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "podiuminfo-505409",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/rosie-stuart/2959764",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Rosie-Stuart-by-Titus-Simoens-scaled-1796119995.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
     {
       "eventId": "venue-doornroosje-2026-12-30-40up",
       "venue": "doornroosje",
@@ -2034,7 +1998,7 @@
       "eventId": "venue-paradiso-2027-02-14-nathan-kofi",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/sonic-journey/2966091",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/sonnnnn.jpg",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Sonic-Journey-LR-web-1798035809.jpg",
       "confidence": 1,
       "published": true,
       "displayMode": "direct-link"
@@ -4827,12 +4791,12 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-patronaat-2027-04-09-apollo-brown",
+      "eventId": "podiuminfo-508040",
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/apollo-brown-skyzoo-philmore-greene-easy-luxury-tour-part-ii-09-04-27/",
       "image": "https://patronaat.nl/app/uploads/2026/12/AB-x-Sky-x-Cam-Kirk_2-scaled.jpg",
       "confidence": 1,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
@@ -4854,48 +4818,57 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-effenaar-2027-04-09-kensington",
+      "eventId": "podiuminfo-492407",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/jools-holland-and-his-rhythm-and-blues-orchestra/2921821",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Jools_Press23_ML-1209-ret.-C-2025-Michael-Leckie-1788180497.jpg",
+      "confidence": 0.9,
+      "published": false,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "podiuminfo-505629",
       "venue": "effenaar",
       "eventUrl": "https://www.effenaar.nl/agenda/kensington",
       "image": "https://d12y285rxlbnxt.cloudfront.net/2026-11/%20%E2%80%93%201920x1080%20Website%20kensington.png",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-04-09-laura-veirs",
+      "eventId": "podiuminfo-491394",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/laura-veirs/2921825",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/LVCoverPhotoHiRes-1787661813.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-013-2027-04-09-palaye-royale",
+      "eventId": "podiuminfo-497057",
       "venue": "013",
       "eventUrl": "https://www.013.nl/programma/160890/palaye-royale",
       "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/playe-royale-banner-090427.jpg?mtime=1790843554",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-patronaat-2027-04-09-ray-noise",
+      "eventId": "podiuminfo-499344",
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/ray-noise-09-04-27/",
       "image": "https://patronaat.nl/app/uploads/2026/10/04-1024x473.png",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-04-09-the-lilacs",
+      "eventId": "podiuminfo-463117",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/the-lilacs/2886901",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Lilacs-1777275908.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
@@ -6163,6 +6136,24 @@
       "venue": "013",
       "eventUrl": "https://www.013.nl/programma/161691/the-clarks-with-special-guests-rinus-gerritsen-cesar-zuiderwijk",
       "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/clarks-graysc.jpg?mtime=1791895908",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-patronaat-2027-05-28-complexity-presents-trha",
+      "venue": "patronaat",
+      "eventUrl": "https://patronaat.nl/event/complexity-presents-trha-28-05-27/",
+      "image": "https://patronaat.nl/app/uploads/2026/11/Trha-promo-e1795768839994.jpeg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-effenaar-2027-05-28-matt-nash",
+      "venue": "effenaar",
+      "eventUrl": "https://www.effenaar.nl/agenda/matt-nash",
+      "image": "https://d12y285rxlbnxt.cloudfront.net/2026-12/%20%E2%80%93%201920x1080%20Website%20matt%20nash.png",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
