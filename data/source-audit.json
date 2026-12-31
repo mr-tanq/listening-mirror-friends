@@ -1,40 +1,40 @@
 {
-  "catalogUpdatedAt": "2026-12-30T13:01:50.921Z",
-  "auditedFor": "2026-12-30",
-  "totalPublished": 1923,
-  "greekPublished": 367,
+  "catalogUpdatedAt": "2026-12-31T13:21:00.043Z",
+  "auditedFor": "2026-12-31",
+  "totalPublished": 1930,
+  "greekPublished": 363,
   "imageCoverage": {
-    "withImage": 1077,
-    "withoutImage": 846
+    "withImage": 1070,
+    "withoutImage": 860
   },
   "imageCoverageByCountry": {
-    "GR": {
-      "events": 367,
-      "withImage": 327,
-      "withoutImage": 40
-    },
     "NL": {
-      "events": 1432,
-      "withImage": 738,
-      "withoutImage": 694
+      "events": 1440,
+      "withImage": 734,
+      "withoutImage": 706
+    },
+    "GR": {
+      "events": 363,
+      "withImage": 324,
+      "withoutImage": 39
     },
     "BE": {
-      "events": 124,
+      "events": 127,
       "withImage": 12,
-      "withoutImage": 112
+      "withoutImage": 115
     }
   },
   "sources": {
     "anclub-index": {
-      "events": 37,
-      "withImage": 37,
+      "events": 36,
+      "withImage": 36,
       "withoutImage": 0,
-      "greekEvents": 37
+      "greekEvents": 36
     },
     "festivalinfo": {
-      "events": 22,
+      "events": 23,
       "withImage": 4,
-      "withoutImage": 18,
+      "withoutImage": 19,
       "greekEvents": 0
     },
     "floyd-calendar": {
@@ -44,27 +44,27 @@
       "greekEvents": 8
     },
     "gagarin-calendar": {
-      "events": 23,
+      "events": 22,
       "withImage": 22,
-      "withoutImage": 1,
-      "greekEvents": 23
+      "withoutImage": 0,
+      "greekEvents": 22
     },
     "more": {
-      "events": 254,
-      "withImage": 254,
+      "events": 251,
+      "withImage": 251,
       "withoutImage": 0,
-      "greekEvents": 254
+      "greekEvents": 251
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 7,
+      "withImage": 7,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1233,
-      "withImage": 453,
-      "withoutImage": 780,
+      "events": 1246,
+      "withImage": 452,
+      "withoutImage": 794,
       "greekEvents": 0
     },
     "rocking": {
@@ -74,15 +74,15 @@
       "greekEvents": 43
     },
     "venue-official": {
-      "events": 297,
-      "withImage": 289,
+      "events": 294,
+      "withImage": 286,
       "withoutImage": 8,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 23,
+      "published": 22,
       "withImage": 22,
       "warning": null
     },
@@ -97,16 +97,16 @@
       "warning": "No published events; inspect runner logs / seasonality."
     },
     "anclub-index": {
-      "published": 37,
-      "withImage": 37,
+      "published": 36,
+      "withImage": 36,
       "warning": null
     }
   },
   "topGreekVenues": [
     {
       "name": "AN Club",
-      "events": 42,
-      "withImage": 42,
+      "events": 41,
+      "withImage": 41,
       "sources": [
         "anclub-index",
         "more"
@@ -115,10 +115,11 @@
     {
       "name": "Gagarin 205",
       "events": 25,
-      "withImage": 22,
+      "withImage": 23,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
       ]
     },
     {
@@ -155,8 +156,8 @@
     },
     {
       "name": "Klakaz",
-      "events": 12,
-      "withImage": 12,
+      "events": 11,
+      "withImage": 11,
       "sources": [
         "more"
       ]
@@ -204,11 +205,12 @@
       ]
     },
     {
-      "name": "Circus Entertainment Hub",
-      "events": 7,
+      "name": "Piraeus Club Academy",
+      "events": 8,
       "withImage": 7,
       "sources": [
-        "more"
+        "more",
+        "rocking"
       ]
     },
     {
@@ -228,15 +230,6 @@
       ]
     },
     {
-      "name": "Piraeus Club Academy",
-      "events": 7,
-      "withImage": 6,
-      "sources": [
-        "more",
-        "rocking"
-      ]
-    },
-    {
       "name": "AUX CLUB",
       "events": 6,
       "withImage": 6,
@@ -253,19 +246,19 @@
       ]
     },
     {
+      "name": "Circus Entertainment Hub",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Temple Athens",
       "events": 6,
       "withImage": 0,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
-      "events": 5,
-      "withImage": 5,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -301,6 +294,14 @@
       ]
     },
     {
+      "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "gazarte - origin stage",
       "events": 4,
       "withImage": 4,
@@ -314,22 +315,6 @@
       "withImage": 1,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "Route 06",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Αλσος λαιβ",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
       ]
     },
     {
@@ -381,6 +366,22 @@
       ]
     },
     {
+      "name": "Doors Live Art Athens",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Route 06",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Σταυρος του Νοτου Plus",
       "events": 2,
       "withImage": 2,
@@ -405,6 +406,14 @@
       ]
     },
     {
+      "name": "Αλσος λαιβ",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "«Σπιτι του Ελυτη» Μουσειο",
       "events": 2,
       "withImage": 2,
@@ -418,14 +427,6 @@
       "withImage": 1,
       "sources": [
         "rocking"
-      ]
-    },
-    {
-      "name": "Μεγαρο Μουσικης Κομοτηνης",
-      "events": 2,
-      "withImage": 2,
-      "sources": [
-        "more"
       ]
     }
   ],

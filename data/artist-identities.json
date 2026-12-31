@@ -1212,6 +1212,10 @@
     "ultrajazz x tivolivredenburg": {
       "retryAfter": "2027-01-01",
       "reason": "HTTP 503"
+    },
+    "epex 2027": {
+      "retryAfter": "2027-01-02",
+      "reason": "HTTP 503"
     }
   }
 }

@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T13:05:44.222Z",
-  "catalogUpdatedAt": "2026-12-30T13:01:50.921Z",
-  "auditedFor": "2026-12-30",
+  "generatedAt": "2026-12-31T13:25:02.092Z",
+  "catalogUpdatedAt": "2026-12-31T13:21:00.043Z",
+  "auditedFor": "2026-12-31",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1923,
-    "eventPoster": 1077,
-    "artistPhoto": 438,
-    "noImage": 408,
-    "posterWithPhotoBackup": 469
+    "total": 1930,
+    "eventPoster": 1071,
+    "artistPhoto": 444,
+    "noImage": 415,
+    "posterWithPhotoBackup": 471
   },
   "byCountry": {
-    "GR": {
-      "total": 367,
-      "eventPoster": 327,
-      "artistPhoto": 16,
-      "noImage": 24,
-      "posterWithPhotoBackup": 69
-    },
     "NL": {
-      "total": 1432,
-      "eventPoster": 738,
-      "artistPhoto": 362,
-      "noImage": 332,
+      "total": 1440,
+      "eventPoster": 735,
+      "artistPhoto": 367,
+      "noImage": 338,
       "posterWithPhotoBackup": 392
     },
+    "GR": {
+      "total": 363,
+      "eventPoster": 324,
+      "artistPhoto": 15,
+      "noImage": 24,
+      "posterWithPhotoBackup": 71
+    },
     "BE": {
-      "total": 124,
+      "total": 127,
       "eventPoster": 12,
-      "artistPhoto": 60,
-      "noImage": 52,
+      "artistPhoto": 62,
+      "noImage": 53,
       "posterWithPhotoBackup": 8
     }
   },
   "missingReasons": {
     "artist-not-found": 163,
-    "album-cover-rejected": 116,
+    "album-cover-rejected": 119,
     "artist-has-no-photo": 11,
-    "ambiguous-artist": 112,
+    "ambiguous-artist": 116,
     "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1207,
+      "deezer": 1214,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -57,24 +57,8 @@
       }
     }
   },
-  "missingNext14Days": 34,
+  "missingNext14Days": 37,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-449756",
-      "artist": "Classic Hits",
-      "date": "2026-12-30",
-      "country": "NL",
-      "venue": "Grenswerk",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-505468",
-      "artist": "Onveilig Gevoel",
-      "date": "2026-12-30",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-508054",
       "artist": "Spekkedikken Live",
@@ -330,9 +314,7 @@
       "country": "NL",
       "venue": "Willemeen",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
       "id": "podiuminfo-508623",
       "artist": "Clash voorronde #1",
@@ -372,7 +354,9 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-453878",
       "artist": "ACinDC",
@@ -652,6 +636,46 @@
       "country": "NL",
       "venue": "Bibelot",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-450998",
+      "artist": "The James Brown Experience",
+      "date": "2027-01-22",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-502142",
+      "artist": "TORN FROM OBLIVION",
+      "date": "2027-01-22",
+      "country": "NL",
+      "venue": "dB's",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "venue-patronaat-2027-01-23-90-s-now",
+      "artist": "90'S NOW",
+      "date": "2027-01-23",
+      "country": "NL",
+      "venue": "Patronaat",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-453535",
+      "artist": "ACinDC",
+      "date": "2027-01-23",
+      "country": "NL",
+      "venue": "Grenswerk",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-456897",
+      "artist": "Breder dan Klassiek",
+      "date": "2027-01-23",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
     }
   ]
 }
