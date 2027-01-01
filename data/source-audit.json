@@ -1,27 +1,27 @@
 {
-  "catalogUpdatedAt": "2026-12-31T13:21:00.043Z",
-  "auditedFor": "2026-12-31",
-  "totalPublished": 1930,
-  "greekPublished": 363,
+  "catalogUpdatedAt": "2027-01-01T13:52:21.042Z",
+  "auditedFor": "2027-01-01",
+  "totalPublished": 1934,
+  "greekPublished": 357,
   "imageCoverage": {
-    "withImage": 1070,
-    "withoutImage": 860
+    "withImage": 1064,
+    "withoutImage": 870
   },
   "imageCoverageByCountry": {
-    "NL": {
-      "events": 1440,
-      "withImage": 734,
-      "withoutImage": 706
-    },
     "GR": {
-      "events": 363,
-      "withImage": 324,
+      "events": 357,
+      "withImage": 318,
       "withoutImage": 39
     },
+    "NL": {
+      "events": 1448,
+      "withImage": 733,
+      "withoutImage": 715
+    },
     "BE": {
-      "events": 127,
-      "withImage": 12,
-      "withoutImage": 115
+      "events": 129,
+      "withImage": 13,
+      "withoutImage": 116
     }
   },
   "sources": {
@@ -32,9 +32,9 @@
       "greekEvents": 36
     },
     "festivalinfo": {
-      "events": 23,
+      "events": 24,
       "withImage": 4,
-      "withoutImage": 19,
+      "withoutImage": 20,
       "greekEvents": 0
     },
     "floyd-calendar": {
@@ -44,27 +44,27 @@
       "greekEvents": 8
     },
     "gagarin-calendar": {
-      "events": 22,
-      "withImage": 22,
+      "events": 23,
+      "withImage": 23,
       "withoutImage": 0,
-      "greekEvents": 22
+      "greekEvents": 23
     },
     "more": {
-      "events": 251,
-      "withImage": 251,
+      "events": 245,
+      "withImage": 245,
       "withoutImage": 0,
-      "greekEvents": 251
+      "greekEvents": 245
     },
     "official": {
-      "events": 7,
-      "withImage": 7,
+      "events": 6,
+      "withImage": 6,
       "withoutImage": 0,
-      "greekEvents": 3
+      "greekEvents": 2
     },
     "podiuminfo-agenda": {
-      "events": 1246,
-      "withImage": 452,
-      "withoutImage": 794,
+      "events": 1261,
+      "withImage": 458,
+      "withoutImage": 803,
       "greekEvents": 0
     },
     "rocking": {
@@ -74,16 +74,16 @@
       "greekEvents": 43
     },
     "venue-official": {
-      "events": 294,
-      "withImage": 286,
+      "events": 288,
+      "withImage": 280,
       "withoutImage": 8,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 22,
-      "withImage": 22,
+      "published": 23,
+      "withImage": 23,
       "warning": null
     },
     "floyd-calendar": {
@@ -118,8 +118,7 @@
       "withImage": 23,
       "sources": [
         "gagarin-calendar",
-        "rocking",
-        "official"
+        "rocking"
       ]
     },
     {
@@ -318,14 +317,6 @@
       ]
     },
     {
-      "name": "MIKRI SKINI - Mikri Skini",
-      "events": 3,
-      "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "gazarte roof stage",
       "events": 3,
       "withImage": 3,
@@ -353,14 +344,6 @@
       "name": "Gagarin 205 Live Music Space",
       "events": 3,
       "withImage": 3,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Oddity Club",
-      "events": 2,
-      "withImage": 2,
       "sources": [
         "more"
       ]
@@ -427,6 +410,22 @@
       "withImage": 1,
       "sources": [
         "rocking"
+      ]
+    },
+    {
+      "name": "MIKRI SKINI - Mikri Skini",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Μεγαρο Μουσικης Κομοτηνης",
+      "events": 2,
+      "withImage": 2,
+      "sources": [
+        "more"
       ]
     }
   ],

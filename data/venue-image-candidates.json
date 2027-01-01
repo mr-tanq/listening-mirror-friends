@@ -1,61 +1,7 @@
 {
-  "generatedAt": "2026-12-31T13:24:28.253Z",
+  "generatedAt": "2027-01-01T13:55:41.955Z",
   "note": "Official artwork matched to catalogue concerts. Images can be direct-linked from validated official public event pages without rehosting when imageUse is direct-link. Explicitly permitted assets remain separately supported; pending and denied do not publish.",
   "candidates": [
-    {
-      "eventId": "venue-effenaar-2026-12-31-effenaar-oud-nieuw-2026",
-      "venue": "effenaar",
-      "eventUrl": "https://www.effenaar.nl/agenda/effenaar-oud-nieuw-2026",
-      "image": "https://d12y285rxlbnxt.cloudfront.net/styles/1400w/s3/2026-09/Effenaar%20O%26N%20%E2%80%93%204-5%20met%20programma%20copy.jpg?itok=LBOHt6lw",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "venue-doornroosje-2026-12-31-parasol-nye",
-      "venue": "doornroosje",
-      "eventUrl": "https://www.doornroosje.nl/event/parasol-nye-5/",
-      "image": "https://www.doornroosje.nl/app/uploads/2026/11/teaser-banner-1920x1080-1-1200x630.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "venue-patronaat-2026-12-31-patronaatje-tot-t-gaatje",
-      "venue": "patronaat",
-      "eventUrl": "https://patronaat.nl/event/patronaatje-tot-t-gaatje-31-12-26/",
-      "image": "https://patronaat.nl/app/uploads/2026/10/PTHG-vierkant-scaled.png",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "venue-paradiso-2026-12-31-stardust-jitterbuggin-met-amsterdam-beatclub",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/amsterdam-beatclub-stardust-nye/2943006",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Its-Natty-Time-1795173406.png",
-      "confidence": 1,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "venue-paradiso-2026-12-31-wavecave",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/wavecave/2960363",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/facebook-wavecave.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
-      "eventId": "venue-paradiso-2026-12-31-we-love-80s",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/we-love-80s-oud-nieuw/2932040",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/WeLove80s-banner-kleur-LR.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
     {
       "eventId": "venue-patronaat-2027-01-01-nieuwjaarsgala",
       "venue": "patronaat",
@@ -364,6 +310,15 @@
       "eventUrl": "https://www.paradiso.nl/programma/zuco-103/2837590",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/zuco-lowres-1772630350.jpg",
       "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-01-14-ascha",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/dip-club-kids-presentsluxtura/2962834",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/website-paradiso.jpg",
+      "confidence": 1,
       "published": true,
       "displayMode": "direct-link"
     },
@@ -4152,6 +4107,15 @@
       "displayMode": "direct-link"
     },
     {
+      "eventId": "podiuminfo-500062",
+      "venue": "paard",
+      "eventUrl": "https://www.paard.nl/event/edwin-evers-band-4/",
+      "image": "https://www.paard.nl/wp-content/uploads/2026/10/PAARD_EDWIN-EVERS_1080x450px.jpg?t=1798710625&t=1798710625",
+      "confidence": 0.9,
+      "published": false,
+      "displayMode": "direct-link"
+    },
+    {
       "eventId": "podiuminfo-499938",
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/honahlei-support-26-03-27/",
@@ -4854,21 +4818,30 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-013-2027-04-11-dragonforce",
+      "eventId": "podiuminfo-496005",
       "venue": "013",
       "eventUrl": "https://www.013.nl/programma/157445/dragonforce",
       "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/DRAGONFORCE-banner-110427_2026-09-18-102847_ukwj.jpg?mtime=1790103584",
+      "confidence": 0.9,
+      "published": false,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "podiuminfo-501454",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/eskalatie-allus-fietsband-skas-fest/2948118",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/ALLUS-presskit-062026-www.pulsevisuals.nl-067.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-04-11-fright-years",
+      "eventId": "podiuminfo-497563",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/fright-years/2940795",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/FY_NBW_DumiVisuals_Band-10-2.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
@@ -4881,25 +4854,25 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-patronaat-2027-04-11-motorpsycho",
+      "eventId": "podiuminfo-498459",
       "venue": "patronaat",
       "eventUrl": "https://patronaat.nl/event/motorpsycho-11-04-27/",
       "image": "https://patronaat.nl/app/uploads/2026/10/Motorpsycho-e1791882541101-1024x629.png",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-effenaar-2027-04-11-the-elvis-concert",
+      "eventId": "podiuminfo-471866",
       "venue": "effenaar",
       "eventUrl": "https://www.effenaar.nl/agenda/elvis-concert2027",
       "image": "https://d12y285rxlbnxt.cloudfront.net/2026-05/%20%E2%80%93%201920x1080%20Website_1.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-doornroosje-2027-04-11-uuhai-manticora-e-a",
+      "eventId": "podiuminfo-477739",
       "venue": "doornroosje",
       "eventUrl": "https://www.doornroosje.nl/event/uuhai/",
       "image": "https://www.doornroosje.nl/app/uploads/2026/05/Uuhai-Photo-3-1200x630.jpg",
@@ -5619,6 +5592,15 @@
       "displayMode": "direct-link"
     },
     {
+      "eventId": "venue-paard-2027-05-01-bettie-serveert",
+      "venue": "paard",
+      "eventUrl": "https://www.paard.nl/event/bettie-serveert-4/",
+      "image": "https://www.paard.nl/wp-content/uploads/2026/04/PRDps_Mailheader-BETTIE-SERVEERT.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
       "eventId": "venue-paradiso-2027-05-01-dj-isis",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/35-jaar-dj-isis/2943286",
@@ -6154,6 +6136,15 @@
       "venue": "effenaar",
       "eventUrl": "https://www.effenaar.nl/agenda/kollektiv-04-sleepless-kollective",
       "image": "https://d12y285rxlbnxt.cloudfront.net/2026-12/Liggend%20-%20Website%20Headerr%20%234.jpg",
+      "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-05-30-elmer",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/elmer/2959340",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/Persfoto-Elmer-1788267679.jpg",
       "confidence": 0.9,
       "published": true,
       "displayMode": "direct-link"

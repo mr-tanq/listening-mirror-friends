@@ -1134,7 +1134,7 @@
       "reason": "not-found"
     },
     "acindc": {
-      "retryAfter": "2026-12-21",
+      "retryAfter": "2027-02-15",
       "reason": "identified-without-free-photo"
     },
     "tribute to the cats band": {
@@ -1210,11 +1210,15 @@
       "reason": "not-found"
     },
     "ultrajazz x tivolivredenburg": {
-      "retryAfter": "2027-01-01",
-      "reason": "HTTP 503"
+      "retryAfter": "2027-01-31",
+      "reason": "not-found"
     },
     "epex 2027": {
       "retryAfter": "2027-01-02",
+      "reason": "HTTP 503"
+    },
+    "nationaal jeugd fanfare orkest": {
+      "retryAfter": "2027-01-03",
       "reason": "HTTP 503"
     }
   }

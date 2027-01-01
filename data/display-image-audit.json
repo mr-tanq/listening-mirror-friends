@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T13:25:02.092Z",
-  "catalogUpdatedAt": "2026-12-31T13:21:00.043Z",
-  "auditedFor": "2026-12-31",
+  "generatedAt": "2027-01-01T13:56:14.378Z",
+  "catalogUpdatedAt": "2027-01-01T13:52:21.042Z",
+  "auditedFor": "2027-01-01",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
     "total": 1930,
-    "eventPoster": 1071,
-    "artistPhoto": 444,
-    "noImage": 415,
-    "posterWithPhotoBackup": 471
+    "eventPoster": 1062,
+    "artistPhoto": 449,
+    "noImage": 419,
+    "posterWithPhotoBackup": 475
   },
   "byCountry": {
-    "NL": {
-      "total": 1440,
-      "eventPoster": 735,
-      "artistPhoto": 367,
-      "noImage": 338,
-      "posterWithPhotoBackup": 392
-    },
     "GR": {
-      "total": 363,
-      "eventPoster": 324,
+      "total": 357,
+      "eventPoster": 318,
       "artistPhoto": 15,
       "noImage": 24,
-      "posterWithPhotoBackup": 71
+      "posterWithPhotoBackup": 73
+    },
+    "NL": {
+      "total": 1444,
+      "eventPoster": 731,
+      "artistPhoto": 371,
+      "noImage": 342,
+      "posterWithPhotoBackup": 393
     },
     "BE": {
-      "total": 127,
-      "eventPoster": 12,
-      "artistPhoto": 62,
+      "total": 129,
+      "eventPoster": 13,
+      "artistPhoto": 63,
       "noImage": 53,
-      "posterWithPhotoBackup": 8
+      "posterWithPhotoBackup": 9
     }
   },
   "missingReasons": {
-    "artist-not-found": 163,
-    "album-cover-rejected": 119,
+    "album-cover-rejected": 121,
+    "artist-not-found": 164,
     "artist-has-no-photo": 11,
-    "ambiguous-artist": 116,
+    "ambiguous-artist": 117,
     "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1214,
+      "deezer": 1223,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -57,16 +57,8 @@
       }
     }
   },
-  "missingNext14Days": 37,
+  "missingNext14Days": 43,
   "missingNext14DaysSamples": [
-    {
-      "id": "podiuminfo-508054",
-      "artist": "Spekkedikken Live",
-      "date": "2026-12-31",
-      "country": "NL",
-      "venue": "Vera",
-      "reason": "artist-not-found"
-    },
     {
       "id": "podiuminfo-502210",
       "artist": "Nationaal Jeugd Fanfare Orkest",
@@ -354,9 +346,7 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
-    }
-  ],
-  "missingOtherSamples": [
+    },
     {
       "id": "podiuminfo-453878",
       "artist": "ACinDC",
@@ -388,31 +378,9 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-has-no-photo"
-    },
-    {
-      "id": "podiuminfo-508200",
-      "artist": "JARO",
-      "date": "2027-01-15",
-      "country": "NL",
-      "venue": "Grenswerk",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-502959",
-      "artist": "KELLAR",
-      "date": "2027-01-15",
-      "country": "NL",
-      "venue": "013",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "rocking-20270115-27645",
-      "artist": "King Garcia",
-      "date": "2027-01-15",
-      "country": "GR",
-      "venue": "Temple Athens",
-      "reason": "album-cover-rejected"
-    },
+    }
+  ],
+  "missingOtherSamples": [
     {
       "id": "podiuminfo-457879",
       "artist": "Blue Grass Boogiemen & Pieternel",
@@ -676,6 +644,62 @@
       "country": "NL",
       "venue": "TivoliVredenburg",
       "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-450175",
+      "artist": "Daredevils - Zing Nederlands Met Me",
+      "date": "2027-01-23",
+      "country": "NL",
+      "venue": "Bibelot",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-496907",
+      "artist": "Gathering Bizarro met: Paindemonium +",
+      "date": "2027-01-23",
+      "country": "NL",
+      "venue": "Willemeen",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-487609",
+      "artist": "Myra",
+      "date": "2027-01-23",
+      "country": "BE",
+      "venue": "Botanique",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-494334",
+      "artist": "Olive",
+      "date": "2027-01-23",
+      "country": "BE",
+      "venue": "Botanique",
+      "reason": "ambiguous-artist"
+    },
+    {
+      "id": "podiuminfo-508686",
+      "artist": "Proeflokaal, muziekmiddag",
+      "date": "2027-01-23",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-483623",
+      "artist": "Sowulo",
+      "date": "2027-01-23",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-498667",
+      "artist": "Throne Of Katarsis",
+      "date": "2027-01-23",
+      "country": "NL",
+      "venue": "Baroeg",
+      "reason": "album-cover-rejected"
     }
   ]
 }
