@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2027-01-01T13:55:41.955Z",
+  "generatedAt": "2027-01-02T12:32:48.595Z",
   "note": "Official artwork matched to catalogue concerts. Images can be direct-linked from validated official public event pages without rehosting when imageUse is direct-link. Explicitly permitted assets remain separately supported; pending and denied do not publish.",
   "candidates": [
-    {
-      "eventId": "venue-patronaat-2027-01-01-nieuwjaarsgala",
-      "venue": "patronaat",
-      "eventUrl": "https://patronaat.nl/event/nieuwjaarsgala-01-01-27/",
-      "image": "https://patronaat.nl/app/uploads/2026/09/RG2_7936_def.jpg",
-      "confidence": 0.9,
-      "published": true,
-      "displayMode": "direct-link"
-    },
     {
       "eventId": "venue-paradiso-2027-01-02-paradiso-s-studentendisco",
       "venue": "paradiso",
@@ -444,6 +435,15 @@
       "eventUrl": "https://patronaat.nl/event/vroegzat-16-01-27/",
       "image": "https://patronaat.nl/app/uploads/2026/10/16-01-Patronaat-Haarlem-_37_1080-x-1350-819x1024.png",
       "confidence": 0.9,
+      "published": true,
+      "displayMode": "direct-link"
+    },
+    {
+      "eventId": "venue-paradiso-2027-01-16-we-love-00s",
+      "venue": "paradiso",
+      "eventUrl": "https://www.paradiso.nl/programma/we-love-00s/2962723",
+      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/WeLove00s.jpg",
+      "confidence": 1,
       "published": true,
       "displayMode": "direct-link"
     },
@@ -4809,15 +4809,6 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-04-11-allus",
-      "venue": "paradiso",
-      "eventUrl": "https://www.paradiso.nl/programma/eskalatie-allus-fietsband-skas-fest/2948118",
-      "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/ALLUS-presskit-062026-www.pulsevisuals.nl-067.jpg",
-      "confidence": 1,
-      "published": true,
-      "displayMode": "direct-link"
-    },
-    {
       "eventId": "podiuminfo-496005",
       "venue": "013",
       "eventUrl": "https://www.013.nl/programma/157445/dragonforce",
@@ -4881,12 +4872,12 @@
       "displayMode": "direct-link"
     },
     {
-      "eventId": "venue-paradiso-2027-04-12-jonah-yano",
+      "eventId": "podiuminfo-503521",
       "venue": "paradiso",
       "eventUrl": "https://www.paradiso.nl/programma/jonah-yano/2953286",
       "image": "https://assets.paradiso.nl/images/transforms/event/_1200x630_crop_center-center_none/2955255/j00012.jpg",
       "confidence": 0.9,
-      "published": true,
+      "published": false,
       "displayMode": "direct-link"
     },
     {

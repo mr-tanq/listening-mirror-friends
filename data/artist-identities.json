@@ -1214,11 +1214,15 @@
       "reason": "not-found"
     },
     "epex 2027": {
-      "retryAfter": "2027-01-02",
-      "reason": "HTTP 503"
+      "retryAfter": "2027-02-01",
+      "reason": "not-found"
     },
     "nationaal jeugd fanfare orkest": {
       "retryAfter": "2027-01-03",
+      "reason": "HTTP 503"
+    },
+    "the timeless orchestra": {
+      "retryAfter": "2027-01-04",
       "reason": "HTTP 503"
     }
   }

@@ -1,31 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T13:56:14.378Z",
-  "catalogUpdatedAt": "2027-01-01T13:52:21.042Z",
-  "auditedFor": "2027-01-01",
+  "generatedAt": "2027-01-02T12:33:19.110Z",
+  "catalogUpdatedAt": "2027-01-02T12:29:27.340Z",
+  "auditedFor": "2027-01-02",
   "definition": "Counts resolved HTTPS image URLs used by cards, not successful browser image loads or image licences.",
   "caveat": "Browser network errors, blocked hotlinks and expired source images may still fall back to typography.",
   "reviewedOfficialArtworkApplied": 0,
   "totals": {
-    "total": 1930,
-    "eventPoster": 1062,
-    "artistPhoto": 449,
-    "noImage": 419,
-    "posterWithPhotoBackup": 475
+    "total": 1929,
+    "eventPoster": 1057,
+    "artistPhoto": 451,
+    "noImage": 421,
+    "posterWithPhotoBackup": 474
   },
   "byCountry": {
     "GR": {
-      "total": 357,
-      "eventPoster": 318,
+      "total": 353,
+      "eventPoster": 314,
       "artistPhoto": 15,
       "noImage": 24,
-      "posterWithPhotoBackup": 73
+      "posterWithPhotoBackup": 72
     },
     "NL": {
-      "total": 1444,
-      "eventPoster": 731,
-      "artistPhoto": 371,
-      "noImage": 342,
+      "total": 1447,
+      "eventPoster": 730,
+      "artistPhoto": 373,
+      "noImage": 344,
       "posterWithPhotoBackup": 393
     },
     "BE": {
@@ -38,15 +38,15 @@
   },
   "missingReasons": {
     "album-cover-rejected": 121,
-    "artist-not-found": 164,
+    "artist-not-found": 165,
     "artist-has-no-photo": 11,
-    "ambiguous-artist": 117,
+    "ambiguous-artist": 118,
     "not-in-artist-cache": 5,
     "no-headliner": 1
   },
   "providerDiagnostics": {
     "photosBySource": {
-      "deezer": 1223,
+      "deezer": 1226,
       "manual-pin": 4
     },
     "theAudioDB": {
@@ -57,7 +57,7 @@
       }
     }
   },
-  "missingNext14Days": 43,
+  "missingNext14Days": 50,
   "missingNext14DaysSamples": [
     {
       "id": "podiuminfo-502210",
@@ -382,62 +382,6 @@
   ],
   "missingOtherSamples": [
     {
-      "id": "podiuminfo-457879",
-      "artist": "Blue Grass Boogiemen & Pieternel",
-      "date": "2027-01-16",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-492134",
-      "artist": "Breakdown",
-      "date": "2027-01-16",
-      "country": "NL",
-      "venue": "Baroeg",
-      "reason": "ambiguous-artist"
-    },
-    {
-      "id": "podiuminfo-505561",
-      "artist": "EPEX 2027 - Saturday",
-      "date": "2027-01-16",
-      "country": "NL",
-      "venue": "Vera",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-496024",
-      "artist": "Ondergang III w/ Die Tödin",
-      "date": "2027-01-16",
-      "country": "NL",
-      "venue": "Willemeen",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-504115",
-      "artist": "Rhythm & Brunch - Annabel x Sabajo",
-      "date": "2027-01-16",
-      "country": "NL",
-      "venue": "Annabel",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-455736",
-      "artist": "Smells Like Nirvana",
-      "date": "2027-01-16",
-      "country": "NL",
-      "venue": "Melkweg",
-      "reason": "artist-not-found"
-    },
-    {
-      "id": "podiuminfo-501538",
-      "artist": "Wanderwelle - A Page of Madness",
-      "date": "2027-01-16",
-      "country": "NL",
-      "venue": "TivoliVredenburg",
-      "reason": "album-cover-rejected"
-    },
-    {
       "id": "podiuminfo-453763",
       "artist": "Alexandr Misko",
       "date": "2027-01-17",
@@ -700,6 +644,62 @@
       "country": "NL",
       "venue": "Baroeg",
       "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-509113",
+      "artist": "TV Cult",
+      "date": "2027-01-23",
+      "country": "NL",
+      "venue": "Vera",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "rocking-20270124-27562",
+      "artist": "Glitter Grotesque: Let's Swing in New Orleans",
+      "date": "2027-01-24",
+      "country": "GR",
+      "venue": "Το Τρένο Στο Ρουφ",
+      "reason": "album-cover-rejected"
+    },
+    {
+      "id": "podiuminfo-501784",
+      "artist": "Hamid Motebassem & Ensemble",
+      "date": "2027-01-24",
+      "country": "NL",
+      "venue": "Muziekgieterij",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-480302",
+      "artist": "Rembrandt Trio - A tribute to Chick Corea",
+      "date": "2027-01-24",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-497143",
+      "artist": "Eddie Jobson U.K. Revisited",
+      "date": "2027-01-25",
+      "country": "NL",
+      "venue": "013",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-502488",
+      "artist": "Dinsdagochtend Concert: Duo Lebhaft",
+      "date": "2027-01-26",
+      "country": "NL",
+      "venue": "TivoliVredenburg",
+      "reason": "artist-not-found"
+    },
+    {
+      "id": "podiuminfo-507552",
+      "artist": "Food for Funk - The Reunion",
+      "date": "2027-01-26",
+      "country": "NL",
+      "venue": "Paradiso",
+      "reason": "artist-has-no-photo"
     }
   ]
 }

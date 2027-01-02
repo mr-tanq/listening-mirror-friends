@@ -1,22 +1,22 @@
 {
-  "catalogUpdatedAt": "2027-01-01T13:52:21.042Z",
-  "auditedFor": "2027-01-01",
-  "totalPublished": 1934,
-  "greekPublished": 357,
+  "catalogUpdatedAt": "2027-01-02T12:29:27.340Z",
+  "auditedFor": "2027-01-02",
+  "totalPublished": 1930,
+  "greekPublished": 353,
   "imageCoverage": {
-    "withImage": 1064,
-    "withoutImage": 870
+    "withImage": 1058,
+    "withoutImage": 872
   },
   "imageCoverageByCountry": {
     "GR": {
-      "events": 357,
-      "withImage": 318,
+      "events": 353,
+      "withImage": 314,
       "withoutImage": 39
     },
     "NL": {
       "events": 1448,
-      "withImage": 733,
-      "withoutImage": 715
+      "withImage": 731,
+      "withoutImage": 717
     },
     "BE": {
       "events": 129,
@@ -44,27 +44,27 @@
       "greekEvents": 8
     },
     "gagarin-calendar": {
-      "events": 23,
-      "withImage": 23,
+      "events": 22,
+      "withImage": 22,
       "withoutImage": 0,
-      "greekEvents": 23
+      "greekEvents": 22
     },
     "more": {
-      "events": 245,
-      "withImage": 245,
+      "events": 241,
+      "withImage": 241,
       "withoutImage": 0,
-      "greekEvents": 245
+      "greekEvents": 241
     },
     "official": {
-      "events": 6,
-      "withImage": 6,
+      "events": 7,
+      "withImage": 7,
       "withoutImage": 0,
-      "greekEvents": 2
+      "greekEvents": 3
     },
     "podiuminfo-agenda": {
-      "events": 1261,
-      "withImage": 458,
-      "withoutImage": 803,
+      "events": 1266,
+      "withImage": 461,
+      "withoutImage": 805,
       "greekEvents": 0
     },
     "rocking": {
@@ -74,16 +74,16 @@
       "greekEvents": 43
     },
     "venue-official": {
-      "events": 288,
-      "withImage": 280,
+      "events": 283,
+      "withImage": 275,
       "withoutImage": 8,
       "greekEvents": 0
     }
   },
   "venueAdapters": {
     "gagarin-calendar": {
-      "published": 23,
-      "withImage": 23,
+      "published": 22,
+      "withImage": 22,
       "warning": null
     },
     "floyd-calendar": {
@@ -118,7 +118,8 @@
       "withImage": 23,
       "sources": [
         "gagarin-calendar",
-        "rocking"
+        "rocking",
+        "official"
       ]
     },
     {
@@ -213,14 +214,6 @@
       ]
     },
     {
-      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
-      "events": 7,
-      "withImage": 7,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "CHRISTMAS THEATER",
       "events": 7,
       "withImage": 7,
@@ -229,23 +222,23 @@
       ]
     },
     {
-      "name": "AUX CLUB",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
-      "name": "Death Disco",
-      "events": 6,
-      "withImage": 6,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Circus Entertainment Hub",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
+      "events": 6,
+      "withImage": 6,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "Σταυρος του Νοτου Κεντρικη Σκηνη - Club",
       "events": 6,
       "withImage": 6,
       "sources": [
@@ -261,7 +254,7 @@
       ]
     },
     {
-      "name": "Athens Conservatoire - Amphitheatre Ioannis Despotopoulos Conservatory of",
+      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -269,7 +262,7 @@
       ]
     },
     {
-      "name": "Ιδρυμα Βασιλη και Ελιζας Γουλανδρη",
+      "name": "Death Disco",
       "events": 5,
       "withImage": 5,
       "sources": [
@@ -285,14 +278,6 @@
       ]
     },
     {
-      "name": "Universe | S-2000",
-      "events": 4,
-      "withImage": 4,
-      "sources": [
-        "more"
-      ]
-    },
-    {
       "name": "Πολυχωρος Πολιτισμου \"Διελευσις\"",
       "events": 4,
       "withImage": 4,
@@ -302,6 +287,14 @@
     },
     {
       "name": "gazarte - origin stage",
+      "events": 4,
+      "withImage": 4,
+      "sources": [
+        "more"
+      ]
+    },
+    {
+      "name": "AUX CLUB",
       "events": 4,
       "withImage": 4,
       "sources": [
@@ -341,6 +334,14 @@
       ]
     },
     {
+      "name": "Universe | S-2000",
+      "events": 3,
+      "withImage": 3,
+      "sources": [
+        "more"
+      ]
+    },
+    {
       "name": "Gagarin 205 Live Music Space",
       "events": 3,
       "withImage": 3,
@@ -349,7 +350,7 @@
       ]
     },
     {
-      "name": "Doors Live Art Athens",
+      "name": "Route 06",
       "events": 2,
       "withImage": 2,
       "sources": [
@@ -357,7 +358,7 @@
       ]
     },
     {
-      "name": "Route 06",
+      "name": "ΣΤΟΑ Culture",
       "events": 2,
       "withImage": 2,
       "sources": [
